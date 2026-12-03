@@ -4,15 +4,7 @@ The library implements a working document manager to demonstrate the features of
 
 ## Additional Requirements
 
-To build the library you will require the following external components by Brainy Data; OWrite (v4.3), jsOWrite (v4.3), PDFDevice (v3.3) and OSpell2 (v3.2.4). If you do not have them, demo versions are available at https://www.brainydata.com/demos. Furthermore, additional files and libraries are required which can also be downloaded from the same location.
-
-The specific downloads are:
-
-https://www.brainydata.com/demos/software/owrite_document_manager.zip
-https://www.brainydata.com/demos/software/jsowrite_demo_software_mac.zip
-https://www.brainydata.com/demos/software/jsowrite_demo_software_win.zip
-
-These downloads provide all files required for both desktop and javascript implementations. Please follow the accompanying installation notes.
+To build the library you will require the following external components by Brainy Data; OWrite (v5.7), jsOWrite (v5.6.8.4), PDFDevice (v6.1) and OSpell2 (v3.6.0). If you do not have them, demo versions are available at https://www.brainydata.com/demos. Furthermore, additional files and libraries are required which can also be downloaded from the same location.
 
 Please also refer to the online documentation for further information.
 https://www.brainydata.com/supportpublic/documentation.htm
