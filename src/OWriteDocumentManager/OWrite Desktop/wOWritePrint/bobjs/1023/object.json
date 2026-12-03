@@ -3,14 +3,17 @@
 	"order": 16386,
 	"objtype": "kRect3D",
 	"properties": {
-		"backcolor": "kColorBackFill",
+		"backcolor": "RGBA(kColorBackFill,255)",
 		"backpattern": 1,
-		"bordercolor": "kColorFrame",
+		"bordercolor": "RGBA(kColorFrame,255)",
+		"componentinfo": {
+
+		},
 		"designactive": true,
 		"edgefloat": "kEFnone",
 		"effect": "kBorderSingleInset",
 		"fieldstyle": "",
-		"forecolor": "kColorForeFill",
+		"forecolor": "RGBA(kColorForeFill,255)",
 		"height": 54,
 		"left": 6,
 		"linestyle": 1,

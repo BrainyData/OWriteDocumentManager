@@ -1,7 +1,6 @@
 [
 	{
 		"name": "$event",
-		"ident": 0,
 		"order": 1,
 		"pvardefs": [
 
@@ -13,7 +12,6 @@
 	},
 	{
 		"name": "$update",
-		"ident": 1,
 		"order": 2,
 		"pvardefs": [
 

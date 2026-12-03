@@ -1,2 +1,2 @@
-;  called by fontmap window
+# called by fontmap window
 Do $cinst.$load(kTrue)

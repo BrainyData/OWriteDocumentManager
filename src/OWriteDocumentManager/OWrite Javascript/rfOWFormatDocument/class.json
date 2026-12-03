@@ -1,9 +1,11 @@
 {
 	"classtype": "kRemoteForm",
-	"internalversion": 1065,
+	"omnisversion": "11.1",
+	"omnisbuild": 111037255,
+	"internalversion": 1617,
 	"superclass": "rfOWFormatSuper",
 	"designtaskname": "",
-	"nextident": 1038,
+	"nextident": 1050,
 	"lastgroupident": 0,
 	"cvardefs": [
 
@@ -17,25 +19,52 @@
 			"sublen": 0
 		},
 		{
-			"name": "ivSearchResult",
-			"order": 4,
+			"name": "ivReplaceText",
+			"order": 1,
 			"type": "kCharacter",
 			"subtype": "kSimplechar",
-			"sublen": 100000000
+			"sublen": 100000000,
+			"desc": "replace data: the text used for the replace action"
+		},
+		{
+			"name": "ivSearchOptMatchCase",
+			"order": 4,
+			"type": "kBoolean",
+			"subtype": 0,
+			"sublen": 0,
+			"desc": "search option: match case"
+		},
+		{
+			"name": "ivSearchOptRegExp",
+			"order": 5,
+			"type": "kBoolean",
+			"subtype": 0,
+			"sublen": 0,
+			"desc": "search option: ivSearchText contains regular expression"
+		},
+		{
+			"name": "ivSearchOptWholeWord",
+			"order": 7,
+			"type": "kBoolean",
+			"subtype": 0,
+			"sublen": 0,
+			"desc": "search option: whole word only"
 		},
 		{
 			"name": "ivSearchText",
 			"order": 3,
 			"type": "kCharacter",
 			"subtype": "kSimplechar",
-			"sublen": 100000000
+			"sublen": 100000000,
+			"desc": "search data: the search text or regular expression"
 		},
 		{
-			"name": "ivSearchType",
-			"order": 1,
-			"type": "kInteger",
-			"subtype": "kShortint",
-			"sublen": 0
+			"name": "ivSearchTextFound",
+			"order": 6,
+			"type": "kCharacter",
+			"subtype": "kSimplechar",
+			"sublen": 100000000,
+			"desc": "search result: populated in $asynDone when we have just found an occurrence of ivSearchText (should match ivSearchText to indicate previous successfull search)"
 		}
 	],
 	"properties": {
@@ -47,13 +76,18 @@
 		"backcolor": "RGB(255,255,255)",
 		"backpattern": 0,
 		"cancelkeyobject": "",
+		"canremotedebugwhenlocked": false,
 		"collectperformancedata": false,
 		"componenticon": 0,
+		"componentinfo": {
+
+		},
 		"componenttype": "kCompStoreHidden",
 		"contextmenu": "",
 		"createdate": "2016-02-26 20:43:47",
 		"defaultappearance": "kAppearanceiOS",
 		"desc": "",
+		"designguides": "",
 		"designshowmobiletitle": true,
 		"disabledefaultcontextmenu": false,
 		"editor": "",
@@ -66,13 +100,14 @@
 		"inheritedorder": 1,
 		"issupercomponent": false,
 		"layouttype": "kLayoutTypeScreen",
-		"left": 115,
-		"moddate": "2019-02-08 19:54:10",
+		"left": 1306,
+		"menulineheight": 0,
+		"moddate": "2026-12-03 00:41:33",
 		"okkeyobject": "",
 		"resizemode": "kJSformResizeModeNone",
 		"screensize": "kSSZDesktop",
 		"serverlessclient": false,
-		"showascheckedout": false,
+		"showascheckedout": true,
 		"showgrid": false,
 		"sizetogrid": false,
 		"startfield": 0,
@@ -80,8 +115,9 @@
 			"type": 0,
 			"calc": "New remote form"
 		},
-		"top": 316,
+		"top": 599,
 		"userinfo": "",
+		"vcsrevision": 0,
 		"version": "",
 		"vertgrid": 8,
 		"vertscroll": false

@@ -1,7 +1,6 @@
 [
 	{
 		"name": "ErrorHandler",
-		"ident": 0,
 		"order": 2,
 		"pvardefs": [
 			{

@@ -1,4 +1,4 @@
-On evKey     ;; Event Parameters - pRow ( Itemreference )
+On evKey ## Event Parameters - pRow ( Itemreference )
 	Process event and continue
 	Calculate ivParams.OwnerPassword as $cfield.$contents
 	Do method setControlsSecurity

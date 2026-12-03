@@ -4,6 +4,9 @@
 	"objtype": "kLine",
 	"properties": {
 		"bordercolor": "RGB(176,176,176)",
+		"componentinfo": {
+
+		},
 		"desgroup": 0,
 		"deslock": false,
 		"effect": "kBorderNone",

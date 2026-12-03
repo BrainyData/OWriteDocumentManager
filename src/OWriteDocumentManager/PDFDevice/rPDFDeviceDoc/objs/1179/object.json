@@ -6,6 +6,9 @@
 		"backcolor": "RGB(221,255,255)",
 		"backpattern": 1,
 		"bordercolor": "RGB(85,255,255)",
+		"componentinfo": {
+
+		},
 		"desgroup": 0,
 		"deslock": false,
 		"effect": "kBorderShadow",

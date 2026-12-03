@@ -1,19 +1,19 @@
 Calculate lScreenHeight as sys(105)
 If $cwind.$top+$cwind.$height>lScreenHeight
-	;  first see if we can close a group below
+	# first see if we can close a group below
 	Set reference lGroup to iFRefGroupLast
 	While 1
-		;  see if we can close this one
+		# see if we can close this one
 		If lGroup().$name<>pCurGroup().$name
 			If lGroup.$visible
 				Calculate lGroup.$visible as kFalse
 				Quit method
 			End If
 		End If
-		;  get the next group object above
+		# get the next group object above
 		Switch lGroup().$name
 			Case 'GroupFont'
-				Quit method      ;; no more above
+				Quit method ## no more above
 			Case 'GroupAlignment'
 				Set reference lGroup to $cinst.$objs.GroupFont
 			Case 'GroupDocument'

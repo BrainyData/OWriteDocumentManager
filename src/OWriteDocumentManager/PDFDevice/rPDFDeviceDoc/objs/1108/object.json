@@ -4,6 +4,9 @@
 	"objtype": "kText",
 	"properties": {
 		"align": "kLeftJst",
+		"componentinfo": {
+
+		},
 		"desgroup": 0,
 		"deslock": false,
 		"fieldstyle": "",
@@ -17,6 +20,8 @@
 		"lineno": 81,
 		"lineoffset": 0.0,
 		"printontop": false,
+		"readingordergrp": 0,
+		"readingorderindex": 0,
 		"text": {
 			"type": 14,
 			"calc": "You may specify document information such as the document title, author and subject. This information will be stored in the PDF's document info section and can be viewed using Acrobat or other readers that can display the document info.\r"
@@ -24,6 +29,7 @@
 		"textcolor": "kColorWindowText",
 		"userinfo": "",
 		"vertextend": false,
+		"visible": true,
 		"width": 16.299
 	}
 }

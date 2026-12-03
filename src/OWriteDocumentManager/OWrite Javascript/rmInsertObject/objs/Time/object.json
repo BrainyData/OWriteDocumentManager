@@ -6,7 +6,9 @@
 		"checked": false,
 		"commandid": 11304,
 		"enabled": true,
+		"iconcolor": "RGB(0,0,0)",
 		"iconid": 0,
+		"ischeckable": false,
 		"text": {
 			"type": 0,
 			"calc": "Time"

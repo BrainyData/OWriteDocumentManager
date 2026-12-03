@@ -1,4 +1,4 @@
-;  overide this method to save all the properties     ;; called by the apply button
+# overide this method to save all the properties ## called by the apply button
 
 Do ivEditObjRef.$startundo()
 Calculate ivEditObjRef.$holdupdates as kTrue

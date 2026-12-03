@@ -1,10 +1,10 @@
 
-;  CHANGE_V3A12 changes throughout
+# CHANGE_V3A12 changes throughout
 
-;  turn our edit list into list with proper columns for saving as a map
-Do ivFontmapList.$define(MasterFont)     ;; we start of with a single column
+# turn our edit list into list with proper columns for saving as a map
+Do ivFontmapList.$define(MasterFont) ## we start of with a single column
 For ivEditList.$line from 1 to ivEditList.$linecount step 1
-	Do ivFontmapList.$add()     ;; add an empty row
+	Do ivFontmapList.$add() ## add an empty row
 	Calculate ivFontmapList.$line as ivFontmapList.$linecount
 	Calculate cur_col as 1
 	Calculate ivEditFontNames as ivEditList.C1
@@ -18,9 +18,9 @@ For ivEditList.$line from 1 to ivEditList.$linecount step 1
 	End While
 End For
 
-;  write the fontmap to disk
+# write the fontmap to disk
 Do method $ctask.$writefontmap (ivFontmapList,ivFontmapRestrictFonts)
 Do OWrite.$loadfontmap(ivFontmapList,ivFontmapRestrictFonts)
 
-;  inform all windows that the fontmap has changed
+# inform all windows that the fontmap has changed
 Do $iwindows.$sendall($ref.$fontmapchanged(),$ref.$fontmapchanged.$cando)

@@ -7,14 +7,14 @@ Do menuList.$add("Exact Phrase",103,pick(ivFindObj.$multiwordfind,kWriMenuItemCh
 
 Do OWrite.$popupmenulist($cinst.$objs.btnOptions.$framehwnd,menuList,kTrue,0,0) Returns result
 Switch result
-	Case 101     ;; Ignore Case
+	Case 101 ## Ignore Case
 		Calculate ivFindObj.$ignorecase as not(ivFindObj.$ignorecase)
-	Case 102     ;; Complete Word
+	Case 102 ## Complete Word
 		Calculate ivFindObj.$completeword as not(ivFindObj.$completeword)
-	Case 103     ;; Exact Phrase
+	Case 103 ## Exact Phrase
 		Calculate ivFindObj.$multiwordfind as not(ivFindObj.$multiwordfind)
 	Default
 		Quit method kFalse
 End Switch
-;  clear the search
+# clear the search
 Do method DoSearch (kFalse,kTrue)

@@ -1,4 +1,4 @@
-Test for window open {wFontMapping}
+Test for window open wFontMapping
 If flag true
 	Bring window instance to front wFontMapping
 Else

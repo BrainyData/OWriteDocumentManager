@@ -3,5 +3,5 @@ If $ctask.tvDebug
 		Open trace log
 		Calculate cvIsFirstCall as kFalse
 	End If
-	Send to trace log {[$cclass().$name].[$cmethod().$name]: [pCode]/[pText]}
+	Send to trace log [$cclass().$name].[$cmethod().$name]: [pCode]/[pText]
 End If

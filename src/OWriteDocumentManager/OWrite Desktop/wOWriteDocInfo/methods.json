@@ -1,7 +1,6 @@
 [
 	{
 		"name": "$construct",
-		"ident": 1,
 		"order": 1,
 		"pvardefs": [
 			{
@@ -27,7 +26,6 @@
 	},
 	{
 		"name": "$destruct",
-		"ident": 2,
 		"order": 2,
 		"pvardefs": [
 
@@ -38,7 +36,6 @@
 	},
 	{
 		"name": "loadInfo",
-		"ident": 0,
 		"order": 3,
 		"pvardefs": [
 			{
@@ -70,7 +67,6 @@
 	},
 	{
 		"name": "getRangeCount",
-		"ident": 3,
 		"order": 4,
 		"pvardefs": [
 			{

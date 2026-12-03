@@ -1,4 +1,4 @@
-On evMouseDown     ;; Event Parameters - pRow( Itemreference )
+On evMouseDown ## Event Parameters - pRow( Itemreference )
 	Set reference ref to $cinst.$objs.$next($cobj)
 	Calculate ref.$visible as not(ref.$visible)
 	Do method $setFocusOWrite

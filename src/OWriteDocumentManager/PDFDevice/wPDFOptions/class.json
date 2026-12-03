@@ -1,8 +1,10 @@
 {
 	"classtype": "kWindow",
-	"internalversion": 8,
+	"omnisversion": "11.1",
+	"omnisbuild": 111037255,
+	"internalversion": 10,
 	"designtaskname": "Startup_Task",
-	"nextident": 1191,
+	"nextident": 1195,
 	"lastgroupident": 0,
 	"cvardefs": [
 		{
@@ -167,6 +169,13 @@
 			"order": 21,
 			"type": "kBoolean",
 			"subtype": 0,
+			"sublen": 0
+		},
+		{
+			"name": "ivProfileList",
+			"order": 55,
+			"type": "kList",
+			"subtype": "",
 			"sublen": 0
 		},
 		{
@@ -369,6 +378,14 @@
 			"initval": "$cinst.$objs.TabPane.$objs.btnSelectColorProfile"
 		},
 		{
+			"name": "refPdfLanguageLabel",
+			"order": 56,
+			"type": "kItemref",
+			"subtype": "",
+			"sublen": 0,
+			"initval": "$cinst.$objs.TabPane.$bobjs.1193"
+		},
+		{
 			"name": "refPermAssemble",
 			"order": 44,
 			"type": "kItemref",
@@ -514,14 +531,19 @@
 		"backgroundtheme": "kBGThemeWindow",
 		"backpattern": 0,
 		"bringinfront": true,
+		"canremotedebugwhenlocked": false,
 		"clickbehind": false,
 		"closebox": false,
 		"collectperformancedata": false,
 		"componenticon": 0,
+		"componentinfo": {
+
+		},
 		"componenttype": "kCompStoreHidden",
 		"contextmenu": "",
-		"createdate": "2010-04-23 14:07:53",
+		"createdate": "2026-12-02 20:51:17",
 		"desc": "PDFDevice: The PDF advanced options window",
+		"designguides": "",
 		"dockingedge": "kBorderChisel",
 		"dropmode": "kAcceptNone",
 		"edgefloat": "kEFnone",
@@ -539,17 +561,21 @@
 		"helpfile": 0,
 		"horzgrid": 8,
 		"horzscroll": false,
-		"inheritedorder": 1,
+		"inheritedorder": 0,
 		"issubwindow": false,
 		"issupercomponent": false,
 		"keepclicks": true,
-		"left": 529,
+		"left": 432,
 		"menuedge": "kBorderChisel",
 		"menunames": "",
+		"minheight": 0,
 		"minimizebox": false,
 		"minimizeiconid": 2006,
-		"moddate": "2019-02-18 20:59:06",
+		"minwidth": 0,
+		"moddate": "2026-12-03 00:43:22",
 		"modelessdata": true,
+		"movebehind": true,
+		"osdropflags": "kOSDROPnone",
 		"showascheckedout": true,
 		"showcommands": false,
 		"showgrid": false,
@@ -566,9 +592,10 @@
 		"toolbarnames": "",
 		"toolbaroptions": "kTBOptionNone",
 		"toolbarpos": "kDockingAreaNone",
-		"top": 240,
+		"top": 101,
 		"userinfo": "",
 		"usesheets": true,
+		"vcsrevision": 0,
 		"version": "4.60.00",
 		"vertgrid": 8,
 		"vertscroll": false,
@@ -576,6 +603,7 @@
 		"zoombox": false
 	},
 	"statusbar": {
+		"inherited": false,
 		"properties": {
 			"fieldstyle": "",
 			"font": 1,

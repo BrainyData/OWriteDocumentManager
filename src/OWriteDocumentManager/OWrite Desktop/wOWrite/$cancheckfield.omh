@@ -1,5 +1,5 @@
-;  check if field can be spell checked
-;  $cancheckfield(pFieldRef [Item reference])
+# check if field can be spell checked
+# $cancheckfield(pFieldRef [Item reference])
 If $cinst.$enterable
 	Switch pFieldRef().$name
 		Case 'Edit'

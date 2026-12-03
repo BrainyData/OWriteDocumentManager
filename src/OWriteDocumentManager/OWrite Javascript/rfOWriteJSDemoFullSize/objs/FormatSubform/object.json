@@ -3,11 +3,15 @@
 	"order": 12,
 	"objtype": "kSubwindow",
 	"properties": {
+		"active": true,
 		"alpha": 255,
 		"backalpha": 255,
 		"backcolor": "RGB(255,255,255)",
 		"bordercolor": "kDarkGray",
 		"classname": "rfOWFormatText",
+		"componentinfo": {
+
+		},
 		"cssclassname": "",
 		"dataname": "",
 		"desgroup": 0,
@@ -17,12 +21,16 @@
 		"effect": "kJSborderPlain",
 		"enabled": true,
 		"events": "",
+		"hasshadow": false,
 		"horzscroll": false,
 		"linestyle": 1,
 		"multipleclasses": true,
+		"nexttabobject": "",
 		"objlink": 0,
 		"parameters": "",
 		"preventlayoutanimation": false,
+		"sidepanel": false,
+		"sidepanelmode": "kSidePanelModeNone",
 		"tooltip": "",
 		"userinfo": "",
 		"vertscroll": false,
@@ -31,7 +39,7 @@
 	"screensizes": [
 		{
 			"name": "kSSZDesktop",
-			"left": 934,
+			"left": 950,
 			"top": 29,
 			"width": 380,
 			"height": 301,

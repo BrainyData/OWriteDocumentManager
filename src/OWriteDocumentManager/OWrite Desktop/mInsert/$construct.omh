@@ -1,8 +1,9 @@
-;  Enter your initialization code here
+# Enter your initialization code here
 Do $topwind.$getcurobjmenuname(temp) Returns objSelected
 If objSelected
 	Calculate $cinst.$objs.$sendall($ref.$enabled.$assign(kFalse)) as kFalse
 	Calculate $cinst.$objs.DocLink.$enabled as kTrue
+	Calculate $cinst.$objs.WebLink.$enabled as kTrue
 	Calculate $cinst.$objs.ContentsAll.$enabled as kTrue
 	Calculate $cinst.$objs.ContentsCurrent.$enabled as kTrue
 	Calculate $cinst.$objs.SetVersion.$enabled as kTrue
@@ -10,4 +11,4 @@ Else
 	Calculate $cinst.$objs.$sendall($ref.$enabled.$assign(kTrue)) as kFalse
 End If
 Calculate $cinst.$objs.Custom.$enabled as $topwind.$caninsertcustom
-Calculate $cinst.$objs.PastePlainText.$enabled as kTrue     ;; change20190215_2
+Calculate $cinst.$objs.PastePlainText.$enabled as kTrue ## change20190215_2

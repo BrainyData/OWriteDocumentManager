@@ -1,5 +1,5 @@
-;  used to calculate header and footer section height
-;  this method relies on all objects in section are floating ($floating=kTrue)
+# used to calculate header and footer section height
+# this method relies on all objects in section are floating ($floating=kTrue)
 If pHeader
 	Set reference theSec to $cinst.$objs.$findname('Page header')
 	Set reference theNextSec to $cinst.$objs.$findname('Record')

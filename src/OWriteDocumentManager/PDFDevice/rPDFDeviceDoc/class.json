@@ -1,6 +1,8 @@
 {
 	"classtype": "kReport",
-	"internalversion": 11,
+	"omnisversion": "11.1",
+	"omnisbuild": 111037255,
+	"internalversion": 23,
 	"superclass": "rPDFDeviceSuper",
 	"designtaskname": "Startup_Task",
 	"nextident": 1224,
@@ -24,8 +26,12 @@
 		"borderpos": "kBordPosMargins",
 		"bottommargin": 0.5,
 		"callprintonexport": false,
+		"canremotedebugwhenlocked": false,
 		"collectperformancedata": false,
 		"componenticon": 0,
+		"componentinfo": {
+
+		},
 		"componenttype": "kCompStoreHidden",
 		"copies": 0,
 		"createdate": "2010-04-23 14:07:48",
@@ -52,7 +58,7 @@
 		"macosdesttype": "kPrinter",
 		"mainfile": "",
 		"mainlist": "",
-		"moddate": "2019-04-08 23:13:06",
+		"moddate": "2026-12-03 00:16:43",
 		"orientation": "kOrientDefault",
 		"pagesetupdata": {
 			"$base64": ""
@@ -71,6 +77,7 @@
 		"sizetogrid": false,
 		"topmargin": 0.5,
 		"userinfo": "",
+		"vcsrevision": 0,
 		"version": "4.40.00",
 		"vertdpi": 0,
 		"vertoffset": 0.0

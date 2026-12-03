@@ -35,5 +35,5 @@ Switch pType
 		End Switch
 		Calculate iFieldList.$line as 1
 End Switch
-Redraw {iFieldList,iFieldDefinition}
+Redraw iFieldList,iFieldDefinition
 Quit method

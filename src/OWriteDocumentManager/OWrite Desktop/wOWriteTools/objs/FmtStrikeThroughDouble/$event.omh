@@ -1,4 +1,4 @@
-On evMouseDown     ;; Event Parameters - pRow ( Itemreference )
+On evMouseDown ## Event Parameters - pRow ( Itemreference )
 	If iFRefOWrite.$curstrikethrough=2
 		Calculate iFRefOWrite.$curstrikethrough as 0
 		Do $cfield.$redraw()

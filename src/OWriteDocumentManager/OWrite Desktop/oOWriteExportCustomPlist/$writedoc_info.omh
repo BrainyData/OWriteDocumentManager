@@ -1,18 +1,18 @@
-;  PURPOSE:     ;; export basic document info
-;  USAGE:     ;; called by ...$writedoc
-;  SUB-CLASSING:     ;; sub-class this method to export basic document info
+# PURPOSE: ## export basic document info
+# USAGE: ## called by ...$writedoc
+# SUB-CLASSING: ## sub-class this method to export basic document info
 
-;  export basic document info as XML properties ---
+# export basic document info as XML properties ---
 
-;  --- start Omnis TEXT buffer
+# --- start Omnis TEXT buffer
 Do method $cinst.$buffer_start Returns #F
 If flag true
 	
-	;  --- start basic info dictionary
-	Text: {[ivIndent]<key>DocInfo</key>} (Linefeed)
-	Text: {[ivIndent]<dict>} (Linefeed)
+	# --- start basic info dictionary
+	Text:[ivIndent]<key>DocInfo</key>(Linefeed)
+	Text:[ivIndent]<dict>(Linefeed)
 	
-	;  --- write document basic properties
+	# --- write document basic properties
 	Do method Indent (kTrue)
 	Do method $cinst.$buffer_property ("DocVersion","string",$cinst.$docversion_tostring(pDocVersion))
 	Do method $cinst.$buffer_property ("DocSelStart","integer",pDocSelStart)
@@ -24,10 +24,10 @@ If flag true
 	Do method $cinst.$buffer_property ("DocEvalCalcs","bool",pDocEvalCalcs)
 	Do method Indent (kFalse)
 	
-	;  --- close basic info dictionary
-	Text: {[ivIndent]</dict>} (Linefeed)
+	# --- close basic info dictionary
+	Text:[ivIndent]</dict>(Linefeed)
 	
-	;  --- close Omnis text buffer     ;; if not nested, writes buffer to output
+	# --- close Omnis text buffer ## if not nested, writes buffer to output
 	Do method $cinst.$buffer_end Returns #F
 	
 End If

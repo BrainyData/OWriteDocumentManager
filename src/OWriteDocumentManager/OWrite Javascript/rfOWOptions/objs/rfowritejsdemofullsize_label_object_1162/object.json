@@ -5,10 +5,14 @@
 	"componentlib": "jsLabel",
 	"componentctrl": "Label Object",
 	"properties": {
+		"active": false,
 		"align": "kLeftJst",
 		"alpha": 255,
 		"backalpha": 255,
 		"backcolor": "RGB(255,255,255)",
+		"componentinfo": {
+
+		},
 		"contextmenu": "",
 		"cssclassname": "",
 		"dataname": "",
@@ -24,14 +28,22 @@
 		"font": 1,
 		"fontsize": 10,
 		"fontstyle": "kPlain",
+		"horzpadding": 0,
+		"labelfor": "",
+		"nexttabobject": "",
 		"objlink": 0,
 		"preventlayoutanimation": false,
+		"removefromtaborder": false,
+		"sidepanel": false,
+		"sidepanelmode": "kSidePanelModeNone",
+		"tagtype": null,
 		"text": "(The mail-merge example outputs merged documents to a PDF file for display on the client. Select the mail-merge document below and click “Run Mail Merge” in the document.)",
 		"textcolor": "kDarkRed",
 		"textishtml": false,
 		"tooltip": "",
 		"userinfo": "",
 		"vertcentertext": false,
+		"vertpadding": 0,
 		"visible": true
 	},
 	"screensizes": [

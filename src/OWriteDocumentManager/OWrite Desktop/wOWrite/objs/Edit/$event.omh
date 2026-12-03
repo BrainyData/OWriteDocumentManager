@@ -1,69 +1,69 @@
 On evPaperChanged
-	Send to trace log {[pDocHeight] - [pY]}
+	Send to trace log [pDocHeight] - [pY]
 On evSelChanged
-	;  see if we need to open the header/footer tools palette     ;; CHANGE_V3A7 begins
-	Calculate $cfield.$curobjcontainer as kTrue     ;; make sure $curobj... properties return info for the current container, not selected object
+	# see if we need to open the header/footer tools palette ## CHANGE_V3A7 begins
+	Calculate $cfield.$curobjcontainer as kTrue ## make sure $curobj... properties return info for the current container, not selected object
 	If ivLastObjIdent<>$cfield.$curobjid
 		Calculate ivLastObjIdent as $cfield.$curobjid
 		Do method curObjChanged ($cfield.$curobjid)
 	End If
-	Calculate $cfield.$curobjcontainer as kFalse     ;; CHANGE_V3A7 begins
-	;  redraw the status bar with current page number and page count
+	Calculate $cfield.$curobjcontainer as kFalse ## CHANGE_V3A7 begins
+	# redraw the status bar with current page number and page count
 	Calculate $cinst.$statusbar.$panes.1.$text as con("Page ",ivEdit.$pagenumber," of ",ivEdit.$::pagecount)
 On evFormatChanged
-	If ivWRefTools     ;; avoids notation errors
+	If ivWRefTools ## avoids notation errors
 		Do ivWRefTools.$formatChanged
 	End If
 On evStylesChanged
-	If ivWRefTools     ;; avoids notation errors
+	If ivWRefTools ## avoids notation errors
 		Do ivWRefTools.$stylesChanged
 	End If
 On evContextSpell
-	;  context click on misspelled word
-	;  pList will contain the suggested words
+	# context click on misspelled word
+	# pList will contain the suggested words
 	Calculate wordCount as pList.$linecount
 	If not(wordCount)
 		Do pList.$add('No suggestion')
 	End If
-	;  add additional options
+	# add additional options
 	Do pList.$add('')
 	Do pList.$add('Ignore')
 	Do pList.$add('Ignore all')
 	Do pList.$add('Add')
-	;  popup our menu at the given location
+	# popup our menu at the given location
 	Popup menu from list $root.pList at pX,pY
-	If not(pList.$line)     ;; do nothing
+	If not(pList.$line) ## do nothing
 	Else If pList.$line<=wordCount
-		;  a word has been selected, replace
+		# a word has been selected, replace
 		Do ivEdit.$startundo()
 		Do ivEdit.$::insert(kWriObjTypeText,pList.Word)
 		Do ivEdit.$endundo("Correct Spelling")
 	Else
-		;  one of the other options has been picked
+		# one of the other options has been picked
 		If not(wordCount)
-			Calculate wordCount as 1     ;; account for 'No suggestion'
+			Calculate wordCount as 1 ## account for 'No suggestion'
 		End If
 		Switch pList.$line-wordCount
-			Case 2     ;; Ignore
+			Case 2 ## Ignore
 				Do ivEdit.$spell(kWriSpllIgnoreWord)
-			Case 3     ;; Ignore all - Note: Tell OWrite and add word to ignore dictionary
+			Case 3 ## Ignore all - Note: Tell OWrite and add word to ignore dictionary
 				Do ivEdit.$spell(kWriSpllIgnoreAll)
 				Do Spll.$addword(Spll.$getignorelexid(),ivSpllSession.$badword,'',kSpllActIgnore)
-			Case 4     ;; Add - Note: Add word to user dictionary and tell OWrite to ignore it
+			Case 4 ## Add - Note: Add word to user dictionary and tell OWrite to ignore it
 				Do ivEdit.$spell(kWriSpllIgnoreAll)
 				Do Spll.$addword(0,ivSpllSession.$badword,'',kSpllActIgnore)
 		End Switch
 	End If
 On evContextObject
-	;  context click on an object, popup our format menu
+	# context click on an object, popup our format menu
 	Do method popupContextMenu
 On evContextText
-	;  context click on text, popup our format menu
+	# context click on text, popup our format menu
 	Do method popupContextMenu
-On evObjClick     ;; change20190520_1
-	;  clickable calculated fields with invalid omnis calculations come here
+On evObjClick ## change20190520_1
+	# clickable calculated fields with invalid omnis calculations come here
 	If pos("http",pObjCalc)
-		Do $cinst.$openurl(eval(pObjCalc))     ;; eval removes quotes
+		Do $cinst.$openurl(eval(pObjCalc)) ## eval removes quotes
 	End If
 On evPasteFF
 	Do method pasteFromFile
@@ -71,7 +71,7 @@ On evDoubleClick
 	Do method $formatcurobj
 On evCanDrop
 	Switch pDragType
-		Case kDragFiles
+		Case kDragOperatingSystem
 			Quit event handler (Pass to next handler)
 		Default
 			If pDragField().$name='iFieldList'
@@ -82,7 +82,7 @@ On evCanDrop
 	End Switch
 On evDrop
 	Switch pDragType
-		Case kDragFiles
+		Case kDragOperatingSystem
 			Calculate lst as pDragValue
 			For lst.$line from 1 to lst.$linecount step 1
 				Do method importData (lst.C1,append)
@@ -93,13 +93,13 @@ On evDrop
 			Do $cfield.$setselection(selStart,selEnd,selObjID)
 			Do pDragField.$doDrop($cfield)
 	End Switch
-On evMultiFind     ;; CHANGE_V3A10
-	;  tell search panel that search selection has changed
+On evMultiFind ## CHANGE_V3A10
+	# tell search panel that search selection has changed
 	Do $cinst.$objs.FindPanel.$selectionChanged(pSelectionShown)
-On evProgress     ;; CHANGE_2014_07_04__1 begins
-	;  show progress of current operation (loading, saving, importing, exporting or printing)
-	;  this is helpfull when dealing with larger documents (100 pages+)
-	If tvStudio5     ;; only do this for Studio 5 or better as using the statusbar progress bar causes instabilities in Studio 4.3.x
+On evProgress ## CHANGE_2014_07_04__1 begins
+	# show progress of current operation (loading, saving, importing, exporting or printing)
+	# this is helpfull when dealing with larger documents (100 pages+)
+	If tvStudio5 ## only do this for Studio 5 or better as using the statusbar progress bar causes instabilities in Studio 4.3.x
 		Switch pProgressType
 			Case kWriProgressFinish,kWriProgressCancel
 				If $cinst.$statusbar.$panes.2.$isprogress
@@ -118,13 +118,13 @@ On evProgress     ;; CHANGE_2014_07_04__1 begins
 				Calculate $cinst.$statusbar.$panes.2.$value as pProgressPercent
 		End Switch
 	Else
-		;  Studio 4 alternative
+		# Studio 4 alternative
 		Switch pProgressType
 			Case kWriProgressFinish,kWriProgressCancel
 				If $cinst.$objs.ProgressBar.$visible
 					Calculate $cinst.$objs.ProgressBar.$visible as kFalse
 				End If
-				Queue set current field {Edit}
+				Queue set current field Edit
 			Default
 				If not($cinst.$objs.ProgressBar.$visible)
 					Calculate $cinst.$objs.ProgressBar.$visible as kTrue

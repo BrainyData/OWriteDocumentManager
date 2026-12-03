@@ -1,11 +1,11 @@
-;  overide this method to save all the properties     ;; called by the apply button
-;  before saving your properties call the inherited method
-;  example:
-;  Do inherited
-;  Do $cinst.$saveProperty(ivEditObjRef.$property_name.$ref,window_object_reference)
+# overide this method to save all the properties ## called by the apply button
+# before saving your properties call the inherited method
+# example:
+# Do inherited
+# Do $cinst.$saveProperty(ivEditObjRef.$property_name.$ref,window_object_reference)
 
 Do inherited
-If ivPaperList.C1=kPaCustom     ;; 20090810_1_CHANGE
+If ivPaperList.C1=kPaCustom ## 20090810_1_CHANGE
 	Do $cinst.$saveProperty(ivEditObjRef.$::paperlength.$ref,refPaperLength)
 	Do $cinst.$saveProperty(ivEditObjRef.$::paperwidth.$ref,refPaperWidth)
 Else

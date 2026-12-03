@@ -1,4 +1,4 @@
-;  add a line to the list, make it current and set default values
+# add a line to the list, make it current and set default values
 Do $cinst.$add()
 Do $cinst.$line.$assign($cinst.$linecount)
 

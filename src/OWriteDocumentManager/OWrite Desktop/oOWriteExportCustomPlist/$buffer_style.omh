@@ -1,6 +1,6 @@
 
 If (pStyleNum>=kWriStyTxt_first)&(pStyleNum<=kWriStyTxt_last)
-	;  flags 1-11: text styles
+	# flags 1-11: text styles
 	Switch pStyleNum
 		Case kWriStyTxtFont
 			Quit method $cinst.$buffer_property("TxtFont","utf8",pStyleValue)
@@ -26,7 +26,7 @@ If (pStyleNum>=kWriStyTxt_first)&(pStyleNum<=kWriStyTxt_last)
 			Quit method $cinst.$buffer_property("TxtBookmark","utf8",pStyleValue)
 	End Switch
 Else If (pStyleNum>=kWriStyPara_first)&(pStyleNum<=kWriStyPara_last)
-	;  flags 33-42: paragraph styles
+	# flags 33-42: paragraph styles
 	Switch pStyleNum
 		Case kWriStyParaLeftIndent
 			Quit method $cinst.$buffer_property("ParaLeftIndent","pridim",pStyleValue)
@@ -50,7 +50,7 @@ Else If (pStyleNum>=kWriStyPara_first)&(pStyleNum<=kWriStyPara_last)
 			Quit method $cinst.$buffer_property("ParaListStart","integer",pStyleValue)
 	End Switch
 Else
-	;  flags 30-32: special style-run place holders
+	# flags 30-32: special style-run place holders
 	Switch pStyleNum
 		Case kWriStyObject
 			Quit method $cinst.$buffer_property("ObjMarker","data",pStyleValue)
@@ -61,5 +61,5 @@ Else
 	End Switch
 End If
 
-;  if we get here we have an unknown style
+# if we get here we have an unknown style
 Quit method $cinst.$buffer_property(con("unknown(",pStyleNum,")"),"data",pStyleValue)

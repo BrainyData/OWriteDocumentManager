@@ -4,6 +4,9 @@
 	"objtype": "kText",
 	"properties": {
 		"align": "kLeftJst",
+		"componentinfo": {
+
+		},
 		"desgroup": 0,
 		"deslock": false,
 		"fieldstyle": "",
@@ -17,6 +20,8 @@
 		"lineno": 97,
 		"lineoffset": 0.0,
 		"printontop": false,
+		"readingordergrp": 0,
+		"readingorderindex": 0,
 		"text": {
 			"type": 14,
 			"calc": "PDFDevice is capable of producing document outline trees from your existing reports as long as your titles use consistent font, size and style for each level. You can specify the font name, size and style in the PDF options and PDFDevice will add bookmarks for text that matches the given criteria, to the document outline tree. You can create trees with numerous levels by specifying different criteria for each outline level."
@@ -24,6 +29,7 @@
 		"textcolor": "kColorWindowText",
 		"userinfo": "",
 		"vertextend": false,
+		"visible": true,
 		"width": 16.299
 	}
 }

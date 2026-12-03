@@ -1,7 +1,6 @@
 [
 	{
 		"name": "$=== objOWriteEval ===",
-		"ident": 6,
 		"order": 1,
 		"pvardefs": [
 
@@ -12,7 +11,6 @@
 	},
 	{
 		"name": "$construct",
-		"ident": 1,
 		"order": 2,
 		"pvardefs": [
 
@@ -23,7 +21,6 @@
 	},
 	{
 		"name": "$destruct",
-		"ident": 2,
 		"order": 3,
 		"pvardefs": [
 
@@ -34,7 +31,6 @@
 	},
 	{
 		"name": "$--- public eval functions ---",
-		"ident": 13,
 		"order": 4,
 		"pvardefs": [
 
@@ -45,7 +41,6 @@
 	},
 	{
 		"name": "$evalClickCalc",
-		"ident": 12,
 		"order": 5,
 		"pvardefs": [
 			{
@@ -90,7 +85,6 @@
 	},
 	{
 		"name": "$evalDocument",
-		"ident": 7,
 		"order": 6,
 		"pvardefs": [
 			{
@@ -132,7 +126,6 @@
 	},
 	{
 		"name": "$clearDocument",
-		"ident": 16,
 		"order": 7,
 		"pvardefs": [
 			{
@@ -174,7 +167,6 @@
 	},
 	{
 		"name": "$--- embeded eval functions ---",
-		"ident": 0,
 		"order": 8,
 		"desc": "These function calls are directly embeded in OWrite document fields",
 		"pvardefs": [
@@ -186,7 +178,6 @@
 	},
 	{
 		"name": "$nextrecord",
-		"ident": 3,
 		"order": 9,
 		"pvardefs": [
 
@@ -197,7 +188,6 @@
 	},
 	{
 		"name": "$previousrecord",
-		"ident": 5,
 		"order": 10,
 		"pvardefs": [
 
@@ -208,7 +198,6 @@
 	},
 	{
 		"name": "$mailmerge",
-		"ident": 21,
 		"order": 11,
 		"pvardefs": [
 
@@ -239,7 +228,6 @@
 	},
 	{
 		"name": "$showpdf",
-		"ident": 22,
 		"order": 12,
 		"pvardefs": [
 
@@ -270,7 +258,6 @@
 	},
 	{
 		"name": "$eval",
-		"ident": 4,
 		"order": 13,
 		"pvardefs": [
 			{
@@ -294,7 +281,6 @@
 	},
 	{
 		"name": "$evalList",
-		"ident": 8,
 		"order": 14,
 		"pvardefs": [
 			{
@@ -340,7 +326,6 @@
 	},
 	{
 		"name": "$evalListTotal",
-		"ident": 9,
 		"order": 15,
 		"pvardefs": [
 			{
@@ -364,7 +349,6 @@
 	},
 	{
 		"name": "$openurl",
-		"ident": 10,
 		"order": 16,
 		"pvardefs": [
 			{
@@ -382,7 +366,6 @@
 	},
 	{
 		"name": "$opendocument",
-		"ident": 11,
 		"order": 17,
 		"pvardefs": [
 			{
@@ -424,7 +407,6 @@
 	},
 	{
 		"name": "--- private eval functions ---",
-		"ident": 20,
 		"order": 18,
 		"pvardefs": [
 
@@ -436,7 +418,6 @@
 	},
 	{
 		"name": "loadSampleData",
-		"ident": 14,
 		"order": 19,
 		"pvardefs": [
 
@@ -447,7 +428,6 @@
 	},
 	{
 		"name": "--- private edit functions ---",
-		"ident": 15,
 		"order": 20,
 		"pvardefs": [
 
@@ -458,7 +438,6 @@
 	},
 	{
 		"name": "setEditParams",
-		"ident": 17,
 		"order": 21,
 		"pvardefs": [
 			{
@@ -596,7 +575,6 @@
 	},
 	{
 		"name": "$test",
-		"ident": 19,
 		"order": 22,
 		"pvardefs": [
 			{
@@ -633,7 +611,6 @@
 	},
 	{
 		"name": "testMethod",
-		"ident": 18,
 		"order": 23,
 		"pvardefs": [
 

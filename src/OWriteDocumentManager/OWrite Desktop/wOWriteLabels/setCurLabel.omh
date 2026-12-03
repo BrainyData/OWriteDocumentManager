@@ -12,7 +12,7 @@ Else
 	Do method addLabel (kLabelTypeCustom,cInfoED)
 End If
 If pRedraw
-	Redraw {iLabelsList}
+	Redraw iLabelsList
 	Do $cinst.$setButtons
 	Do method modLabelChanged ("LabelType")
 End If

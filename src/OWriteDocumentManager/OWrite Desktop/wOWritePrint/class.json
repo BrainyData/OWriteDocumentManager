@@ -1,8 +1,10 @@
 {
 	"classtype": "kWindow",
-	"internalversion": 10,
+	"omnisversion": "11.1",
+	"omnisbuild": 111037255,
+	"internalversion": 34,
 	"designtaskname": "Startup_Task",
-	"nextident": 1049,
+	"nextident": 1050,
 	"lastgroupident": 0,
 	"cvardefs": [
 		{
@@ -68,6 +70,13 @@
 			"sublen": 0
 		},
 		{
+			"name": "cvPDFUA",
+			"order": 13,
+			"type": "kBoolean",
+			"subtype": 0,
+			"sublen": 0
+		},
+		{
 			"name": "cvPrintSelected",
 			"order": 2,
 			"type": "kInteger",
@@ -115,7 +124,7 @@
 			"name": "ivOWrite",
 			"order": 1,
 			"type": "kItemref",
-			"subtype": "",
+			"subtype": "$iwindows.window.$objs.owritewindowobject",
 			"sublen": 0
 		},
 		{
@@ -157,14 +166,19 @@
 		"backgroundtheme": "kBGThemeWindow",
 		"backpattern": 0,
 		"bringinfront": true,
+		"canremotedebugwhenlocked": false,
 		"clickbehind": false,
 		"closebox": true,
 		"collectperformancedata": false,
 		"componenticon": 0,
+		"componentinfo": {
+
+		},
 		"componenttype": "kCompStoreHidden",
 		"contextmenu": "",
 		"createdate": "2010-04-23 14:07:53",
 		"desc": "OWrite: document printing utility",
+		"designguides": "",
 		"dockingedge": "kBorderChisel",
 		"dropmode": "kAcceptNone",
 		"edgefloat": "kEFnone",
@@ -177,22 +191,26 @@
 		"growbox": true,
 		"hasmenus": false,
 		"hasstatusbar": false,
-		"height": 445,
+		"height": 468,
 		"helpbutton": false,
 		"helpfile": 0,
 		"horzgrid": 8,
 		"horzscroll": false,
-		"inheritedorder": 1,
+		"inheritedorder": 0,
 		"issubwindow": false,
 		"issupercomponent": false,
 		"keepclicks": true,
-		"left": 634,
+		"left": 1020,
 		"menuedge": "kBorderChisel",
 		"menunames": "",
+		"minheight": 0,
 		"minimizebox": false,
 		"minimizeiconid": 2006,
-		"moddate": "2019-03-28 22:13:39",
+		"minwidth": 0,
+		"moddate": "2025-07-07 14:02:19",
 		"modelessdata": true,
+		"movebehind": true,
+		"osdropflags": "kOSDROPnone",
 		"showascheckedout": true,
 		"showcommands": false,
 		"showgrid": false,
@@ -209,9 +227,10 @@
 		"toolbarnames": "",
 		"toolbaroptions": "kTBOptionNone",
 		"toolbarpos": "kDockingAreaNone",
-		"top": 727,
+		"top": 513,
 		"userinfo": "",
 		"usesheets": false,
+		"vcsrevision": 0,
 		"version": "4.53.00",
 		"vertgrid": 8,
 		"vertscroll": false,
@@ -219,6 +238,7 @@
 		"zoombox": false
 	},
 	"statusbar": {
+		"inherited": false,
 		"properties": {
 			"fieldstyle": "",
 			"font": 1,

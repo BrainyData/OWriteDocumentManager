@@ -1,4 +1,4 @@
-;  Enter your initialization code here
+# Enter your initialization code here
 Set reference ivEditRef to pEditRef
 If len(pDisplayText)
 	Calculate ivDisplayText as pDisplayText
@@ -6,8 +6,8 @@ If len(pDisplayText)
 	Calculate $cinst.$title as 'Insert Web Link'
 	Calculate ivDoUndoOnCancel as kTrue
 Else
-	;  get the info from the objects calculation
-	;  we do this by getting the calculation and evaluating it against this class
+	# get the info from the objects calculation
+	# we do this by getting the calculation and evaluating it against this class
 	Calculate ivDisplayText as ivEditRef.$curobjdisplay
 	Calculate ivURLText as eval(ivEditRef.$curobjclickcalc)
 	Calculate ivTooltip as ivEditRef.$curobjtooltip

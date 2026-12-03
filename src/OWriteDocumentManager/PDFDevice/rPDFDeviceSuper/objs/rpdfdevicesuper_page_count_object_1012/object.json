@@ -6,6 +6,9 @@
 	"componentctrl": "Page Count Object",
 	"properties": {
 		"align": "kCenterJst",
+		"componentinfo": {
+
+		},
 		"countfirst": false,
 		"desgroup": 0,
 		"deslock": false,
@@ -22,6 +25,8 @@
 		"nolineifempty": false,
 		"noreload": false,
 		"prefix": "",
+		"readingordergrp": 0,
+		"readingorderindex": 0,
 		"suffix": "",
 		"textcolor": "kColorDefault",
 		"totalsifnoline": false,

@@ -5,13 +5,18 @@
 	"componentlib": "JPEG Library",
 	"componentctrl": "JPEG Control",
 	"properties": {
+		"alt": "",
 		"calculated": false,
+		"componentinfo": {
+
+		},
 		"dataname": "fPDFPicts.pict",
 		"effect": "kBorderNone",
 		"fast": false,
 		"fontextra": 0,
 		"height": 5.997,
 		"horzdpi": 0,
+		"jpegborderradius": 0,
 		"keepaspectratio": false,
 		"left": 5.827,
 		"lineno": 56,
@@ -20,6 +25,8 @@
 		"noscale": false,
 		"nosmooth": false,
 		"path": "",
+		"readingordergrp": 0,
+		"readingorderindex": 0,
 		"text": "",
 		"totalsifnoline": false,
 		"userinfo": "",

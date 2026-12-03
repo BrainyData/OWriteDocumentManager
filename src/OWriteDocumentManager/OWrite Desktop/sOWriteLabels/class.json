@@ -1,9 +1,14 @@
 {
 	"classtype": "kSchema",
-	"internalversion": 1,
+	"omnisversion": "11.1",
+	"omnisbuild": 111037255,
+	"internalversion": 2,
 	"nextident": 32008,
 	"properties": {
 		"componenticon": 0,
+		"componentinfo": {
+
+		},
 		"componenttype": "kCompStoreHidden",
 		"createdate": "2010-04-23 14:07:49",
 		"createinstancewhensubtype": true,
@@ -15,6 +20,7 @@
 		"servertablename": "OWRITE_LABELS",
 		"showascheckedout": false,
 		"userinfo": "",
+		"vcsrevision": 0,
 		"version": "4.00.08"
 	}
 }

@@ -1,7 +1,6 @@
 [
 	{
 		"name": "$construct",
-		"ident": 1,
 		"order": 1,
 		"pvardefs": [
 
@@ -12,7 +11,6 @@
 	},
 	{
 		"name": "$destruct",
-		"ident": 2,
 		"order": 2,
 		"pvardefs": [
 
@@ -23,7 +21,6 @@
 	},
 	{
 		"name": "--- compare documents methods ---",
-		"ident": 8,
 		"order": 3,
 		"pvardefs": [
 
@@ -35,7 +32,6 @@
 	},
 	{
 		"name": "$compare",
-		"ident": 9,
 		"order": 4,
 		"pvardefs": [
 			{
@@ -89,7 +85,6 @@
 	},
 	{
 		"name": "$compareList",
-		"ident": 10,
 		"order": 5,
 		"pvardefs": [
 			{
@@ -149,7 +144,6 @@
 	},
 	{
 		"name": "$compareListRow",
-		"ident": 11,
 		"order": 6,
 		"pvardefs": [
 			{
@@ -246,7 +240,6 @@
 	},
 	{
 		"name": "$rowText",
-		"ident": 12,
 		"order": 7,
 		"pvardefs": [
 			{
@@ -277,7 +270,6 @@
 	},
 	{
 		"name": "--- tracelog methods ---",
-		"ident": 7,
 		"order": 8,
 		"pvardefs": [
 
@@ -289,7 +281,6 @@
 	},
 	{
 		"name": "$clear",
-		"ident": 0,
 		"order": 9,
 		"pvardefs": [
 
@@ -300,7 +291,6 @@
 	},
 	{
 		"name": "$addtraceline",
-		"ident": 3,
 		"order": 10,
 		"pvardefs": [
 			{
@@ -364,7 +354,6 @@
 	},
 	{
 		"name": "$addinspectvalue",
-		"ident": 15,
 		"order": 11,
 		"pvardefs": [
 			{
@@ -406,7 +395,6 @@
 	},
 	{
 		"name": "$addtracelink",
-		"ident": 14,
 		"order": 12,
 		"pvardefs": [
 			{
@@ -462,7 +450,6 @@
 	},
 	{
 		"name": "$inc_indent",
-		"ident": 4,
 		"order": 13,
 		"pvardefs": [
 			{
@@ -480,7 +467,6 @@
 	},
 	{
 		"name": "$dec_indent",
-		"ident": 5,
 		"order": 14,
 		"pvardefs": [
 
@@ -491,7 +477,6 @@
 	},
 	{
 		"name": "$get_error_cnt",
-		"ident": 6,
 		"order": 15,
 		"pvardefs": [
 			{
@@ -515,7 +500,6 @@
 	},
 	{
 		"name": "$inspect",
-		"ident": 13,
 		"order": 16,
 		"pvardefs": [
 			{

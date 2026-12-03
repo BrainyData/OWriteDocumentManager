@@ -1,7 +1,6 @@
 [
 	{
 		"name": "$event",
-		"ident": 0,
 		"order": 1,
 		"clientexec": true,
 		"pvardefs": [
@@ -14,7 +13,6 @@
 	},
 	{
 		"name": "$show",
-		"ident": 3,
 		"order": 2,
 		"clientexec": true,
 		"pvardefs": [
@@ -32,7 +30,6 @@
 	},
 	{
 		"name": "$insert",
-		"ident": 1,
 		"order": 3,
 		"clientexec": true,
 		"pvardefs": [
@@ -87,7 +84,6 @@
 	},
 	{
 		"name": "$cancel",
-		"ident": 2,
 		"order": 4,
 		"clientexec": true,
 		"pvardefs": [

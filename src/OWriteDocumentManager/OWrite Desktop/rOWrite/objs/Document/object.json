@@ -5,6 +5,9 @@
 	"componentlib": "OWrite",
 	"componentctrl": "OWrite Report Object",
 	"properties": {
+		"componentinfo": {
+
+		},
 		"dataname": "ivDocData",
 		"desgroup": 0,
 		"deslock": false,

@@ -1,19 +1,19 @@
-;  PURPOSE:     ;; export calculated field object
-;  USAGE:     ;; called by ...$writeobjs
-;  SUB-CLASSING:     ;; sub-class this method to export calculated field data
+# PURPOSE: ## export calculated field object
+# USAGE: ## called by ...$writeobjs
+# SUB-CLASSING: ## sub-class this method to export calculated field data
 
-;  export calculated field data ---
+# export calculated field data ---
 
-;  --- start Omnis TEXT buffer
+# --- start Omnis TEXT buffer
 Do method $cinst.$buffer_start Returns #F
 If flag true
 	
-	;  --- open calculated field dictionary
-	Text: {[ivIndent]<key>[$cinst.$objtype_tostring(pObjType)]</key>} (Linefeed)
-	Text: {[ivIndent]<dict>} (Linefeed)
+	# --- open calculated field dictionary
+	Text:[ivIndent]<key>[$cinst.$objtype_tostring(pObjType)]</key>(Linefeed)
+	Text:[ivIndent]<dict>(Linefeed)
 	Do method Indent (kTrue)
 	
-	;  --- export calculated field properties
+	# --- export calculated field properties
 	Do method $cinst.$buffer_property ("ObjPos",'integer',pObjPos)
 	Do method $cinst.$buffer_property ("ObjWidth",'pridim',pObjWidth)
 	Do method $cinst.$buffer_property ("ObjHeight",'pridim',pObjHeight)
@@ -29,11 +29,11 @@ If flag true
 	Do method $cinst.$buffer_property ("ObjClickCalc",'utf8',pObjClickCalc)
 	Do method $cinst.$buffer_property ("ObjUserData",'data',pObjUserData)
 	
-	;  --- close calculated field dictionary
+	# --- close calculated field dictionary
 	Do method Indent (kFalse)
-	Text: {[ivIndent]</dict>} (Linefeed)
+	Text:[ivIndent]</dict>(Linefeed)
 	
-	;  --- close Omnis text buffer     ;; if not nested, writes buffer to output
+	# --- close Omnis text buffer ## if not nested, writes buffer to output
 	Do method $cinst.$buffer_end Returns #F
 	
 End If

@@ -1,7 +1,6 @@
 [
 	{
 		"name": "$construct",
-		"ident": 1,
 		"order": 1,
 		"pvardefs": [
 			{
@@ -35,7 +34,6 @@
 	},
 	{
 		"name": "$destruct",
-		"ident": 2,
 		"order": 2,
 		"pvardefs": [
 
@@ -46,7 +44,6 @@
 	},
 	{
 		"name": "New Method",
-		"ident": 0,
 		"order": 3,
 		"pvardefs": [
 

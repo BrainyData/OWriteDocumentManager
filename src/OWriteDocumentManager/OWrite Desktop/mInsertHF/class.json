@@ -1,6 +1,8 @@
 {
 	"classtype": "kMenu",
-	"internalversion": 1,
+	"omnisversion": "11.1",
+	"omnisbuild": 111037255,
+	"internalversion": 3,
 	"designtaskname": "Startup_Task",
 	"nextident": 1024,
 	"cvardefs": [
@@ -10,10 +12,15 @@
 
 	],
 	"properties": {
+		"canremotedebugwhenlocked": false,
 		"collectperformancedata": false,
 		"componenticon": 0,
+		"componentinfo": {
+
+		},
 		"componenttype": "kCompStoreHidden",
 		"createdate": "2010-04-23 14:07:46",
+		"defaulticoncolor": "kColorDefault",
 		"desc": "OWrite: insert menu for header & footer example",
 		"editor": "",
 		"editordata": "",
@@ -23,7 +30,7 @@
 		"helptext": "",
 		"inheritedorder": 0,
 		"issupercomponent": false,
-		"moddate": "2015-09-03 09:39:59",
+		"moddate": "2023-03-20 11:58:32",
 		"showascheckedout": false,
 		"title": {
 			"type": 0,
@@ -31,6 +38,7 @@
 		},
 		"userinfo": "",
 		"users": "12345678",
+		"vcsrevision": 0,
 		"version": "4.00.08"
 	}
 }

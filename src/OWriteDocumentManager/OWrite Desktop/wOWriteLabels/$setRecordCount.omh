@@ -1,4 +1,4 @@
-;  this shows the record count in the first help pane.  Replace if you want something else in that pane
+# this shows the record count in the first help pane.  Replace if you want something else in that pane
 
 Calculate cnt as refDataList.$linecount*cInfoED.ContentCopies
 If cnt>0
@@ -11,4 +11,4 @@ If cnt>0
 Else
 	Calculate refRecordCountPane.$text as 'no labels to print'
 End If
-;  Do $cinst.$setRecordPaneWidth
+# Do $cinst.$setRecordPaneWidth

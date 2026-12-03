@@ -5,7 +5,7 @@ Else
 	Set reference ivOWriteRef to $iwindows.wOWrite.$objs.Edit.$ref
 End If
 
-;  build our page list
+# build our page list
 Calculate cnt as ivOWriteRef.$::pagecount
 Do ivPageList.$define(ivPage)
 For i from 1 to cnt step 1
@@ -13,7 +13,7 @@ For i from 1 to cnt step 1
 End For
 Calculate ivPageList.$line as 1
 
-;  inititialize size list
-Calculate refSizeList.$line as 5     ;; change20190215_1
+# inititialize size list
+Calculate refSizeList.$line as 5 ## change20190215_1
 
 Do method TakeSnapshot

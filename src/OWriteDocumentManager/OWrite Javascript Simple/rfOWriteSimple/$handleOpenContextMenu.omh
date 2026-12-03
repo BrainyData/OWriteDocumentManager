@@ -1,7 +1,7 @@
-;       ;; change20181218_1 - added method for rmOWriteSimpleContext menu (implements subset of options taken from document manager example)
+# ## change20181218_1 - added method for rmOWriteSimpleContext menu (implements subset of options taken from document manager example)
 
 
-;  our simple context menu consists of basic insert options only
+# our simple context menu consists of basic insert options only
 Calculate curObjNone as pOWrite.$curobjtype=kWriObjTypeNone
 Calculate curObjNoneOrCell as pOWrite.$curobjtype=kWriObjTypeNone|pOWrite.$curobjtype=kWriObjTypeTableCell
 Calculate curObjNoneCellOrHF as pOWrite.$curobjtype=kWriObjTypeNone|pOWrite.$curobjtype=kWriObjTypeTableCell|pOWrite.$curobjtype=kWriObjTypeHeadFoot

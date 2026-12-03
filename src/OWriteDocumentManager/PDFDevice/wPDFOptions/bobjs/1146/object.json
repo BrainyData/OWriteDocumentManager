@@ -3,10 +3,13 @@
 	"order": 16421,
 	"objtype": "kLine",
 	"properties": {
-		"bordercolor": "kColorDefault",
+		"bordercolor": "RGBA(kColorDefault,255)",
+		"componentinfo": {
+
+		},
 		"designactive": true,
 		"edgefloat": "kEFnone",
-		"effect": "kBorderChisel",
+		"effect": "kBorderNone",
 		"fieldstyle": "",
 		"height": 206,
 		"left": 139,

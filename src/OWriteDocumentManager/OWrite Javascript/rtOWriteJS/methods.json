@@ -1,7 +1,6 @@
 [
 	{
 		"name": "$construct",
-		"ident": 0,
 		"order": 1,
 		"pvardefs": [
 			{
@@ -19,7 +18,6 @@
 	},
 	{
 		"name": "$destruct",
-		"ident": 1,
 		"order": 2,
 		"pvardefs": [
 
@@ -30,7 +28,6 @@
 	},
 	{
 		"name": "$openurl",
-		"ident": 2,
 		"order": 4,
 		"desc": "23_09_2011_CHANGE_1 new method",
 		"pvardefs": [
@@ -70,7 +67,6 @@
 	},
 	{
 		"name": "$pdfoutput",
-		"ident": 3,
 		"order": 5,
 		"pvardefs": [
 			{
@@ -88,7 +84,6 @@
 	},
 	{
 		"name": "$pdfmime",
-		"ident": 4,
 		"order": 6,
 		"pvardefs": [
 

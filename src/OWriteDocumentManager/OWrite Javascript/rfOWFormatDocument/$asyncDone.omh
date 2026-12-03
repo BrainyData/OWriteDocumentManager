@@ -1,0 +1,31 @@
+# called by parent form when our evAsyncDone event is received by the owrite $event method
+Switch pAsyncId
+	Case "find"
+		If not(pAsyncResultData)
+			# search failed
+			If ivSearchTextFound=pAsyncData
+				# after a successfull search, failure means we have wrapped around to were we
+				# ## started searching with a "New" search mode
+				OK message {Finished [_searching_for] "[pAsyncData]"}
+			Else
+				# no matches found at all
+				OK message {No matches found [_searching_for] "[pAsyncData]"}
+			End If
+			Calculate ivSearchTextFound as ''
+			Do method setReplaceButtonStates
+		Else
+			# we found something
+			Calculate ivSearchTextFound as pAsyncData
+			Do method setReplaceButtonStates
+		End If
+	Case "replace"
+		# nothing to do really
+	Case "replaceAll"
+		If pAsyncResultData
+			# some occurrences have been replaced (pAsyncResultData has the count)
+			OK message {Replaced [pAsyncResultData] [_occurrences_of] "[pAsyncData]"}
+		Else
+			# nothing has been replaced
+			OK message {No [_occurrences_of] "[pAsyncData]" found}
+		End If
+End Switch

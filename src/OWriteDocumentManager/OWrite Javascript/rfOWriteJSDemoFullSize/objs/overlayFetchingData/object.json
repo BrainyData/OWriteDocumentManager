@@ -5,6 +5,7 @@
 	"componentlib": "jsHtml",
 	"componentctrl": "HTML Object",
 	"properties": {
+		"active": true,
 		"align": "kCenterJst",
 		"alpha": 255,
 		"autoscroll": false,
@@ -12,10 +13,14 @@
 		"backcolor": "kBlack",
 		"bordercolor": "kBlack",
 		"borderradius": "0",
+		"componentinfo": {
+
+		},
 		"contextmenu": "",
 		"cssclassname": "",
 		"ctrlname": "",
 		"dataname": "",
+		"defaultinactiveappearance": true,
 		"desgroup": 0,
 		"designactive": true,
 		"deslock": false,
@@ -31,21 +36,27 @@
 		"horzscroll": false,
 		"html": "<div %d %b %e style=\"%f%z%s%j%t%v%h vertical-align:middle;\"><p>fetching data...</p></div>",
 		"linestyle": 1,
+		"nexttabobject": "",
 		"objlink": 0,
 		"preventlayoutanimation": false,
+		"removefromtaborder": false,
+		"showruntimepreview": true,
+		"sidepanel": false,
+		"sidepanelmode": "kSidePanelModeNone",
 		"textcolor": "kWhite",
 		"tooltip": "",
 		"userinfo": "",
 		"vertscroll": false,
-		"visible": false
+		"visible": false,
+		"wraptext": true
 	},
 	"screensizes": [
 		{
 			"name": "kSSZDesktop",
-			"left": 1224,
-			"top": 1038,
+			"left": 1240,
+			"top": 1100,
 			"width": 32,
-			"height": 32,
+			"height": 33,
 			"edgefloat": "kEFall",
 			"dragborder": false,
 			"errortextpos": "kJSErrorTextPosUnder"

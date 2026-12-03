@@ -1,1 +1,1 @@
-Do inherited      ;; we need to call the super class $destruct to update the 'Spell' menu accordingly
+Do inherited ## we need to call the super class $destruct to update the 'Spell' menu accordingly

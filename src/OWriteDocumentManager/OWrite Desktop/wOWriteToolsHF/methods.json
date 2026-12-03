@@ -1,7 +1,6 @@
 [
 	{
 		"name": "$construct",
-		"ident": 1,
 		"order": 1,
 		"pvardefs": [
 			{
@@ -27,7 +26,6 @@
 	},
 	{
 		"name": "$destruct",
-		"ident": 2,
 		"order": 2,
 		"pvardefs": [
 
@@ -38,7 +36,6 @@
 	},
 	{
 		"name": "$control",
-		"ident": 3,
 		"order": 3,
 		"pvardefs": [
 
@@ -49,8 +46,7 @@
 	},
 	{
 		"name": "setButtonStates",
-		"ident": 7,
-		"order": 5,
+		"order": 4,
 		"pvardefs": [
 
 		],
@@ -75,8 +71,7 @@
 	},
 	{
 		"name": "insertInfoField",
-		"ident": 0,
-		"order": 6,
+		"order": 5,
 		"pvardefs": [
 			{
 				"name": "pType",
@@ -92,8 +87,67 @@
 		]
 	},
 	{
+		"name": "insertInfoFieldMenu",
+		"order": 6,
+		"desc": "change_20190626 - new info types",
+		"pvardefs": [
+			{
+				"name": "pType",
+				"order": 1,
+				"type": "kInteger",
+				"subtype": "k32bitint",
+				"sublen": 0,
+				"param": 1
+			}
+		],
+		"lvardefs": [
+			{
+				"name": "Flags",
+				"order": 5,
+				"type": "kInteger",
+				"subtype": "k32bitint",
+				"sublen": 0
+			},
+			{
+				"name": "hwnd",
+				"order": 7,
+				"type": "kInteger",
+				"subtype": "k64bitint",
+				"sublen": 0,
+				"desc": "now must always pass a $hwnd to OWrite.$popupmenulist - change_2020_11_22__1"
+			},
+			{
+				"name": "ID",
+				"order": 4,
+				"type": "kInteger",
+				"subtype": "k32bitint",
+				"sublen": 0
+			},
+			{
+				"name": "lMenuList",
+				"order": 6,
+				"type": "kCharacter",
+				"subtype": "kSimplechar",
+				"sublen": 100000000
+			},
+			{
+				"name": "menuList",
+				"order": 2,
+				"type": "kList",
+				"subtype": "",
+				"sublen": 0
+			},
+			{
+				"name": "Text",
+				"order": 3,
+				"type": "kCharacter",
+				"subtype": "kSimplechar",
+				"sublen": 100000000
+			}
+		]
+	},
+	{
 		"name": "nextPrevHeaderFooter",
-		"ident": 4,
 		"order": 7,
 		"pvardefs": [
 			{

@@ -6,6 +6,9 @@
 		"backcolor": "kColorBackFill",
 		"backpattern": 15,
 		"bordercolor": "kColorFrame",
+		"componentinfo": {
+
+		},
 		"designactive": true,
 		"edgefloat": "kEFall",
 		"effect": "kBorderEmbossedChisel",

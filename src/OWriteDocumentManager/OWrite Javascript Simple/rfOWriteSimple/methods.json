@@ -1,7 +1,6 @@
 [
 	{
 		"name": "$construct",
-		"ident": 1,
 		"order": 1,
 		"clientexec": false,
 		"pvardefs": [
@@ -13,7 +12,6 @@
 	},
 	{
 		"name": "$destruct",
-		"ident": 2,
 		"order": 2,
 		"clientexec": false,
 		"pvardefs": [
@@ -25,7 +23,6 @@
 	},
 	{
 		"name": "$serverNewDocument",
-		"ident": 0,
 		"order": 3,
 		"clientexec": false,
 		"pvardefs": [
@@ -37,7 +34,6 @@
 	},
 	{
 		"name": "$serverBuildFontList",
-		"ident": 3,
 		"order": 4,
 		"clientexec": false,
 		"pvardefs": [
@@ -70,7 +66,6 @@
 	},
 	{
 		"name": "$serverBuildHeaderBanner",
-		"ident": 18,
 		"order": 5,
 		"clientexec": false,
 		"pvardefs": [
@@ -123,7 +118,6 @@
 	},
 	{
 		"name": "$serverSaveData",
-		"ident": 4,
 		"order": 6,
 		"clientexec": false,
 		"pvardefs": [
@@ -135,7 +129,6 @@
 	},
 	{
 		"name": "$serverSaveData_return",
-		"ident": 5,
 		"order": 7,
 		"clientexec": true,
 		"pvardefs": [
@@ -147,7 +140,6 @@
 	},
 	{
 		"name": "$serverMergeData",
-		"ident": 6,
 		"order": 8,
 		"clientexec": false,
 		"pvardefs": [
@@ -159,7 +151,6 @@
 	},
 	{
 		"name": "$serverMergeData_return",
-		"ident": 7,
 		"order": 9,
 		"clientexec": true,
 		"pvardefs": [
@@ -171,7 +162,6 @@
 	},
 	{
 		"name": "$serverClearData",
-		"ident": 8,
 		"order": 10,
 		"clientexec": false,
 		"pvardefs": [
@@ -183,7 +173,6 @@
 	},
 	{
 		"name": "$serverClearData_return",
-		"ident": 9,
 		"order": 11,
 		"clientexec": true,
 		"pvardefs": [
@@ -195,7 +184,6 @@
 	},
 	{
 		"name": "$serverPrintData",
-		"ident": 10,
 		"order": 12,
 		"clientexec": false,
 		"pvardefs": [
@@ -213,7 +201,6 @@
 	},
 	{
 		"name": "$serverPrintData_return",
-		"ident": 11,
 		"order": 13,
 		"clientexec": true,
 		"pvardefs": [
@@ -226,7 +213,6 @@
 	},
 	{
 		"name": "$clientReplaceAll",
-		"ident": 15,
 		"order": 14,
 		"clientexec": true,
 		"pvardefs": [
@@ -259,7 +245,6 @@
 	},
 	{
 		"name": "$serverReplaceAll",
-		"ident": 16,
 		"order": 15,
 		"clientexec": false,
 		"pvardefs": [
@@ -286,7 +271,6 @@
 	},
 	{
 		"name": "$handleOpenContextMenu",
-		"ident": 12,
 		"order": 16,
 		"clientexec": true,
 		"pvardefs": [
@@ -340,7 +324,6 @@
 	},
 	{
 		"name": "$handleExecContextMenu",
-		"ident": 13,
 		"order": 17,
 		"clientexec": true,
 		"pvardefs": [
@@ -408,7 +391,6 @@
 	},
 	{
 		"name": "$owriteInsertObject",
-		"ident": 14,
 		"order": 18,
 		"clientexec": true,
 		"pvardefs": [

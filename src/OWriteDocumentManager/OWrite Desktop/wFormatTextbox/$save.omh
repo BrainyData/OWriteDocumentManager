@@ -1,8 +1,8 @@
-;  overide this method to save all the properties     ;; called by the apply button
-;  before saving your properties call the inherited method
-;  example:
-;  Do inherited
-;  Do $cinst.$saveProperty(ivEditObjRef.$property_name.$ref,window_object_reference)
+# overide this method to save all the properties ## called by the apply button
+# before saving your properties call the inherited method
+# example:
+# Do inherited
+# Do $cinst.$saveProperty(ivEditObjRef.$property_name.$ref,window_object_reference)
 
 Do inherited
 Do $cinst.$saveProperty(ivEditObjRef.$curobjfmt.$ref,refObjFmt)
@@ -17,11 +17,12 @@ Do $cinst.$saveProperty(ivEditObjRef.$curobjleftmargin.$ref,refMgLeft)
 Do $cinst.$saveProperty(ivEditObjRef.$curobjtopmargin.$ref,refMgTop)
 Do $cinst.$saveProperty(ivEditObjRef.$curobjrightmargin.$ref,refMgRight)
 Do $cinst.$saveProperty(ivEditObjRef.$curobjbottommargin.$ref,refMgBottom)
+Do $cinst.$saveProperty(ivEditObjRef.$curobjevalmaxheight.$ref,refEvalMaxHeight) ## change_2020_12_01__1
 
-;  CHANGE_V3A10 begins
-;  $curobjdata is now obsolete and has been replaced by seperate properties
+# CHANGE_V3A10 begins
+# $curobjdata is now obsolete and has been replaced by seperate properties
 Do $cinst.$saveProperty_calculations(refName,refDisplayName,refCalculation,#NULL,#NULL)
-;  CHANGE_V3A10 ends
+# CHANGE_V3A10 ends
 
 Do $cinst.$saveProperty(ivEditObjRef.$curobjtooltip.$ref,refTooltip)
 Do $cinst.$saveProperty(ivEditObjRef.$curobjautosize.$ref,refAutoSize)

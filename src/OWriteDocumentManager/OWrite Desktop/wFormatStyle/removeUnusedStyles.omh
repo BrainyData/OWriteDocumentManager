@@ -1,8 +1,8 @@
-;  make list of styles that can be removed
+# make list of styles that can be removed
 Calculate savedCurStyle as ivStyleList.ivStyleName
 For ivStyleList.$line from 1 to ivStyleList.$linecount step 1
 	Calculate name as ivStyleList.ivStyleName
-	Do ivEditObjRef.$removestyle(name,kTrue) Returns error     ;; second parameter indicates this is a test only
+	Do ivEditObjRef.$removestyle(name,kTrue) Returns error ## second parameter indicates this is a test only
 	If not(error)
 		Calculate delStyles as con(delStyles,'//"',name,'"')
 		Calculate ivStyleList.[ivStyleList.$line].$selected as kTrue

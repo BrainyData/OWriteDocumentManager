@@ -1,4 +1,4 @@
-;  Enter your initialization code here
+# Enter your initialization code here
 Calculate ivName as pName
 Calculate ivGroup as pGroup
 If not(pCanEditGroup)

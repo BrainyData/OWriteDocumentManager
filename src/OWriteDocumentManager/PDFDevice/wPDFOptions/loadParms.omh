@@ -1,16 +1,16 @@
-;  get row variable with all device parameters
+# get row variable with all device parameters
 Calculate ivParams as $devices.[kDevPdf].$getparam(kDevPdfAll)
 
-;  have seperate field that shows levels of outlines
+# have seperate field that shows levels of outlines
 Calculate ivOLLevels as ivParams.Outlines.$linecount
-;
-;  special case for color button, page layout and mode
+#
+# special case for color button, page layout and mode
 Calculate refWMTextColor.$contents as ivParams.WMTextColor
-Do ivWMFontList.$search($ref.C1=ivParams.WMFont,kTrue,kFalse,kFalse,kFalse) Returns ivWMFontList.$line     ;; 2011_09_21_change_1
+Do ivWMFontList.$search($ref.C1=ivParams.WMFont,kTrue,kFalse,kFalse,kFalse) Returns ivWMFontList.$line ## 2011_09_21_change_1
 Calculate refPageLayout.$contents as ivParams.PageLayout
 Calculate refPageMode.$contents as ivParams.PageMode
 
-;  set security permissions
+# set security permissions
 Calculate permissionBits as ivParams.Permissions
 Calculate ivPermPrint as 0<>bitand(permissionBits,kDevPdfPermPrint)
 Calculate ivPermModify as 0<>bitand(permissionBits,kDevPdfPermModify)
@@ -21,5 +21,19 @@ Calculate ivPermExtract as 0<>bitand(permissionBits,kDevPdfPermExtract)
 Calculate ivPermAssemble as 0<>bitand(permissionBits,kDevPdfPermAssemble)
 Calculate ivPermPrintFull as 0<>bitand(permissionBits,kDevPdfPermPrintFull)
 
-;  enable/disable controls
+# PDF Profiles (was PdfaEnabled, now must use a pick list to set the profile intend)
+Do ivProfileList.$define(profileDesc,profileValue)
+Do ivProfileList.$add(con("PDF Basic (1.4): ",kDevPdfProfileDefault.$desc),kDevPdfProfileDefault)
+Do ivProfileList.$add(con("PDF/A1b (1.4): ",kDevPdfProfileA1b.$desc),kDevPdfProfileA1b)
+Do ivProfileList.$add(con("PDF/A1a (1.4): ",kDevPdfProfileA1a.$desc),kDevPdfProfileA1a)
+Do ivProfileList.$add(con("PDF/A2b (1.7): ",kDevPdfProfileA2b.$desc),kDevPdfProfileA2b)
+Do ivProfileList.$add(con("PDF/A2a (1.7): ",kDevPdfProfileA2a.$desc),kDevPdfProfileA2a)
+Do ivProfileList.$add(con("PDF/A2u (1.7): ",kDevPdfProfileA2u.$desc),kDevPdfProfileA2u)
+Do ivProfileList.$add(con("PDF/A3b (1.7): ",kDevPdfProfileA3b.$desc),kDevPdfProfileA3b)
+Do ivProfileList.$add(con("PDF/A3a (1.7): ",kDevPdfProfileA3a.$desc),kDevPdfProfileA3a)
+Do ivProfileList.$add(con("PDF/A3u (1.7): ",kDevPdfProfileA3u.$desc),kDevPdfProfileA3u)
+Do ivProfileList.$add(con("PDF/UA1 (1.7): ",kDevPdfProfileUA1.$desc),kDevPdfProfileUA1)
+Do ivProfileList.$search($ref.C2=ivParams.PdfProfile,kTrue,kFalse,kFalse,kFalse)
+
+# enable/disable controls
 Do method setControls

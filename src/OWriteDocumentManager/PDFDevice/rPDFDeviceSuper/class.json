@@ -1,6 +1,8 @@
 {
 	"classtype": "kReport",
-	"internalversion": 2,
+	"omnisversion": "11.1",
+	"omnisbuild": 111037255,
+	"internalversion": 6,
 	"designtaskname": "Startup_Task",
 	"nextident": 1013,
 	"lastgroupident": 0,
@@ -44,8 +46,12 @@
 		"borderpos": "kBordPosMargins",
 		"bottommargin": 0.5,
 		"callprintonexport": false,
+		"canremotedebugwhenlocked": false,
 		"collectperformancedata": false,
 		"componenticon": 0,
+		"componentinfo": {
+
+		},
 		"componenttype": "kCompStoreHidden",
 		"copies": 0,
 		"createdate": "2010-04-23 14:07:49",
@@ -72,7 +78,7 @@
 		"macosdesttype": "kPrinter",
 		"mainfile": "",
 		"mainlist": "",
-		"moddate": "2018-06-20 09:59:28",
+		"moddate": "2026-12-03 00:43:19",
 		"orientation": "kOrientDefault",
 		"pagesetupdata": {
 			"$base64": ""
@@ -91,6 +97,7 @@
 		"sizetogrid": false,
 		"topmargin": 0.5,
 		"userinfo": "",
+		"vcsrevision": 0,
 		"version": "4.60.00",
 		"vertdpi": 0,
 		"vertoffset": 0.0

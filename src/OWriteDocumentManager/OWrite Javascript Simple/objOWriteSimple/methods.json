@@ -1,7 +1,6 @@
 [
 	{
 		"name": "$=== objOWriteSimple",
-		"ident": 1,
 		"order": 1,
 		"pvardefs": [
 
@@ -13,7 +12,6 @@
 	},
 	{
 		"name": "$mergedata",
-		"ident": 0,
 		"order": 2,
 		"pvardefs": [
 			{
@@ -40,7 +38,6 @@
 	},
 	{
 		"name": "$printdocument",
-		"ident": 3,
 		"order": 3,
 		"pvardefs": [
 			{
@@ -78,7 +75,6 @@
 	},
 	{
 		"name": "$getData",
-		"ident": 4,
 		"order": 4,
 		"pvardefs": [
 			{
@@ -112,7 +108,6 @@
 	},
 	{
 		"name": "$getDataList",
-		"ident": 5,
 		"order": 5,
 		"pvardefs": [
 			{

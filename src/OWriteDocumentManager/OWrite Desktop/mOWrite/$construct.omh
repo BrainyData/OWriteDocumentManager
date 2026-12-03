@@ -1,2 +1,2 @@
-;  Enter your initialization code here
+# Enter your initialization code here
 Calculate $cinst.$objs.OWriteWeb.$enabled as $ctask.tvCanDoOWriteWeb

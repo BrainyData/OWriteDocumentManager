@@ -1,7 +1,6 @@
 [
 	{
 		"name": "$construct",
-		"ident": 1,
 		"order": 1,
 		"pvardefs": [
 			{
@@ -20,7 +19,6 @@
 	},
 	{
 		"name": "$destruct",
-		"ident": 2,
 		"order": 2,
 		"pvardefs": [
 
@@ -31,7 +29,6 @@
 	},
 	{
 		"name": "defineColumnDetailsList",
-		"ident": 0,
 		"order": 3,
 		"pvardefs": [
 
@@ -69,7 +66,6 @@
 	},
 	{
 		"name": "loadDataLists",
-		"ident": 3,
 		"order": 4,
 		"pvardefs": [
 
@@ -128,7 +124,6 @@
 	},
 	{
 		"name": "setColumnDetails",
-		"ident": 5,
 		"order": 5,
 		"pvardefs": [
 			{
@@ -146,7 +141,6 @@
 	},
 	{
 		"name": "calcCellWidth",
-		"ident": 6,
 		"order": 6,
 		"pvardefs": [
 
@@ -157,7 +151,6 @@
 	},
 	{
 		"name": "calcMinRows",
-		"ident": 4,
 		"order": 7,
 		"pvardefs": [
 
@@ -175,7 +168,6 @@
 	},
 	{
 		"name": "setFields",
-		"ident": 10,
 		"order": 8,
 		"pvardefs": [
 
@@ -201,7 +193,6 @@
 	},
 	{
 		"name": "insertTable",
-		"ident": 11,
 		"order": 9,
 		"pvardefs": [
 
@@ -267,7 +258,6 @@
 	},
 	{
 		"name": "$::paperwidth",
-		"ident": 7,
 		"order": 10,
 		"pvardefs": [
 
@@ -278,7 +268,6 @@
 	},
 	{
 		"name": "$::leftmargin",
-		"ident": 8,
 		"order": 11,
 		"pvardefs": [
 
@@ -289,7 +278,6 @@
 	},
 	{
 		"name": "$::rightmargin",
-		"ident": 9,
 		"order": 12,
 		"pvardefs": [
 

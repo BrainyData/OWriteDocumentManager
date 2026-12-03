@@ -1,6 +1,6 @@
-;  overide this method to initialize the window     ;; called by $construct
-;       ;; you must call the inherited method
-;  we like to operate in same measure as OWrite is displaying
+# overide this method to initialize the window ## called by $construct
+# ## you must call the inherited method
+# we like to operate in same measure as OWrite is displaying
 If ivIsSubWindow
 	Calculate $root.$prefs.$usecms as pEditObjRef.$showcms
 	Set reference ivEditObjRef to pEditObjRef.$ref
@@ -8,7 +8,7 @@ If ivIsSubWindow
 	Calculate ivIsForFind as pIsForFind
 End If
 
-;  position our buttons
+# position our buttons
 Calculate refButtRevert.$top as $cwind.$height-32
 Calculate refButtCancel.$top as $cwind.$height-32
 Calculate refButtApply.$top as $cwind.$height-32

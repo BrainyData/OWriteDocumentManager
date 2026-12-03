@@ -14,14 +14,14 @@ If ivFindList.$linecount
 	If bell&ivSelectionShown
 		Sound bell
 		Calculate #1 as #CT
-		While abs(#1-#CT)<60     ;; wait one second
+		While abs(#1-#CT)<60 ## wait one second
 		End While
 	End If
 	Do ivFindObj.$setresultlist(ivFindList)
 Else
 	Calculate ivFindObj.$multiselection as kTrue
 	Calculate ivFindObj.$text as ivFindText
-	Do refOWrite.$findinit(ivFindObj.$owriteobj,kTrue)     ;; kTrue = entire document
+	Do refOWrite.$findinit(ivFindObj.$owriteobj,kTrue) ## kTrue = entire document
 	Do refOWrite.$findnext(ivFindObj.$owriteobj)
 End If
 Do ivFindObj.$getresultlist(ivFindList)

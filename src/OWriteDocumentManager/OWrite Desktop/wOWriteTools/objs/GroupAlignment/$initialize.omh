@@ -1,4 +1,4 @@
-;  fix radio button groups inside a container
+# fix radio button groups inside a container
 Calculate dataname as con(iFRefOWrite.$fullname,'.$curalign')
 Calculate $cfield.$objs.FmtAlignLeft.$dataname as dataname
 Calculate $cfield.$objs.FmtAlignCenter.$dataname as dataname

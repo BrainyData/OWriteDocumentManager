@@ -1,4 +1,4 @@
-On evClick     ;; Event Parameters - pRow( Itemreference )
+On evClick ## Event Parameters - pRow( Itemreference )
 	Do PDF Device.$setcreatorandproducer(ivProductName,ivCompanyName) Returns result
 	If not(result)
 		OK message Invalid Creator/Producer {The creator or producer name may be no longer than 128 characters and must only contain printable ASCII characters.}

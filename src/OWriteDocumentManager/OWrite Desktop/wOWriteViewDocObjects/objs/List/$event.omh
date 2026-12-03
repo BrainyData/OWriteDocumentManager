@@ -5,11 +5,13 @@ On evCellChanged
 			If newData<>ivSavedData
 				Do ivOWriteRef.$setselection(0,0,ivObjList.[ivSavedVCell].ivObjIdent)
 				Switch ivSavedHCell
-					Case 5     ;; ivObjName
+					Case 5 ## ivObjName
 						Calculate ivOWriteRef.$curobjdata as con(newData,';',ivObjList.[ivSavedVCell].ivObjCalculation)
-					Case 6     ;; ivObjCalculation
+					Case 6 ## ivObjCalculation
 						Calculate ivOWriteRef.$curobjdata as con(ivObjList.[ivSavedVCell].ivObjName,';',newData)
-					Case 7,8     ;; Origional/New Result
+					Case 7,8 ## Origional/New Result
+					Case 9 ## ivObjClickCalculation
+						Calculate ivOWriteRef.$curobjclickcalc as newData
 				End Switch
 			End If
 		End If

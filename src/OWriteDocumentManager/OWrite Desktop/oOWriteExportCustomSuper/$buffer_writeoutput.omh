@@ -1,5 +1,5 @@
-;  write the contents of ivBuffer to the output file in UTF8 format
-;  override this method if something different is required
+# write the contents of ivBuffer to the output file in UTF8 format
+# override this method if something different is required
 
 If ivIsMemoryOutput
 	Calculate ivMemoryOutput as con(ivMemoryOutput,ivBuffer)
@@ -11,7 +11,7 @@ Else If tvIsUnicode
 		OK message Output Error {The following error occured while converting output data: "[err_code]: [err_text]"}
 	End If
 Else
-	;  in non-unicode Omnis we only support native or UTF8
+	# in non-unicode Omnis we only support native or UTF8
 	Switch ivBufferWriteFormat
 		Case kUniTypeNativeCharacters
 			Do method $cinst.$writefile (ivBuffer) Returns #F

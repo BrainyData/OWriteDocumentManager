@@ -1,7 +1,6 @@
 [
 	{
 		"name": "$===oOWriteExportCustomSuper===",
-		"ident": 14,
 		"order": 1,
 		"pvardefs": [
 
@@ -13,7 +12,6 @@
 	},
 	{
 		"name": "$construct",
-		"ident": 1,
 		"order": 2,
 		"pvardefs": [
 
@@ -25,7 +23,6 @@
 	},
 	{
 		"name": "$destruct",
-		"ident": 0,
 		"order": 3,
 		"pvardefs": [
 
@@ -37,7 +34,6 @@
 	},
 	{
 		"name": "$export_document",
-		"ident": 40,
 		"order": 4,
 		"pvardefs": [
 			{
@@ -71,7 +67,6 @@
 	},
 	{
 		"name": "$--- ...Super::writedoc ---",
-		"ident": 17,
 		"order": 5,
 		"pvardefs": [
 
@@ -83,7 +78,6 @@
 	},
 	{
 		"name": "$writedoc",
-		"ident": 2,
 		"order": 6,
 		"pvardefs": [
 			{
@@ -107,7 +101,6 @@
 	},
 	{
 		"name": "$writedoc_info",
-		"ident": 3,
 		"order": 7,
 		"pvardefs": [
 			{
@@ -211,7 +204,6 @@
 	},
 	{
 		"name": "$writedoc_paper",
-		"ident": 4,
 		"order": 8,
 		"pvardefs": [
 			{
@@ -302,7 +294,6 @@
 	},
 	{
 		"name": "$writedoc_styles",
-		"ident": 18,
 		"order": 9,
 		"pvardefs": [
 			{
@@ -321,7 +312,6 @@
 	},
 	{
 		"name": "$writedoc_hf",
-		"ident": 24,
 		"order": 10,
 		"pvardefs": [
 			{
@@ -373,7 +363,6 @@
 	},
 	{
 		"name": "$--- ...Super::writeobjs ---",
-		"ident": 15,
 		"order": 11,
 		"pvardefs": [
 
@@ -385,7 +374,6 @@
 	},
 	{
 		"name": "$writeobjs",
-		"ident": 5,
 		"order": 12,
 		"pvardefs": [
 			{
@@ -434,7 +422,6 @@
 	},
 	{
 		"name": "$writeobjs_para",
-		"ident": 6,
 		"order": 13,
 		"pvardefs": [
 			{
@@ -495,7 +482,6 @@
 	},
 	{
 		"name": "$writeobjs_calc",
-		"ident": 38,
 		"order": 14,
 		"pvardefs": [
 			{
@@ -640,7 +626,6 @@
 	},
 	{
 		"name": "$writeobjs_info",
-		"ident": 42,
 		"order": 15,
 		"pvardefs": [
 
@@ -652,7 +637,6 @@
 	},
 	{
 		"name": "$writeobjs_pict",
-		"ident": 10,
 		"order": 16,
 		"pvardefs": [
 
@@ -664,7 +648,6 @@
 	},
 	{
 		"name": "$writeobjs_pictcalc",
-		"ident": 16,
 		"order": 17,
 		"pvardefs": [
 
@@ -676,7 +659,6 @@
 	},
 	{
 		"name": "$writeobjs_hf",
-		"ident": 25,
 		"order": 18,
 		"pvardefs": [
 
@@ -687,7 +669,6 @@
 	},
 	{
 		"name": "$writeobjs_textbox",
-		"ident": 19,
 		"order": 19,
 		"pvardefs": [
 
@@ -699,7 +680,6 @@
 	},
 	{
 		"name": "$--- ...Super::writetable ---",
-		"ident": 37,
 		"order": 20,
 		"pvardefs": [
 
@@ -711,7 +691,6 @@
 	},
 	{
 		"name": "$writetable",
-		"ident": 11,
 		"order": 21,
 		"pvardefs": [
 			{
@@ -744,7 +723,6 @@
 	},
 	{
 		"name": "$writetable_info",
-		"ident": 8,
 		"order": 22,
 		"pvardefs": [
 			{
@@ -859,7 +837,6 @@
 	},
 	{
 		"name": "$writetable_row",
-		"ident": 7,
 		"order": 23,
 		"pvardefs": [
 
@@ -871,7 +848,6 @@
 	},
 	{
 		"name": "$writetable_cell",
-		"ident": 9,
 		"order": 24,
 		"pvardefs": [
 
@@ -883,7 +859,6 @@
 	},
 	{
 		"name": "$--- ...Super::writestyles ---",
-		"ident": 30,
 		"order": 25,
 		"pvardefs": [
 
@@ -895,7 +870,6 @@
 	},
 	{
 		"name": "$writestyles",
-		"ident": 31,
 		"order": 26,
 		"pvardefs": [
 			{
@@ -938,7 +912,6 @@
 	},
 	{
 		"name": "$writestyles_info",
-		"ident": 32,
 		"order": 27,
 		"pvardefs": [
 			{
@@ -984,7 +957,6 @@
 	},
 	{
 		"name": "$writestyles_pair",
-		"ident": 43,
 		"order": 28,
 		"pvardefs": [
 			{
@@ -1039,7 +1011,6 @@
 	},
 	{
 		"name": "$writestyles_run",
-		"ident": 33,
 		"order": 29,
 		"pvardefs": [
 			{
@@ -1112,7 +1083,6 @@
 	},
 	{
 		"name": "$--- ...Super::buffer ---",
-		"ident": 29,
 		"order": 30,
 		"pvardefs": [
 
@@ -1124,7 +1094,6 @@
 	},
 	{
 		"name": "$buffer_start",
-		"ident": 26,
 		"order": 31,
 		"pvardefs": [
 
@@ -1135,7 +1104,6 @@
 	},
 	{
 		"name": "$buffer_end",
-		"ident": 27,
 		"order": 32,
 		"pvardefs": [
 			{
@@ -1159,7 +1127,6 @@
 	},
 	{
 		"name": "$buffer_writeoutput",
-		"ident": 28,
 		"order": 33,
 		"pvardefs": [
 
@@ -1190,7 +1157,6 @@
 	},
 	{
 		"name": "$--- ...Super::utility ---",
-		"ident": 12,
 		"order": 34,
 		"pvardefs": [
 
@@ -1202,7 +1168,6 @@
 	},
 	{
 		"name": "$docversion_tostring",
-		"ident": 22,
 		"order": 35,
 		"pvardefs": [
 			{
@@ -1243,7 +1208,6 @@
 	},
 	{
 		"name": "$docview_tostring",
-		"ident": 21,
 		"order": 36,
 		"pvardefs": [
 			{
@@ -1261,7 +1225,6 @@
 	},
 	{
 		"name": "$orientation_tostring",
-		"ident": 41,
 		"order": 37,
 		"pvardefs": [
 			{
@@ -1279,7 +1242,6 @@
 	},
 	{
 		"name": "$objtype_tostring",
-		"ident": 23,
 		"order": 38,
 		"pvardefs": [
 			{
@@ -1297,7 +1259,6 @@
 	},
 	{
 		"name": "$getflag",
-		"ident": 13,
 		"order": 39,
 		"pvardefs": [
 			{
@@ -1319,7 +1280,7 @@
 		],
 		"lvardefs": [
 			{
-				"name": "flag",
+				"name": "flag1",
 				"order": 3,
 				"type": "kInteger",
 				"subtype": "k32bitint",
@@ -1330,7 +1291,6 @@
 	},
 	{
 		"name": "$writefile_utf8",
-		"ident": 20,
 		"order": 40,
 		"pvardefs": [
 			{
@@ -1354,7 +1314,6 @@
 	},
 	{
 		"name": "test",
-		"ident": 39,
 		"order": 41,
 		"pvardefs": [
 

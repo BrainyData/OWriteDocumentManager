@@ -1,4 +1,6 @@
 Calculate $cinst.$objs.PrintToMemory.$enabled as cvOption=cDestDirectPDF
+Calculate $cinst.$objs.PDFUASupport.$enabled as cvOption=cDestDirectPDF
+
 Calculate $cinst.$objs.PDFInfoTitle.$enabled as cvOption=cDestDirectPDF
 Calculate $cinst.$objs.PDFInfoAuthor.$enabled as cvOption=cDestDirectPDF
 Calculate $cinst.$objs.PDFInfoSubject.$enabled as cvOption=cDestDirectPDF

@@ -1,7 +1,6 @@
 [
 	{
 		"name": "$initializeWindow",
-		"ident": 6,
 		"order": 1,
 		"pvardefs": [
 			{
@@ -37,7 +36,6 @@
 	},
 	{
 		"name": "$addCustomField",
-		"ident": 1,
 		"order": 2,
 		"pvardefs": [
 			{
@@ -79,7 +77,6 @@
 	},
 	{
 		"name": "insertText",
-		"ident": 0,
 		"order": 4,
 		"pvardefs": [
 			{
@@ -139,7 +136,6 @@
 	},
 	{
 		"name": "-------BUILD-LISTS-------",
-		"ident": 5,
 		"order": 5,
 		"pvardefs": [
 
@@ -151,7 +147,6 @@
 	},
 	{
 		"name": "buildCategoryList",
-		"ident": 3,
 		"order": 6,
 		"pvardefs": [
 			{
@@ -169,7 +164,6 @@
 	},
 	{
 		"name": "buildFieldList",
-		"ident": 4,
 		"order": 7,
 		"pvardefs": [
 			{

@@ -1,7 +1,6 @@
 [
 	{
 		"name": "$==wPrintLabels==",
-		"ident": 1,
 		"order": 1,
 		"pvardefs": [
 
@@ -13,7 +12,6 @@
 	},
 	{
 		"name": "$--initialization--",
-		"ident": 28,
 		"order": 2,
 		"pvardefs": [
 
@@ -25,7 +23,6 @@
 	},
 	{
 		"name": "$construct",
-		"ident": 44,
 		"order": 3,
 		"pvardefs": [
 			{
@@ -51,7 +48,6 @@
 	},
 	{
 		"name": "$initializeWindow",
-		"ident": 18,
 		"order": 4,
 		"pvardefs": [
 
@@ -62,7 +58,6 @@
 	},
 	{
 		"name": "$getCurrentRecord",
-		"ident": 20,
 		"order": 5,
 		"pvardefs": [
 
@@ -73,7 +68,6 @@
 	},
 	{
 		"name": "$setRecordCount",
-		"ident": 23,
 		"order": 6,
 		"pvardefs": [
 
@@ -104,7 +98,6 @@
 	},
 	{
 		"name": "$---event handling---",
-		"ident": 29,
 		"order": 7,
 		"pvardefs": [
 
@@ -116,7 +109,6 @@
 	},
 	{
 		"name": "$canclose",
-		"ident": 42,
 		"order": 8,
 		"pvardefs": [
 
@@ -127,7 +119,6 @@
 	},
 	{
 		"name": "$control",
-		"ident": 5,
 		"order": 9,
 		"pvardefs": [
 			{
@@ -152,7 +143,6 @@
 	},
 	{
 		"name": "$event",
-		"ident": 0,
 		"order": 10,
 		"pvardefs": [
 
@@ -163,7 +153,6 @@
 	},
 	{
 		"name": "$resizeTables",
-		"ident": 17,
 		"order": 11,
 		"pvardefs": [
 
@@ -174,7 +163,6 @@
 	},
 	{
 		"name": "$setButtons",
-		"ident": 2,
 		"order": 12,
 		"pvardefs": [
 
@@ -185,7 +173,6 @@
 	},
 	{
 		"name": "$---Menu/Toolbar---",
-		"ident": 39,
 		"order": 13,
 		"pvardefs": [
 
@@ -197,7 +184,6 @@
 	},
 	{
 		"name": "$execMenu",
-		"ident": 21,
 		"order": 14,
 		"pvardefs": [
 			{
@@ -236,7 +222,6 @@
 	},
 	{
 		"name": "$execAction",
-		"ident": 37,
 		"order": 15,
 		"pvardefs": [
 			{
@@ -303,7 +288,6 @@
 	},
 	{
 		"name": "execNavigate",
-		"ident": 38,
 		"order": 16,
 		"pvardefs": [
 			{
@@ -321,7 +305,6 @@
 	},
 	{
 		"name": "execSaveAs",
-		"ident": 31,
 		"order": 17,
 		"pvardefs": [
 
@@ -338,7 +321,6 @@
 	},
 	{
 		"name": "execImportLabel",
-		"ident": 24,
 		"order": 18,
 		"pvardefs": [
 
@@ -460,7 +442,6 @@
 	},
 	{
 		"name": "execDeleteLabel",
-		"ident": 43,
 		"order": 19,
 		"pvardefs": [
 
@@ -477,7 +458,6 @@
 	},
 	{
 		"name": "execEditDetails",
-		"ident": 41,
 		"order": 20,
 		"pvardefs": [
 
@@ -494,7 +474,6 @@
 	},
 	{
 		"name": "execPrint",
-		"ident": 22,
 		"order": 21,
 		"pvardefs": [
 
@@ -539,7 +518,6 @@
 	},
 	{
 		"name": "execImportData",
-		"ident": 47,
 		"order": 22,
 		"pvardefs": [
 
@@ -556,7 +534,6 @@
 	},
 	{
 		"name": "$---evaluation---",
-		"ident": 25,
 		"order": 23,
 		"pvardefs": [
 
@@ -568,7 +545,6 @@
 	},
 	{
 		"name": "$evalGetLabelData",
-		"ident": 10,
 		"order": 24,
 		"pvardefs": [
 			{
@@ -620,7 +596,6 @@
 	},
 	{
 		"name": "$evalGetLabelList",
-		"ident": 16,
 		"order": 25,
 		"pvardefs": [
 
@@ -644,7 +619,6 @@
 	},
 	{
 		"name": "---initialization---",
-		"ident": 26,
 		"order": 26,
 		"pvardefs": [
 
@@ -656,7 +630,6 @@
 	},
 	{
 		"name": "defineRow",
-		"ident": 3,
 		"order": 27,
 		"pvardefs": [
 			{
@@ -860,7 +833,6 @@
 	},
 	{
 		"name": "---mod support---",
-		"ident": 27,
 		"order": 28,
 		"pvardefs": [
 
@@ -872,7 +844,6 @@
 	},
 	{
 		"name": "modTest",
-		"ident": 6,
 		"order": 29,
 		"pvardefs": [
 			{
@@ -903,7 +874,6 @@
 	},
 	{
 		"name": "modContentChanged",
-		"ident": 12,
 		"order": 30,
 		"pvardefs": [
 			{
@@ -921,7 +891,6 @@
 	},
 	{
 		"name": "modLabelChanged",
-		"ident": 9,
 		"order": 31,
 		"pvardefs": [
 			{
@@ -939,7 +908,6 @@
 	},
 	{
 		"name": "modPaperChanged",
-		"ident": 11,
 		"order": 32,
 		"pvardefs": [
 			{
@@ -957,7 +925,6 @@
 	},
 	{
 		"name": "modNavigate",
-		"ident": 4,
 		"order": 33,
 		"pvardefs": [
 			{
@@ -981,7 +948,6 @@
 	},
 	{
 		"name": "---preview handling---",
-		"ident": 30,
 		"order": 34,
 		"pvardefs": [
 
@@ -993,7 +959,6 @@
 	},
 	{
 		"name": "contentCalcRebuild",
-		"ident": 45,
 		"order": 35,
 		"pvardefs": [
 
@@ -1010,7 +975,6 @@
 	},
 	{
 		"name": "previewScale",
-		"ident": 15,
 		"order": 36,
 		"pvardefs": [
 
@@ -1063,7 +1027,6 @@
 	},
 	{
 		"name": "previewRebuild",
-		"ident": 8,
 		"order": 37,
 		"pvardefs": [
 
@@ -1171,7 +1134,6 @@
 	},
 	{
 		"name": "previewEval",
-		"ident": 13,
 		"order": 38,
 		"pvardefs": [
 
@@ -1182,7 +1144,6 @@
 	},
 	{
 		"name": "enablePreview",
-		"ident": 7,
 		"order": 39,
 		"pvardefs": [
 
@@ -1193,7 +1154,6 @@
 	},
 	{
 		"name": "disablePreview",
-		"ident": 14,
 		"order": 40,
 		"pvardefs": [
 
@@ -1204,7 +1164,6 @@
 	},
 	{
 		"name": "---uitility---",
-		"ident": 32,
 		"order": 41,
 		"pvardefs": [
 
@@ -1216,7 +1175,6 @@
 	},
 	{
 		"name": "showMessage",
-		"ident": 19,
 		"order": 42,
 		"pvardefs": [
 			{
@@ -1234,7 +1192,6 @@
 	},
 	{
 		"name": "getRecordIndexFromLabel",
-		"ident": 33,
 		"order": 43,
 		"pvardefs": [
 			{
@@ -1266,7 +1223,6 @@
 	},
 	{
 		"name": "---label records---",
-		"ident": 35,
 		"order": 44,
 		"pvardefs": [
 
@@ -1278,7 +1234,6 @@
 	},
 	{
 		"name": "setCurLabel",
-		"ident": 46,
 		"order": 45,
 		"pvardefs": [
 			{
@@ -1305,7 +1260,6 @@
 	},
 	{
 		"name": "loadLabels",
-		"ident": 34,
 		"order": 46,
 		"pvardefs": [
 
@@ -1322,7 +1276,6 @@
 	},
 	{
 		"name": "addLabel",
-		"ident": 36,
 		"order": 47,
 		"pvardefs": [
 			{
@@ -1354,7 +1307,6 @@
 	},
 	{
 		"name": "updateLabel",
-		"ident": 40,
 		"order": 48,
 		"pvardefs": [
 

@@ -1,0 +1,54 @@
+{
+	"ident": 1008,
+	"order": 2,
+	"objtype": "kRoundrect",
+	"properties": {
+		"backcolor": "RGB(238,255,255)",
+		"backpattern": 1,
+		"bordercolor": "RGBA(0,0,0,255)",
+		"componentinfo": {
+			"type": [
+				{
+					"name": "group",
+					"order": 1,
+					"type": "kCharacter",
+					"subtype": "kSimplechar",
+					"sublen": 255
+				},
+				{
+					"name": "iconid",
+					"order": 2,
+					"type": "kCharacter",
+					"subtype": "kSimplechar",
+					"sublen": 255
+				},
+				{
+					"name": "default",
+					"order": 3,
+					"type": "kBoolean",
+					"subtype": 0,
+					"sublen": 0
+				}
+			],
+			"data": {
+				"group": "Shapes",
+				"iconid": "rectround1+16x16",
+				"default": true
+			}
+		},
+		"desgroup": 0,
+		"deslock": false,
+		"fieldstyle": "",
+		"floating": true,
+		"forecolor": "RGBA(kColorForeFill,255)",
+		"height": 1.199,
+		"left": 0.16,
+		"lineno": 1,
+		"lineoffset": 0.069,
+		"linestyle": 1,
+		"printontop": false,
+		"userinfo": "",
+		"vertextend": false,
+		"width": 18.654
+	}
+}

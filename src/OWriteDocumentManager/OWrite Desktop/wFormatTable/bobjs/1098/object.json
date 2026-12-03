@@ -1,0 +1,33 @@
+{
+	"ident": 1098,
+	"order": 16420,
+	"objtype": "kLabel",
+	"properties": {
+		"align": "kLeftJst",
+		"backcolor": "RGBA(kColorBackFill,255)",
+		"backpattern": 15,
+		"bordercolor": "RGBA(0,0,0,255)",
+		"componentinfo": {
+
+		},
+		"designactive": true,
+		"edgefloat": "kEFnone",
+		"effect": "kBorderNone",
+		"fieldstyle": "CtrlLabel",
+		"font": 7,
+		"fontsize": 0,
+		"fontstyle": "kPlain",
+		"forecolor": "RGBA(kColorForeFill,255)",
+		"height": 13,
+		"left": 252,
+		"linestyle": 1,
+		"objlink": 262145,
+		"text": "Maximum Data Height",
+		"textcolor": "kColorWindowText",
+		"top": 138,
+		"userinfo": "",
+		"vertcentertext": false,
+		"visible": true,
+		"width": 113
+	}
+}

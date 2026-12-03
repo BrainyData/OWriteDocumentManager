@@ -1,0 +1,16 @@
+
+# define required columns for objs list
+Do ivObjList.$define(ivObjType,ivObjIdent,ivObjFirstSel,ivObjLastSel,ivObjName,ivObjCalculation,ivObjOrigResult,ivObjNewResult)
+
+# get list of all objects (kWriObjTypeNone = get all objects)
+Do ivOWriteRef.$getobjslist(ivObjList,kWriObjTypeTableCell)
+
+# iterate through list to find all tables
+Do ivTableList.$define(ivTableIdent,ivTableName)
+For ivObjList.$line from 1 to ivObjList.$linecount step 1
+	Do ivOWriteRef.$setselection(0,0,ivObjList.ivObjIdent)
+	If ivTableIdent<>ivOWriteRef.$curtblid
+		Calculate ivTableIdent as ivOWriteRef.$curtblid
+		Do ivTableList.$add(ivOWriteRef.$curtblid,ivOWriteRef.$curtblname)
+	End If
+End For

@@ -1,4 +1,4 @@
-;  Enter your initialization code here
+# Enter your initialization code here
 Calculate ivBold as bitand(pStyle,kBold)<>0
 Calculate ivItalic as bitand(pStyle,kItalic)<>0
 Calculate ivUnderline as bitand(pStyle,kUnderline)<>0

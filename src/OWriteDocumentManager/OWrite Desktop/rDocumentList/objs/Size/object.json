@@ -1,0 +1,81 @@
+{
+	"ident": 1011,
+	"order": 6,
+	"objtype": "kEntry",
+	"properties": {
+		"align": "kRightJst",
+		"autofind": false,
+		"calculated": true,
+		"componentinfo": {
+			"type": [
+				{
+					"name": "group",
+					"order": 1,
+					"type": "kCharacter",
+					"subtype": "kSimplechar",
+					"sublen": 255
+				},
+				{
+					"name": "iconid",
+					"order": 2,
+					"type": "kCharacter",
+					"subtype": "kSimplechar",
+					"sublen": 255
+				},
+				{
+					"name": "default",
+					"order": 3,
+					"type": "kBoolean",
+					"subtype": 0,
+					"sublen": 0
+				}
+			],
+			"data": {
+				"group": "Entry Fields",
+				"iconid": "editcontrol1+16x16",
+				"default": true
+			}
+		},
+		"dataname": "ivSize",
+		"desgroup": 0,
+		"deslock": false,
+		"dupblanks": false,
+		"fieldstyle": "",
+		"floating": false,
+		"font": 4,
+		"fontextra": 0,
+		"fontsize": 9,
+		"fontstyle": "kPlain",
+		"formatmode": "kFormatNumber",
+		"formatstring": "",
+		"height": -1,
+		"horzextend": true,
+		"horzslide": false,
+		"left": 4.948,
+		"lineno": 6,
+		"lineoffset": 0.0,
+		"linkaddress": "",
+		"negbrackets": false,
+		"nolineifempty": false,
+		"noreload": false,
+		"nosecifempty": false,
+		"printontop": false,
+		"readingordergrp": 0,
+		"readingorderindex": 0,
+		"showcommas": false,
+		"shownulls": false,
+		"text": {
+			"type": 1,
+			"calc": "binlength(ivDataList.data)/1024"
+		},
+		"textcolor": "kColorDefault",
+		"tooltip": "",
+		"totalmode": "kTmNone",
+		"totalsifnoline": false,
+		"userinfo": "",
+		"vertextend": false,
+		"visible": true,
+		"width": 1.481,
+		"zeroempty": false
+	}
+}

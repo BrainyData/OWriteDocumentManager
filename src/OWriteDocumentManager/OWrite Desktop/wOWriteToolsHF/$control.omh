@@ -1,9 +1,9 @@
 On evClick
 	Switch $cobj().$name
 		Case 'btnInsertPgNum'
-			Do method insertInfoField (kWriObjTypeInfoPgNum)
+			Do method insertInfoFieldMenu (kWriObjTypeInfoPgNum) ## change_20190626 - new info types
 		Case 'btnInsertPgCnt'
-			Do method insertInfoField (kWriObjTypeInfoPgCnt)
+			Do method insertInfoFieldMenu (kWriObjTypeInfoPgCnt) ## change_20190626 - new info types
 		Case 'btnInsertDate'
 			Do method insertInfoField (kWriObjTypeInfoDate)
 		Case 'btnInsertTime'

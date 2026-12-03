@@ -1,11 +1,11 @@
-;  get picture of the specified page
+# get picture of the specified page
 
 
 
-If sz>=0     ;; change20190215_1 rewrite to capture full/high-resolution image of selected object or page
+If sz>=0 ## change20190215_1 rewrite to capture full/high-resolution image of selected object or page
 	Calculate refImage.$noscale as sz>0
-	;  calculate the size, preserving aspect ratio
-	If sz=0     ;; will return image according to screen DPI
+	# calculate the size, preserving aspect ratio
+	If sz=0 ## will return image according to screen DPI
 		Calculate height as 0
 		Calculate width as 0
 	Else If ivKeepAspectRatio
@@ -21,7 +21,7 @@ If sz>=0     ;; change20190215_1 rewrite to capture full/high-resolution image o
 		Calculate height as sz
 		Calculate width as sz
 	End If
-	;  get the picture
+	# get the picture
 	If ivSelectedObject
 		Calculate objIdent as pick(refOWrite.$curtblid>0,refOWrite.$curobjid,refOWrite.$curtblid)
 	End If

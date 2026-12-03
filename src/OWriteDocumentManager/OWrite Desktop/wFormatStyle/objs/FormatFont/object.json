@@ -12,6 +12,9 @@
 		"bordercolor": "RGB(0,0,0)",
 		"candropcursor": 0,
 		"classname": "",
+		"componentinfo": {
+
+		},
 		"contextmenu": "",
 		"cursor": 0,
 		"dataname": "",
@@ -27,6 +30,7 @@
 		"effect": "kBorderInset",
 		"enabled": true,
 		"fieldstyle": "CtrlSubWindow",
+		"fieldstylefocused": "",
 		"fixedsize": false,
 		"font": 4,
 		"fontsize": 9,
@@ -44,15 +48,19 @@
 		"nobackground": false,
 		"nodropcursor": 0,
 		"objlink": 131074,
+		"osdropflags": "kOSDROPnone",
 		"parameters": {
 			"type": 9,
 			"calc": "ivEditObjRef,ivEditObjRef,kTrue"
 		},
 		"rmouseevents": false,
+		"sidepanel": false,
+		"sidepanelmode": "kSidePanelModeNone",
 		"statusevents": false,
 		"subwindowstyle": false,
 		"textcolor": "kColorWindowText",
 		"tooltip": "",
+		"tooltippos": "kTooltipPosMouse",
 		"top": 13,
 		"userinfo": "",
 		"vertscroll": false,

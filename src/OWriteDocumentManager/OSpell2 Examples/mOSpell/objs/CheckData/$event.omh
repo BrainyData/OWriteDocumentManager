@@ -1,4 +1,4 @@
-Test for window open {wCheckData}
+Test for window open wCheckData
 If flag true
 	Bring window instance to front wCheckData
 Else

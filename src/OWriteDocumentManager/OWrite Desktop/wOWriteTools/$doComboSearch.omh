@@ -2,7 +2,7 @@ Set reference ref to $cinst.[$cobj.$listname]
 Calculate data as pObjRef.$contents
 Do pList.$search(upp($ref.C1)=upp(data),kTrue,kFalse,kFalse,kFalse) Returns pList.$line
 If not(pList.$line)
-	;  partial match is allowed
+	# partial match is allowed
 	Do pList.$search(pos(upp(data),upp($ref.C1))=1,kTrue,kFalse,kFalse,kFalse) Returns pList.$line
 	If len(pPromptPartial)
 		Calculate pPromptPartial as replace(pPromptPartial,'$',data)

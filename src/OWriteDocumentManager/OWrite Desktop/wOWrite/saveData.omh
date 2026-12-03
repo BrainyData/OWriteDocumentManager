@@ -1,5 +1,5 @@
-;  save data of the current selected object
-;  if pNoPrompt is kTrue, we always save
+# save data of the current selected object
+# if pNoPrompt is kTrue, we always save
 If ivEdit.$modified|pNoPrompt
 	If pNoPrompt
 		Calculate #F as kTrue
@@ -16,7 +16,7 @@ If ivEdit.$modified|pNoPrompt
 		End If
 	End If
 	If flag true
-		Set main file {fOWriteDoc}
+		Set main file fOWriteDoc
 		Single file find on fOWriteDoc.seq (Exact match) {ivLoadedSeq}
 		If flag false
 			Calculate name as ivLoadedName
@@ -24,7 +24,7 @@ If ivEdit.$modified|pNoPrompt
 			Do method newDocumentName (name,group)
 			If len(name)=0
 				Calculate ivDocumentsList.$line as 0
-				Redraw {DocumentList}
+				Redraw DocumentList
 				Quit method kFalse
 			End If
 			Find last on fOWriteDoc.order
@@ -35,7 +35,7 @@ If ivEdit.$modified|pNoPrompt
 			Calculate fOWriteDoc.group as group
 		Else
 			Prepare for edit
-			;  always update the name, it may have been changed by rename
+			# always update the name, it may have been changed by rename
 			Calculate fOWriteDoc.name as ivLoadedName
 		End If
 		If ivIsListData
@@ -44,7 +44,7 @@ If ivEdit.$modified|pNoPrompt
 			Do ivEdit.$savedata(fOWriteDoc.data)
 		End If
 		Update files
-		If order     ;; we have inserted a new document, rebuild the documents list
+		If order ## we have inserted a new document, rebuild the documents list
 			Calculate ivLoadedSeq as fOWriteDoc.seq
 			Calculate ivLoadedName as fOWriteDoc.name
 			Do method loadGroupList (group,fOWriteDoc.seq)

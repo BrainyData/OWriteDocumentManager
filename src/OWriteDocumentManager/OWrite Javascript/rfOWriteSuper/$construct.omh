@@ -1,6 +1,6 @@
-;  Enter your initialization code here
-Set read/write files {fOWriteDoc}
-Set main file {fOWriteDoc}
+# Enter your initialization code here
+Set read/write files fOWriteDoc
+Set main file fOWriteDoc
 Do method buildFontList
 Do method loadSampleImage
 Do $cinst.$buildGroupList

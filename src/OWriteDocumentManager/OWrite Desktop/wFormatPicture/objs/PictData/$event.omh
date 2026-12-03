@@ -1,0 +1,2 @@
+On evDoubleClick
+	Do $windows.wPicturePreview.$open(con($cinst().$name,"preview"),kWindowCenter,ivPictData,ivPictFormat)

@@ -1,7 +1,7 @@
-;  Create File Category List
+# Create File Category List
 Do iFileCategoryList.$define(iFile,iFileDescription)
 
-;  Fill File Category List
+# Fill File Category List
 Switch pType
 	Case cTypeDataBase
 		Do iFileCategoryList.$add('fClients','Clients')

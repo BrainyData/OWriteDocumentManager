@@ -1,10 +1,10 @@
-;  make sure the correct subform is shown for current document selection and tab
+# make sure the correct subform is shown for current document selection and tab
 Switch $cinst.$objs.FormatTabs.$currenttab
-	Case 1     ;; Text
+	Case 1 ## Text
 		Calculate newClassName as "rfOWFormatText"
-	Case 2     ;; Paragraph
+	Case 2 ## Paragraph
 		Calculate newClassName as "rfOWFormatParagraph"
-	Case 3     ;; Object
+	Case 3 ## Object
 		Switch $cwind.$objs.jsOWrite.$curobjtype
 			Case kWriObjTypeCalc
 				Calculate newClassName as "rfOWFormatField"
@@ -19,16 +19,16 @@ Switch $cinst.$objs.FormatTabs.$currenttab
 			Default
 				Calculate newClassName as "rfOWFormatNone"
 		End Switch
-	Case 4     ;; Document
+	Case 4 ## Document
 		Calculate newClassName as "rfOWFormatDocument"
 	Case 5
 		Calculate newClassName as "rfOWOptions"
 End Switch
 
 If newClassName<>$cinst.$objs.FormatSubform.$classname
-	;  change the class name which will make only the required controls visible
+	# change the class name which will make only the required controls visible
 	Calculate $cinst.$objs.FormatSubform.$classname as newClassName
-	;  work around a bug in the Omnis SDK (mark all interface controls as invisible)
+	# work around a bug in the Omnis SDK (mark all interface controls as invisible)
 	Do $cinst.$objs.jsOWrite.$interfacevisibilitychanged(newClassName)
 End If
 

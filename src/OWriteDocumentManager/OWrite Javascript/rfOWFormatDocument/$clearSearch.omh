@@ -1,0 +1,5 @@
+# called by parent form when owrite selection changes
+# Quit method
+# JavaScript: console.log("$clearSearch")
+Calculate ivSearchTextFound as ""
+Do method setReplaceButtonStates

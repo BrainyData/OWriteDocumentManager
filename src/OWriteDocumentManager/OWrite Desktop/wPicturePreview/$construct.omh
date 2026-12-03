@@ -1,0 +1,8 @@
+# Enter your initialization code here
+Calculate ivPicture as pPictData
+Do pictsize(ivPicture,width,height)
+Calculate $cinst.$left as $cinst.$left-((width-$cinst.$width)/2)
+Calculate $cinst.$top as $cinst.$top-((height-$cinst.$height)/2)
+Calculate $cinst.$width as width
+Calculate $cinst.$height as height
+Calculate $cinst.$objs.fldPicture.$rawpictformat as pPictFormat

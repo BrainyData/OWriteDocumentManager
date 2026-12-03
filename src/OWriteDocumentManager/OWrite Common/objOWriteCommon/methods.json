@@ -1,7 +1,6 @@
 [
 	{
 		"name": "$=== objOWriteCommon ===",
-		"ident": 1,
 		"order": 1,
 		"pvardefs": [
 
@@ -13,7 +12,6 @@
 	},
 	{
 		"name": "$eval",
-		"ident": 3,
 		"order": 2,
 		"pvardefs": [
 			{
@@ -70,7 +68,6 @@
 	},
 	{
 		"name": "$getHeaderBanner",
-		"ident": 0,
 		"order": 3,
 		"pvardefs": [
 
@@ -108,7 +105,6 @@
 	},
 	{
 		"name": "$getHeaderBannerWidth",
-		"ident": 2,
 		"order": 4,
 		"pvardefs": [
 
@@ -119,13 +115,43 @@
 	},
 	{
 		"name": "$getHeaderBannerHeight",
-		"ident": 4,
 		"order": 5,
 		"pvardefs": [
 
 		],
 		"lvardefs": [
 
+		]
+	},
+	{
+		"name": "$printWithPgSetupData",
+		"order": 6,
+		"pvardefs": [
+			{
+				"name": "pDocData",
+				"order": 3,
+				"type": "kBinary",
+				"subtype": 0,
+				"sublen": 100000000,
+				"param": 1
+			},
+			{
+				"name": "pPgSetupBinary",
+				"order": 1,
+				"type": "kBinary",
+				"subtype": 0,
+				"sublen": 100000000,
+				"param": 2
+			}
+		],
+		"lvardefs": [
+			{
+				"name": "savedPgSetupData",
+				"order": 2,
+				"type": "kBinary",
+				"subtype": 0,
+				"sublen": 100000000
+			}
 		]
 	}
 ]

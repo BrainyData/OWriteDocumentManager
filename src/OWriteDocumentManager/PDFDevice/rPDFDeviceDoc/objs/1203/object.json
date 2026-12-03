@@ -4,6 +4,9 @@
 	"objtype": "kText",
 	"properties": {
 		"align": "kLeftJst",
+		"componentinfo": {
+
+		},
 		"desgroup": 0,
 		"deslock": false,
 		"fieldstyle": "",
@@ -17,6 +20,8 @@
 		"lineno": 163,
 		"lineoffset": 0.0,
 		"printontop": false,
+		"readingordergrp": 0,
+		"readingorderindex": 0,
 		"text": {
 			"type": 14,
 			"calc": "Font Embedding"
@@ -24,6 +29,7 @@
 		"textcolor": "kColorWindowText",
 		"userinfo": "",
 		"vertextend": false,
+		"visible": true,
 		"width": 16.299
 	}
 }

@@ -1,4 +1,4 @@
-On evClick     ;; Event Parameters - pRow( Itemreference )
+On evClick ## Event Parameters - pRow( Itemreference )
 	If refPickListData.$line<refPickListData.$linecount
 		Calculate copy_row as refPickListData.[refPickListData.$line]
 		Calculate refPickListData.[refPickListData.$line] as refPickListData.[refPickListData.$line+1]

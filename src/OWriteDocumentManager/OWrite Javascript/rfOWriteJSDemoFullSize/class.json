@@ -1,6 +1,8 @@
 {
 	"classtype": "kRemoteForm",
-	"internalversion": 5357,
+	"omnisversion": "11.1",
+	"omnisbuild": 111037255,
+	"internalversion": 5703,
 	"superclass": "rfOWriteSuper",
 	"designtaskname": "rtOWriteJS",
 	"nextident": 1175,
@@ -34,13 +36,18 @@
 		"backcolor": "RGB(255,255,255)",
 		"backpattern": 0,
 		"cancelkeyobject": "",
+		"canremotedebugwhenlocked": false,
 		"collectperformancedata": false,
 		"componenticon": 0,
+		"componentinfo": {
+
+		},
 		"componenttype": "kCompStoreHidden",
 		"contextmenu": "",
 		"createdate": "2015-09-25 21:01:49",
 		"defaultappearance": "kAppearanceiOS",
 		"desc": "",
+		"designguides": "",
 		"designshowmobiletitle": true,
 		"disabledefaultcontextmenu": false,
 		"editor": "",
@@ -53,13 +60,14 @@
 		"inheritedorder": 2,
 		"issupercomponent": false,
 		"layouttype": "kLayoutTypeScreen",
-		"left": 62,
-		"moddate": "2019-02-18 15:04:45",
+		"left": 127,
+		"menulineheight": 0,
+		"moddate": "2026-12-03 00:42:10",
 		"okkeyobject": "",
 		"resizemode": "kJSformResizeModeNone",
 		"screensize": "kSSZDesktop",
 		"serverlessclient": false,
-		"showascheckedout": false,
+		"showascheckedout": true,
 		"showgrid": false,
 		"sizetogrid": false,
 		"startfield": 0,
@@ -67,8 +75,9 @@
 			"type": 0,
 			"calc": "New remote form"
 		},
-		"top": 96,
+		"top": 76,
 		"userinfo": "",
+		"vcsrevision": 0,
 		"version": "",
 		"vertgrid": 8,
 		"vertscroll": false
@@ -76,8 +85,8 @@
 	"screensizes": [
 		{
 			"name": "kSSZDesktop",
-			"width": 1318,
-			"height": 1152
+			"width": 1334,
+			"height": 1214
 		},
 		{
 			"name": "kSSZjs320x480Portrait",

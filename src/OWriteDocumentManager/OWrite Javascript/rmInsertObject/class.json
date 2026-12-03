@@ -1,11 +1,17 @@
 {
 	"classtype": "kRemoteMenu",
-	"internalversion": 12,
+	"omnisversion": "11.1",
+	"omnisbuild": 111037255,
+	"internalversion": 13,
 	"nextident": 1017,
 	"properties": {
 		"componenticon": 0,
+		"componentinfo": {
+
+		},
 		"componenttype": "kCompStoreHidden",
 		"createdate": "2015-12-16 08:27:57",
+		"defaulticoncolor": "RGB(0,0,0)",
 		"desc": "",
 		"editor": "",
 		"editordata": "",
@@ -18,6 +24,7 @@
 			"calc": "Insert"
 		},
 		"userinfo": "",
+		"vcsrevision": 0,
 		"version": ""
 	}
 }

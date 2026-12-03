@@ -1,4 +1,4 @@
-;  build line color list
+# build line color list
 Do ivLineColorList.$define(ivColor,ivColorTxt)
 Do ivLineColorList.$add(0,con(style(kEscBmp,10021),'Default'))
 Do ivLineColorList.$add(kBlack,con(style(kEscBmp,10021),'Black'))
@@ -18,10 +18,10 @@ Do ivLineColorList.$add(kWhite,con(style(kEscBmp,10034),'White'))
 Do ivLineColorList.$add(kDarkGray,con(style(kEscBmp,10035),'Dark Gray'))
 Do ivLineColorList.$add(kGray,con(style(kEscBmp,10036),'Gray'))
 
-;  build fill color list     ;; :-) easy
+# build fill color list ## :-) easy
 Calculate ivFillColorList as ivLineColorList
 
-;  build apply to list
+# build apply to list
 Do ivApplyToList.$define(ivApplyToText,ivApplyTo)
 Do ivApplyToList.$add("Current Selection",kWriTblApplyCells)
 Do ivApplyToList.$add("Entire Rows",kWriTblApplyRows)

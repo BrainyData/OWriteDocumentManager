@@ -3,8 +3,12 @@
 	"order": 20,
 	"objtype": "kToolCommandButton",
 	"properties": {
+		"componentinfo": {
+
+		},
 		"enabled": true,
 		"helpfile": 0,
+		"iconcolor": "kColorDefault",
 		"iconid": "k16x16+2013",
 		"text": {
 			"type": 0,

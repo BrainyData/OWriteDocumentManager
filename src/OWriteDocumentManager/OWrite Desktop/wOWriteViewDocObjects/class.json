@@ -1,10 +1,26 @@
 {
 	"classtype": "kWindow",
-	"internalversion": 11,
+	"omnisversion": "11.1",
+	"omnisbuild": 111037255,
+	"internalversion": 34,
 	"designtaskname": "Startup_Task",
-	"nextident": 1022,
+	"nextident": 1027,
 	"lastgroupident": 0,
 	"cvardefs": [
+		{
+			"name": "cvReplaceString",
+			"order": 2,
+			"type": "kCharacter",
+			"subtype": "kSimplechar",
+			"sublen": 100000000
+		},
+		{
+			"name": "cvTargetString",
+			"order": 3,
+			"type": "kCharacter",
+			"subtype": "kSimplechar",
+			"sublen": 100000000
+		},
 		{
 			"name": "cvWriteChanges",
 			"order": 1,
@@ -17,6 +33,13 @@
 		{
 			"name": "ivObjCalculation",
 			"order": 6,
+			"type": "kCharacter",
+			"subtype": "kSimplechar",
+			"sublen": 100000000
+		},
+		{
+			"name": "ivObjClickCalculation",
+			"order": 14,
 			"type": "kCharacter",
 			"subtype": "kSimplechar",
 			"sublen": 100000000
@@ -81,7 +104,7 @@
 			"name": "ivOWriteRef",
 			"order": 10,
 			"type": "kItemref",
-			"subtype": "",
+			"subtype": "$components.componentlib.$controls",
 			"sublen": 0
 		},
 		{
@@ -115,14 +138,19 @@
 		"backgroundtheme": "kBGThemeWindow",
 		"backpattern": 0,
 		"bringinfront": true,
+		"canremotedebugwhenlocked": false,
 		"clickbehind": true,
 		"closebox": true,
 		"collectperformancedata": false,
 		"componenticon": 0,
+		"componentinfo": {
+
+		},
 		"componenttype": "kCompStoreHidden",
 		"contextmenu": "",
 		"createdate": "2010-04-23 14:07:53",
 		"desc": "OWrite: misc. utility",
+		"designguides": "",
 		"dockingedge": "kBorderChisel",
 		"dropmode": "kAcceptNone",
 		"edgefloat": "kEFnone",
@@ -135,7 +163,7 @@
 		"growbox": true,
 		"hasmenus": false,
 		"hasstatusbar": false,
-		"height": 747,
+		"height": 749,
 		"helpbutton": false,
 		"helpfile": 0,
 		"horzgrid": 8,
@@ -144,14 +172,18 @@
 		"issubwindow": false,
 		"issupercomponent": false,
 		"keepclicks": true,
-		"left": 926,
+		"left": 528,
 		"menuedge": "kBorderChisel",
 		"menunames": "",
+		"minheight": 0,
 		"minimizebox": false,
 		"minimizeiconid": 2006,
-		"moddate": "2019-02-18 15:04:45",
+		"minwidth": 0,
+		"moddate": "2023-03-20 11:58:32",
 		"modelessdata": true,
-		"showascheckedout": false,
+		"movebehind": true,
+		"osdropflags": "kOSDROPnone",
+		"showascheckedout": true,
 		"showcommands": false,
 		"showgrid": false,
 		"showtitle": false,
@@ -167,16 +199,18 @@
 		"toolbarnames": "",
 		"toolbaroptions": "kTBOptionNone",
 		"toolbarpos": "kDockingAreaNone",
-		"top": 431,
+		"top": 305,
 		"userinfo": "",
 		"usesheets": false,
+		"vcsrevision": 0,
 		"version": "4.30.00",
 		"vertgrid": 8,
 		"vertscroll": false,
-		"width": 1213,
+		"width": 1172,
 		"zoombox": false
 	},
 	"statusbar": {
+		"inherited": false,
 		"properties": {
 			"fieldstyle": "",
 			"font": 1,

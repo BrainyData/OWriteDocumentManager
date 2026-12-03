@@ -1,7 +1,7 @@
 If $cinst.$enterable
 	Switch pFieldRef().$name
 		Case 'DataGrid'
-			If pForCheckWindow     ;; CHANGE_2014_06_11__6
+			If pForCheckWindow ## CHANGE_2014_06_11__6
 				Quit method kTrue
 			Else
 				Calculate curCol as pFieldRef.$gridhcell

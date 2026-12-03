@@ -1,7 +1,6 @@
 [
 	{
 		"name": "$construct",
-		"ident": 1,
 		"order": 1,
 		"pvardefs": [
 			{
@@ -27,7 +26,6 @@
 	},
 	{
 		"name": "$destruct",
-		"ident": 2,
 		"order": 2,
 		"pvardefs": [
 
@@ -38,7 +36,6 @@
 	},
 	{
 		"name": "$control",
-		"ident": 9,
 		"order": 3,
 		"pvardefs": [
 
@@ -49,7 +46,6 @@
 	},
 	{
 		"name": "$initializeWindow",
-		"ident": 0,
 		"order": 4,
 		"pvardefs": [
 			{
@@ -75,7 +71,6 @@
 	},
 	{
 		"name": "$releaseWindow",
-		"ident": 10,
 		"order": 5,
 		"pvardefs": [
 			{
@@ -93,7 +88,6 @@
 	},
 	{
 		"name": "$buildFmtLists",
-		"ident": 3,
 		"order": 6,
 		"pvardefs": [
 
@@ -119,7 +113,6 @@
 	},
 	{
 		"name": "$setReadOnly",
-		"ident": 17,
 		"order": 7,
 		"pvardefs": [
 			{
@@ -137,7 +130,6 @@
 	},
 	{
 		"name": "$doComboSearch",
-		"ident": 18,
 		"order": 8,
 		"pvardefs": [
 			{
@@ -194,7 +186,6 @@
 	},
 	{
 		"name": "$--- OWrite Messages ---",
-		"ident": 4,
 		"order": 9,
 		"pvardefs": [
 
@@ -206,7 +197,6 @@
 	},
 	{
 		"name": "$fontmapchanged",
-		"ident": 35,
 		"order": 10,
 		"pvardefs": [
 
@@ -217,7 +207,6 @@
 	},
 	{
 		"name": "$formatChanged",
-		"ident": 5,
 		"order": 11,
 		"pvardefs": [
 
@@ -250,7 +239,6 @@
 	},
 	{
 		"name": "$stylesChanged",
-		"ident": 6,
 		"order": 12,
 		"pvardefs": [
 
@@ -275,7 +263,6 @@
 	},
 	{
 		"name": "$viewChanged",
-		"ident": 8,
 		"order": 13,
 		"pvardefs": [
 
@@ -286,7 +273,6 @@
 	},
 	{
 		"name": "$setFocusOWrite",
-		"ident": 7,
 		"order": 14,
 		"pvardefs": [
 
@@ -297,7 +283,6 @@
 	},
 	{
 		"name": "$addCustomField",
-		"ident": 14,
 		"order": 15,
 		"pvardefs": [
 			{
@@ -339,7 +324,6 @@
 	},
 	{
 		"name": "$--- OWrite Properties ---",
-		"ident": 19,
 		"order": 16,
 		"pvardefs": [
 
@@ -350,7 +334,6 @@
 	},
 	{
 		"name": "$prop_topmargin",
-		"ident": 20,
 		"order": 17,
 		"pvardefs": [
 
@@ -361,7 +344,6 @@
 	},
 	{
 		"name": "$prop_topmargin.$assign",
-		"ident": 21,
 		"order": 18,
 		"pvardefs": [
 			{
@@ -379,7 +361,6 @@
 	},
 	{
 		"name": "$prop_leftmargin",
-		"ident": 23,
 		"order": 19,
 		"pvardefs": [
 
@@ -390,7 +371,6 @@
 	},
 	{
 		"name": "$prop_leftmargin.$assign",
-		"ident": 24,
 		"order": 20,
 		"pvardefs": [
 			{
@@ -408,7 +388,6 @@
 	},
 	{
 		"name": "$prop_rightmargin",
-		"ident": 25,
 		"order": 21,
 		"pvardefs": [
 
@@ -419,7 +398,6 @@
 	},
 	{
 		"name": "$prop_rightmargin.$assign",
-		"ident": 26,
 		"order": 22,
 		"pvardefs": [
 			{
@@ -437,7 +415,6 @@
 	},
 	{
 		"name": "$prop_bottommargin",
-		"ident": 27,
 		"order": 23,
 		"pvardefs": [
 
@@ -448,7 +425,6 @@
 	},
 	{
 		"name": "$prop_bottommargin.$assign",
-		"ident": 28,
 		"order": 24,
 		"pvardefs": [
 			{
@@ -466,7 +442,6 @@
 	},
 	{
 		"name": "$prop_curleftindent",
-		"ident": 29,
 		"order": 25,
 		"pvardefs": [
 
@@ -477,7 +452,6 @@
 	},
 	{
 		"name": "$prop_curleftindent.$assign",
-		"ident": 30,
 		"order": 26,
 		"pvardefs": [
 			{
@@ -495,7 +469,6 @@
 	},
 	{
 		"name": "$prop_currightindent",
-		"ident": 31,
 		"order": 27,
 		"pvardefs": [
 
@@ -506,7 +479,6 @@
 	},
 	{
 		"name": "$prop_currightindent.$assign",
-		"ident": 32,
 		"order": 28,
 		"pvardefs": [
 			{
@@ -524,7 +496,6 @@
 	},
 	{
 		"name": "$prop_curfirstindent",
-		"ident": 33,
 		"order": 29,
 		"pvardefs": [
 
@@ -535,7 +506,6 @@
 	},
 	{
 		"name": "$prop_curfirstindent.$assign",
-		"ident": 34,
 		"order": 30,
 		"pvardefs": [
 			{
@@ -553,7 +523,6 @@
 	},
 	{
 		"name": "--- private ---",
-		"ident": 22,
 		"order": 31,
 		"pvardefs": [
 
@@ -565,7 +534,6 @@
 	},
 	{
 		"name": "groupIntialize",
-		"ident": 12,
 		"order": 32,
 		"pvardefs": [
 
@@ -576,7 +544,6 @@
 	},
 	{
 		"name": "groupSave",
-		"ident": 13,
 		"order": 33,
 		"pvardefs": [
 
@@ -587,7 +554,6 @@
 	},
 	{
 		"name": "groupShownHidden",
-		"ident": 11,
 		"order": 34,
 		"pvardefs": [
 			{
@@ -626,7 +592,6 @@
 	},
 	{
 		"name": "checkScreenHeight",
-		"ident": 15,
 		"order": 35,
 		"pvardefs": [
 			{
@@ -657,7 +622,6 @@
 	},
 	{
 		"name": "stringToList",
-		"ident": 16,
 		"order": 36,
 		"pvardefs": [
 			{

@@ -4,17 +4,23 @@
 	"objtype": "kText",
 	"properties": {
 		"align": "kCenterJst",
-		"backcolor": "kColorBackFill",
+		"backcolor": "RGBA(kColorBackFill,255)",
 		"backpattern": 15,
+		"bordercolor": "RGBA(0,0,0,255)",
+		"componentinfo": {
+
+		},
 		"designactive": true,
 		"edgefloat": "kEFnone",
+		"effect": "kBorderNone",
 		"fieldstyle": "CtrlLabel",
-		"font": 3,
+		"font": 7,
 		"fontsize": 0,
 		"fontstyle": "kPlain",
-		"forecolor": "kColorForeFill",
+		"forecolor": "RGBA(kColorForeFill,255)",
 		"height": 30,
 		"left": 135,
+		"linestyle": 1,
 		"objlink": 65537,
 		"text": {
 			"type": 14,

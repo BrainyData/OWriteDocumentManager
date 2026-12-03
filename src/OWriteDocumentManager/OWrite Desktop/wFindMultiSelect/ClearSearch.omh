@@ -6,4 +6,4 @@ Calculate ivLastFindText as ''
 Calculate refStatusLabel.$text as ivDefaultStatusText
 Do refSearchText.$redraw()
 Do method SetFieldBackground
-;  Queue set current field {fldSearchText}
+# Queue set current field {fldSearchText}

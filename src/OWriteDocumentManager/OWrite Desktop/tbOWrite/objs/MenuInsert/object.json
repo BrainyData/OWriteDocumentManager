@@ -3,8 +3,12 @@
 	"order": 19,
 	"objtype": "kToolMenuButton",
 	"properties": {
+		"componentinfo": {
+
+		},
 		"enabled": true,
 		"helpfile": 0,
+		"iconcolor": "kColorDefault",
 		"iconid": "k16x16+1614",
 		"longpress": false,
 		"menuname": {

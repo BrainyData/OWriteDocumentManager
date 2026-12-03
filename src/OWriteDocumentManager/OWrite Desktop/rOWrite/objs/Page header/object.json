@@ -8,6 +8,9 @@
 		"backpattern": 15,
 		"bordercolor": "RGB(0,0,0)",
 		"bottommargin": 0.0,
+		"componentinfo": {
+
+		},
 		"effect": "kBorderNone",
 		"firstpage": true,
 		"forecolor": "RGB(0,0,0)",

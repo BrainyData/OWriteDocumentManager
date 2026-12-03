@@ -1,23 +1,33 @@
-;  when printing newsletters to PDFDevice, we require certain settings     ;; change_2019_02_28__1
+# when printing newsletters to PDFDevice, we require certain settings ## change_2019_02_28__1
 Do $cdevice.$assign(kDevPdf)
-Do $cdevice.$setparam(kDevPdfAll,ivPDFParams)     ;; CHANGE_2014_06_11__4
+Do $cdevice.$setparam(kDevPdfAll,ivPDFParams) ## CHANGE_2014_06_11__4
 If pPrep
-	If cvPrintToMemory&cvOption=cDestDirectPDF     ;; CHANGE_PDF_MEM_DEST begins
-		;  provide full notation to our method to be called upon completion
-		Do $cdevice.$setparam(kDevPdfFileName,con($cinst().$fullname,".$printToMemory(#)"))
+	If cvPrintToMemory&cvOption=cDestDirectPDF
+		# provide output variable name (must be instance or task variable which remains in scope)
+		Do PDF Device.$setmemoryoutput(nam(ivPdfMemoryOutput)) ## CHANGE_2020_11_17__1 (new for PDFDevice v4)
 	Else
-		;  by clearing the name we force PDF Device to prompt the user with a put file dialog
+		# by clearing the name we force PDF Device to prompt the user with a put file dialog
 		Do $cdevice.$setparam(kDevPdfFileName,"")
 	End If
 	
-	If ivGroupName="Newsletters"     ;; we require special settings for newsletters to PDF
-		;  we only have one outline
-		Do $cdevice.$getparam(kDevPdfOutlines) Returns outlines
-		Calculate outlines.$linecount as 2
-		Calculate outlines.[1].FontSize as 14
-		Calculate outlines.[2].FontSize as 12
-		Do $cdevice.$setparam(kDevPdfOutlines,outlines)
-		;  position watermark differently
+	If ivGroupName="Newsletters" ## we require special settings for newsletters to PDF
+		# we only have one outline
+		If cvPDFUA
+			Do $cdevice.$setparam(kDevPdfProfile,kDevPdfProfileUA1) ## change_pdfua
+			Do $cdevice.$getparam(kDevPdfOutlines) Returns outlines ## setting the H1 outline deals with heading inside table cell (owrite ignores those currently)
+			Calculate outlines.$linecount as 1
+			Calculate outlines.[1].FontSize as 15
+			Do $cdevice.$setparam(kDevPdfOutlines,outlines)
+			Do $cdevice.$setparam(kDevPdfConvLinks,kTrue)
+		Else
+			Do $cdevice.$setparam(kDevPdfProfile,kDevPdfProfileDefault) ## change_pdfua
+			Do $cdevice.$getparam(kDevPdfOutlines) Returns outlines
+			Calculate outlines.$linecount as 2
+			Calculate outlines.[1].FontSize as 14
+			Calculate outlines.[2].FontSize as 12
+			Do $cdevice.$setparam(kDevPdfOutlines,outlines)
+		End If
+		# position watermark differently
 		Do $cdevice.$setparam(kDevPdfWMAngle,0,kDevPdfWMHorzPos,0.5,kDevPdfWMVertPos,28)
 	End If
 End If

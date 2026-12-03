@@ -13,7 +13,7 @@ Do cPaperList.$search($ref.C1=cInfoED.PaperType,kTrue,kFalse,kFalse,kFalse) Retu
 If not(cPaperList.$line)
 	Calculate cPaperList.$line as 1
 End If
-;
+#
 Calculate iFontName as cInfoED.FontName
-;
+#
 Calculate iFontSize as cInfoED.FontSize

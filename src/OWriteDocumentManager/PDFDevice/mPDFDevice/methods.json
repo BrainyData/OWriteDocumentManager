@@ -1,7 +1,6 @@
 [
 	{
 		"name": "$construct",
-		"ident": 1,
 		"order": 1,
 		"pvardefs": [
 
@@ -12,7 +11,6 @@
 	},
 	{
 		"name": "$destruct",
-		"ident": 2,
 		"order": 2,
 		"pvardefs": [
 
@@ -23,7 +21,6 @@
 	},
 	{
 		"name": "$print_pdf_document",
-		"ident": 0,
 		"order": 3,
 		"pvardefs": [
 
@@ -34,7 +31,6 @@
 	},
 	{
 		"name": "$print_picture_test",
-		"ident": 3,
 		"order": 4,
 		"pvardefs": [
 
@@ -45,7 +41,6 @@
 	},
 	{
 		"name": "$print_single_file_test",
-		"ident": 4,
 		"order": 5,
 		"pvardefs": [
 
@@ -90,7 +85,6 @@
 	},
 	{
 		"name": "setDestinationFileName",
-		"ident": 5,
 		"order": 6,
 		"pvardefs": [
 			{
@@ -142,7 +136,6 @@
 	},
 	{
 		"name": "checkFontErrors",
-		"ident": 6,
 		"order": 7,
 		"pvardefs": [
 

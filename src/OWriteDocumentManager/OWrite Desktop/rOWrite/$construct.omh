@@ -1,12 +1,12 @@
 If pOWrite
-	;  transfer pagesetup info from our document to the report instance
+	# transfer pagesetup info from our document to the report instance
 	Do method loadPagesetupInfo (pOWrite.$ref)
 	If $cdevice().$name='Printer'
 		Do $cinst.$openjobsetup()
 	End If
-	;  load our instance vars for printing     ;; make sure we do not clear the modified flag
+	# load our instance vars for printing ## make sure we do not clear the modified flag
 	Calculate savedModified as pOWrite.$modified
-	Do pOWrite.$savedata(ivDocData,kWriFmtDefault,kTrue)     ;; last parameter tells OWrite to save results of calculations
+	Do pOWrite.$savedata(ivDocData,kWriFmtDefault,kTrue) ## last parameter tells OWrite to save results of calculations
 	Calculate pOWrite.$modified as savedModified
 	Calculate ivWatermarks as pOWrite.$watermarks
 	
@@ -16,6 +16,6 @@ Else
 	Do method loadPagesetupInfo (nvOWrite.$ref)
 End If
 Calculate ivDocName as pDocName
-;  print our document
+# print our document
 Do $cinst.$printrecord()
 Do $cinst.$endprint()

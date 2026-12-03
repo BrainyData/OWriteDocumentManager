@@ -6,6 +6,9 @@
 		"backcolor": "kDarkGreen",
 		"backpattern": 7,
 		"bordercolor": "RGB(0,0,0)",
+		"componentinfo": {
+
+		},
 		"desgroup": 0,
 		"deslock": false,
 		"fieldstyle": "",

@@ -1,0 +1,36 @@
+{
+	"ident": 1144,
+	"order": 16419,
+	"objtype": "kText",
+	"properties": {
+		"align": "kLeftJst",
+		"backcolor": "RGBA(kColorBackFill,255)",
+		"backpattern": 15,
+		"bordercolor": "RGBA(0,0,0,255)",
+		"componentinfo": {
+
+		},
+		"designactive": true,
+		"edgefloat": "kEFnone",
+		"effect": "kBorderNone",
+		"fieldstyle": "CtrlLabelLarge",
+		"font": 7,
+		"fontsize": 0,
+		"fontstyle": "kPlain",
+		"forecolor": "RGBA(kColorForeFill,255)",
+		"height": 17,
+		"left": 47,
+		"linestyle": 1,
+		"objlink": 65537,
+		"text": {
+			"type": 14,
+			"calc": "Links"
+		},
+		"textcolor": "kColorWindowText",
+		"top": 304,
+		"userinfo": "",
+		"vertcentertext": false,
+		"visible": true,
+		"width": 151
+	}
+}

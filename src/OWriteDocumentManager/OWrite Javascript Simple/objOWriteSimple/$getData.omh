@@ -1,8 +1,8 @@
-;  load sample data
+# load sample data
 If not(ivSampleDataLoaded)
 	Calculate ivSampleDataLoaded as kTrue
-	Set read-only files {[pFileName]}
-	Set main file {[pFileName]}
+	Set read-only files [pFileName]
+	Set main file [pFileName]
 	Next
 	If flag false
 		Next

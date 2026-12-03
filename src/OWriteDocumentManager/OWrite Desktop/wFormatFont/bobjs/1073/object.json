@@ -6,6 +6,9 @@
 		"backcolor": "kColorBackFill",
 		"backpattern": 15,
 		"bordercolor": "kDarkGray",
+		"componentinfo": {
+
+		},
 		"designactive": true,
 		"edgefloat": "kEFnone",
 		"fieldstyle": "",

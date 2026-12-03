@@ -1,6 +1,8 @@
 {
 	"classtype": "kRemoteTask",
-	"internalversion": 14,
+	"omnisversion": "11.1",
+	"omnisbuild": 111037255,
+	"internalversion": 18,
 	"nextident": 1,
 	"tvardefs": [
 		{
@@ -26,26 +28,34 @@
 	],
 	"properties": {
 		"basehttpresponseheaders": "",
+		"canremotedebugwhenlocked": false,
 		"collectperformancedata": false,
 		"componenticon": 0,
+		"componentinfo": {
+
+		},
 		"componenttype": "kCompStoreHidden",
 		"createdate": "2017-09-04 11:51:22",
 		"desc": "",
 		"editor": "",
 		"editordata": "",
 		"external": true,
+		"htmltemplate": "",
 		"issupercomponent": false,
 		"localtestdata": "",
 		"localtime": false,
 		"maxtime": 0,
 		"maxusers": 0,
-		"moddate": "2019-02-18 15:04:45",
+		"moddate": "2023-03-20 11:58:32",
 		"restful": false,
 		"restfulapiname": "",
 		"showascheckedout": false,
-		"stringtable": "",
+		"stringtable": "JSOWriteStrings.tsv",
+		"suspendconditions": "kSuspendConditionNone",
+		"suspendedtimeout": 0,
 		"timeout": 0,
 		"userinfo": "",
+		"vcsrevision": 0,
 		"version": "",
 		"webservice": ""
 	}

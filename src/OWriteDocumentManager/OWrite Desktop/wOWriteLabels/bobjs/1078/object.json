@@ -6,8 +6,13 @@
 		"align": "kLeftJst",
 		"backcolor": "kColorBackFill",
 		"backpattern": 15,
+		"bordercolor": "RGB(0,0,0)",
+		"componentinfo": {
+
+		},
 		"designactive": true,
 		"edgefloat": "kEFall",
+		"effect": "kBorderNone",
 		"fieldstyle": "stdPromptField",
 		"font": 5,
 		"fontsize": 13,
@@ -15,6 +20,7 @@
 		"forecolor": "kColorForeFill",
 		"height": 16,
 		"left": 428,
+		"linestyle": 1,
 		"objlink": 0,
 		"text": {
 			"type": 14,

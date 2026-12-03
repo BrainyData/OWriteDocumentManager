@@ -4,8 +4,12 @@
 	"objtype": "kToolToggleButton",
 	"properties": {
 		"checked": false,
+		"componentinfo": {
+
+		},
 		"enabled": true,
 		"helpfile": 0,
+		"iconcolor": "kColorDefault",
 		"iconid": "k16x16+1711",
 		"text": {
 			"type": 0,

@@ -1,4 +1,4 @@
-;  Enter your initialization code here
+# Enter your initialization code here
 Set reference ivOwnerWindow to pOwnerWindow
 Set reference ivOWriteRef to pOWriteRef
 

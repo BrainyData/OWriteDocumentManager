@@ -1,7 +1,6 @@
 [
 	{
 		"name": "$initializeWindow",
-		"ident": 17,
 		"order": 1,
 		"pvardefs": [
 
@@ -12,7 +11,6 @@
 	},
 	{
 		"name": "--- load and save",
-		"ident": 5,
 		"order": 2,
 		"pvardefs": [
 
@@ -24,7 +22,6 @@
 	},
 	{
 		"name": "$load",
-		"ident": 1,
 		"order": 3,
 		"pvardefs": [
 			{
@@ -43,7 +40,6 @@
 	},
 	{
 		"name": "$save",
-		"ident": 0,
 		"order": 4,
 		"pvardefs": [
 
@@ -54,7 +50,6 @@
 	},
 	{
 		"name": "loadTable",
-		"ident": 8,
 		"order": 6,
 		"pvardefs": [
 
@@ -65,7 +60,6 @@
 	},
 	{
 		"name": "loadRow",
-		"ident": 9,
 		"order": 7,
 		"pvardefs": [
 
@@ -76,7 +70,6 @@
 	},
 	{
 		"name": "loadColumn",
-		"ident": 10,
 		"order": 8,
 		"pvardefs": [
 
@@ -87,7 +80,6 @@
 	},
 	{
 		"name": "loadCell",
-		"ident": 11,
 		"order": 9,
 		"pvardefs": [
 
@@ -98,7 +90,6 @@
 	},
 	{
 		"name": "saveTable",
-		"ident": 12,
 		"order": 10,
 		"pvardefs": [
 
@@ -109,7 +100,6 @@
 	},
 	{
 		"name": "saveRow",
-		"ident": 13,
 		"order": 11,
 		"pvardefs": [
 
@@ -120,7 +110,6 @@
 	},
 	{
 		"name": "saveColumn",
-		"ident": 14,
 		"order": 12,
 		"pvardefs": [
 
@@ -131,7 +120,6 @@
 	},
 	{
 		"name": "saveCell",
-		"ident": 15,
 		"order": 13,
 		"pvardefs": [
 
@@ -142,7 +130,6 @@
 	},
 	{
 		"name": "--- field handling ---",
-		"ident": 6,
 		"order": 14,
 		"pvardefs": [
 
@@ -154,7 +141,6 @@
 	},
 	{
 		"name": "setButtons",
-		"ident": 16,
 		"order": 15,
 		"pvardefs": [
 
@@ -199,7 +185,6 @@
 	},
 	{
 		"name": "doNextPrev",
-		"ident": 3,
 		"order": 16,
 		"pvardefs": [
 			{
@@ -223,7 +208,6 @@
 	},
 	{
 		"name": "openBordersAndShading",
-		"ident": 4,
 		"order": 17,
 		"pvardefs": [
 			{

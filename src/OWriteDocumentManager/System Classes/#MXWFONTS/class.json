@@ -1,6 +1,8 @@
 {
 	"classtype": "kSystemtable",
-	"internalversion": 0,
+	"omnisversion": "11.1",
+	"omnisbuild": 111037255,
+	"internalversion": 1,
 	"properties": {
 		"componenttype": "kCompStoreHidden",
 		"createdate": "2010-04-23 14:07:43",
@@ -9,6 +11,7 @@
 		"moddate": "2014-06-11 11:22:13",
 		"showascheckedout": false,
 		"userinfo": "",
+		"vcsrevision": 0,
 		"version": "4.30.01"
 	},
 	"fonts": [

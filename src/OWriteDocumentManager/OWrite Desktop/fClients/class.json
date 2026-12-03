@@ -1,9 +1,14 @@
 {
 	"classtype": "kFile",
-	"internalversion": 1,
+	"omnisversion": "11.1",
+	"omnisbuild": 111037255,
+	"internalversion": 2,
 	"estrecords": 1000,
 	"properties": {
 		"componenticon": 0,
+		"componentinfo": {
+
+		},
 		"componenttype": "kCompStoreHidden",
 		"createdate": "2010-04-23 14:07:44",
 		"desc": "OWrite: sample data for document evaluation",
@@ -15,6 +20,7 @@
 		"odbcaccessmask": 0,
 		"showascheckedout": false,
 		"userinfo": "",
+		"vcsrevision": 0,
 		"version": "4.00.09"
 	}
 }

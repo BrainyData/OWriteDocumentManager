@@ -1,0 +1,22 @@
+On evClick ## Event Parameters - pRow( Itemreference )
+	For ivObjList.$line from 1 to ivObjList.$linecount step 1
+		For colNo from 1 to ivObjList.$colcount step 1
+			Calculate colValue as ivObjList.C[colNo]
+			If pos(cvTargetString,colValue)
+				Calculate ivObjList.C[colNo] as replaceall(colValue,cvTargetString,cvReplaceString)
+				If cvWriteChanges
+					Do ivOWriteRef.$setselection(0,0,ivObjList.ivObjIdent)
+					# ivObjType,ivObjIdent,ivObjFirstSel,ivObjLastSel,ivObjName,ivObjCalculation,ivObjOrigResult,ivObjNewResult,ivObjClickCalculation
+					Switch ivObjList.$cols.[colNo].$name
+						Case "ivObjName"
+							Calculate ivOWriteRef.$curobjname as ivObjList.C[colNo]
+						Case "ivObjCalculation"
+							Calculate ivOWriteRef.$curobjcalc as ivObjList.C[colNo]
+						Case "ivObjClickCalculation"
+							Calculate ivOWriteRef.$curobjclickcalc as ivObjList.C[colNo]
+					End Switch
+				End If
+			End If
+		End For
+	End For
+	Redraw List

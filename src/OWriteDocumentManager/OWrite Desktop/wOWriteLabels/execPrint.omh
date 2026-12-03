@@ -1,8 +1,8 @@
 Calculate savedPage as iEvalStartPage
-Calculate savedStatus as $root.$prefs.$macosprintstatus
+# Calculate savedStatus as $root.$prefs.$was_macosprintstatus
 Set reference savedDevice to $cdevice()
 Calculate $cdevice as kDevPrinter
-Calculate $root.$prefs.$macosprintstatus as kFalse
+# Calculate $root.$prefs.$was_macosprintstatus as kFalse
 
 Calculate endPage as iEvalPageCount-1
 For iEvalStartPage from 0 to endPage step 1
@@ -14,7 +14,7 @@ For iEvalStartPage from 0 to endPage step 1
 	End If
 End For
 
-Calculate $root.$prefs.$macosprintstatus as savedStatus
+# Calculate $root.$prefs.$was_macosprintstatus as savedStatus
 Calculate $cdevice as savedDevice
 Calculate iEvalStartPage as savedPage
 Do method previewEval

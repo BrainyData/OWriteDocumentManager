@@ -1,5 +1,5 @@
-;  overide this method to load all the properties     ;; called by $construct and revert button
-;       ;; also called by doNextPrev
+# overide this method to load all the properties ## called by $construct and revert button
+# ## also called by doNextPrev
 
 Do method loadTable
 Do method loadRow

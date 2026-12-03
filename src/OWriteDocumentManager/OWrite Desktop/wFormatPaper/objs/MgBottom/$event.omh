@@ -1,4 +1,4 @@
-On evAfter     ;; Event Parameters - pClickedField, pClickedWindow, pMenuLine, pCommandNumber, pRow
+On evAfter ## Event Parameters - pClickedField, pClickedWindow, pMenuLine, pCommandNumber, pRow
 	If #MODIFIED
 		Do method checkPaperSizeValid
 	End If

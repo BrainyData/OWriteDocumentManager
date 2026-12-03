@@ -1,0 +1,66 @@
+# REWRITE ## change_2023_03_20__1
+# check component's version against studio and minimum version for the examples
+
+Set reference refComponent to $components.$findname(pComponentLibName)
+# Breakpoint
+If refComponent
+	
+	# get studio and comp version from component
+	Calculate tmp as refComponent.$version
+	Calculate version_comp_studio as strtok(nam(tmp),'.')
+	Calculate version_comp as tmp
+	
+	# check studio version
+	# - by default each major.minor studio version requires a matching major.minor component build
+	# - exceptions are for new studio versions for which we have not provided a build for yet, but a message is displayed
+	If pStudioVersion>=version_comp_studio&pStudioVersion<(version_comp_studio+1)
+		# OK: versions are compatible
+	Else If pStudioVersion>110&version_comp_studio=110
+		# WARNING: studio version is greater then the last known version
+		# - allow the last known component build to work with this new studio version, albeit provide a warning
+		Begin text block
+		Text:[pOutErrorWarning] 
+		Text:The Omnis Studio version is greater then the build of the [pComponentFileName] component that was available at the time these examples were produced. 
+		Text:The component may work with this version of Studio, but you may encounter incompatibility issues and you should make backups of your libraries and data before you continue. 
+		Text:Please contact Brainy Data Support to ascertain if and when a new build for this version of Studio will be made available.[chr(13)]
+		End text block
+		Get text block pOutErrorWarning
+	Else
+		# FATAL: studio version and component are not compatible
+		Begin text block
+		Text:[pOutErrorFatal]
+		Text:The component [pComponentFileName] is not compatible with this version of Studio. Please refer to technical note TN0022 at https://supportpublic.brainydata.com.[chr(13)]
+		End text block
+		Get text block pOutErrorFatal
+	End If
+	# check component minum version
+	If version_comp<pComponentVersionMin
+		# FATAL: need newer version to run these examples
+		Begin text block
+		Text:[pOutErrorFatal]
+		Text:The component [pComponentFileName] is of an older version and are not compatible with these examples. 
+		Text:You can download the latest builds from the brainy data support pages or demo pages if you do not have an active subscription.[chr(13)]
+		End text block
+		Get text block pOutErrorFatal
+	End If
+	
+Else If not(pCanBeMissing)
+	
+	# FATAL: component is missing and is required for these examples
+	Begin text block
+	Text:[pOutErrorFatal]
+	Text:The component [pComponentFileName] is required but is missing from the [external_folder] folder.[chr(13)]
+	End text block
+	Get text block pOutErrorFatal
+	
+Else
+	
+	# WARNING: component is missing but only required for some features
+	Begin text block
+	Text:[pOutErrorWarning]
+	Text:The component [pComponentFileName] is missing from the [external_folder] folder but is not essentual. Some features in the exampleswill be disabled.[chr(13)]
+	End text block
+	Get text block pOutErrorWarning
+	
+End If
+Quit method version_comp

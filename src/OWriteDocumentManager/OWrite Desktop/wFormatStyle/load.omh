@@ -1,8 +1,10 @@
 
-Calculate ivEditObjRef.$undoenabled as kFalse     ;; prevent assignments to $editstylename pushing undo's on a load
+Calculate ivEditObjRef.$undoenabled as kFalse ## prevent assignments to $editstylename pushing undo's on a load
 Calculate ivEditObjRef.$editstylename as ivStyleName
 
 Calculate ivStyleAfter as ivEditObjRef.$styleafter
+Calculate ivStyleTagList.$line as ivEditObjRef.$styletag+1 ## change_pdfua
+
 Calculate ivFormatFont.$classname as 'wFormatFont'
 Calculate ivFormatParagraph.$classname as 'wFormatParagraph'
 Calculate ivFormatBullets.$classname as 'wFormatBullets'

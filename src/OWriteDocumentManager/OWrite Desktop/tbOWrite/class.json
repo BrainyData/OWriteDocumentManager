@@ -1,6 +1,8 @@
 {
 	"classtype": "kToolbar",
-	"internalversion": 6,
+	"omnisversion": "11.1",
+	"omnisbuild": 111037255,
+	"internalversion": 9,
 	"designtaskname": "Startup_Task",
 	"nextident": 1035,
 	"cvardefs": [
@@ -19,10 +21,15 @@
 	"properties": {
 		"allowdrag": false,
 		"allowresize": false,
+		"canremotedebugwhenlocked": false,
 		"collectperformancedata": false,
 		"componenticon": 0,
+		"componentinfo": {
+
+		},
 		"componenttype": "kCompStoreHidden",
 		"createdate": "2010-04-23 14:07:49",
+		"defaulticoncolor": "kColorDefault",
 		"desc": "OWrite: document manager example toolbar",
 		"editor": "",
 		"editordata": "",
@@ -32,11 +39,13 @@
 		"inheritedorder": 0,
 		"initialdockingarea": "kDockingAreaTop",
 		"issupercomponent": false,
-		"moddate": "2019-02-18 15:04:45",
+		"moddate": "2026-12-03 00:37:05",
 		"showascheckedout": false,
+		"splitbuttonbars": false,
 		"title": "",
 		"userinfo": "",
 		"users": "12345678",
+		"vcsrevision": 0,
 		"version": "4.30.00"
 	}
 }

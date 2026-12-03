@@ -1,16 +1,16 @@
-;  test if list row belongs to a page break or object (we ignore page breaks and object runs)
+# test if list row belongs to a page break or object (we ignore page breaks and object runs)
 If pMasterList.$cols.$findname("ObjIsPageBreak")&pMasterList.ObjIsPageBreak=1&pClientList.ObjIsPageBreak=1
 	Quit method kTrue
 Else If pMasterList.$cols.$findname("StyleId")&pMasterList.StyleId=30&pClientList.StyleId=30
-	Quit method kTrue     ;; ignore style runs that point at objects
+	Quit method kTrue ## ignore style runs that point at objects
 End If
 Calculate savedPath as ivPath
 For col from 1 to pMasterList.$cols.$count step 1
 	Calculate colName as pMasterList.$cols.[col].$name
 	Calculate ivPath as con(savedPath,'.',colName)
-	Redraw {ivPath}
+	Redraw ivPath
 	Switch pMasterList.$cols.[col].$coltype
-		Case kList     ;; must compare nested lists
+		Case kList ## must compare nested lists
 			Calculate masterSubList as pMasterList.C[col]
 			Calculate clientSubList as pClientList.C[col]
 			Do $cinst.$inc_indent
@@ -18,7 +18,7 @@ For col from 1 to pMasterList.$cols.$count step 1
 			Do $cinst.$dec_indent
 		Case kPicture,kBinary
 			If isColorStyle
-				;  must convert to true colors to compare
+				# must convert to true colors to compare
 				Calculate isColorStyle as kFalse
 				Calculate rgb0 as truergb(pMasterList.C[col])
 				Calculate rgb1 as truergb(pClientList.C[col])
@@ -35,7 +35,7 @@ For col from 1 to pMasterList.$cols.$count step 1
 				Do $cinst.$dec_indent
 				Calculate exit as kTrue
 			End If
-		Default     ;; compare simple values
+		Default ## compare simple values
 			Calculate ok as pick(pMasterList.C[col]=pClientList.C[col],kFalse,kTrue)
 			If not(ok)
 				Do $cinst.$addtraceline("ERROR comparing '%%':",ivPath)
@@ -46,7 +46,7 @@ For col from 1 to pMasterList.$cols.$count step 1
 				Do $cinst.$dec_indent
 				Calculate exit as kTrue
 			Else If colName="StyleId"&(pMasterList.C[col]=8|pMasterList.C[col]=10)
-				Calculate isColorStyle as kTrue     ;; "StyleId" preceeds "StyleValue"
+				Calculate isColorStyle as kTrue ## "StyleId" preceeds "StyleValue"
 			End If
 	End Switch
 	If exit

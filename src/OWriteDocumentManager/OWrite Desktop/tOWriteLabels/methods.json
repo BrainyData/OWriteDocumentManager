@@ -1,7 +1,6 @@
 [
 	{
 		"name": "$buildList",
-		"ident": 0,
 		"order": 1,
 		"pvardefs": [
 
@@ -12,7 +11,6 @@
 	},
 	{
 		"name": "$setSmartList",
-		"ident": 1,
 		"order": 2,
 		"pvardefs": [
 			{
@@ -30,7 +28,6 @@
 	},
 	{
 		"name": "$setInsertValues",
-		"ident": 2,
 		"order": 3,
 		"pvardefs": [
 
@@ -41,7 +38,6 @@
 	},
 	{
 		"name": "$dowork",
-		"ident": 3,
 		"order": 4,
 		"pvardefs": [
 
@@ -58,7 +54,6 @@
 	},
 	{
 		"name": "$getLabelSampleData",
-		"ident": 4,
 		"order": 5,
 		"pvardefs": [
 
@@ -145,7 +140,6 @@
 	},
 	{
 		"name": "$getLabelSamplePickList",
-		"ident": 5,
 		"order": 6,
 		"pvardefs": [
 
@@ -204,7 +198,6 @@
 	},
 	{
 		"name": "$importLabelSampleData",
-		"ident": 6,
 		"order": 7,
 		"pvardefs": [
 			{

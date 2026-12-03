@@ -6,7 +6,7 @@ Switch pAction
 	Case 'NextPage','Btn03'
 		Do method execNavigate (iEvalStartPage+1)
 	Case 'LastPage','Btn04'
-		Do method execNavigate (iEvalPageCount-1)     ;; start page must be one less then page count
+		Do method execNavigate (iEvalPageCount-1) ## start page must be one less then page count
 	Case 'SaveAs'
 		Do method execSaveAs
 	Case 'ImportLabel'
@@ -26,7 +26,7 @@ Switch pAction
 	Case 'EditDetails'
 		Do method execEditDetails
 	Case 'ApplyDetails'
-		;  called by wOWriteLabelDetails
+		# called by wOWriteLabelDetails
 		Do method getRecordIndexFromLabel Returns ix
 		Calculate refDataList.[ix] as pData
 		Do method modContentChanged

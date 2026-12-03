@@ -1,7 +1,6 @@
 [
 	{
 		"name": "$serverNewDocument",
-		"ident": 0,
 		"order": 1,
 		"clientexec": false,
 		"pvardefs": [
@@ -28,7 +27,6 @@
 	},
 	{
 		"name": "$serverSaveData",
-		"ident": 1,
 		"order": 2,
 		"clientexec": false,
 		"pvardefs": [

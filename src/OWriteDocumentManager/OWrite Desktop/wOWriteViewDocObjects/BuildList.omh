@@ -3,8 +3,10 @@ If pEditObjRef
 Else
 	Set reference ivOWriteRef to $iwindows.wOWriteLabels.$objs.Preview
 End If
-Do ivObjList.$define(ivObjType,ivObjIdent,ivObjFirstSel,ivObjLastSel,ivObjName,ivObjCalculation,ivObjOrigResult,ivObjNewResult)
-Do pEditObjRef.$getobjslist(ivObjList,kWriObjTypeNone)     ;; kWriObjTypeNone = get all objects
+Do ivOWriteRef.$disablescreenupdates() ## change_20220909_1
+Do ivOWriteRef.$getselection(selFirst,selLast,selObj) ## change_20220909_1
+Do ivObjList.$define(ivObjType,ivObjIdent,ivObjFirstSel,ivObjLastSel,ivObjName,ivObjCalculation,ivObjOrigResult,ivObjNewResult,ivObjClickCalculation) ## change_20220909_1 - added ivObjClickCalculation
+Do pEditObjRef.$getobjslist(ivObjList,kWriObjTypeNone) ## kWriObjTypeNone = get all objects
 For ivObjList.$line from 1 to ivObjList.$linecount step 1
 	Switch ivObjList.ivObjType
 		Case kWriObjTypeCalc
@@ -31,7 +33,7 @@ For ivObjList.$line from 1 to ivObjList.$linecount step 1
 			Calculate ivObjList.ivObjType as kWriObjTypeText
 		Case kWriObjTypeTextbox
 			Calculate ivObjList.ivObjType as kWriObjTypeTextbox
-		Case kWriObjTypeHeadFoot     ;; CHANGE_V3A7 begins
+		Case kWriObjTypeHeadFoot ## CHANGE_V3A7 begins
 			Calculate ivObjList.ivObjType as kWriObjTypeHeadFoot
 		Case kWriObjTypeInfo
 			Calculate ivObjList.ivObjType as kWriObjTypeInfo
@@ -44,6 +46,10 @@ For ivObjList.$line from 1 to ivObjList.$linecount step 1
 					Calculate ivObjList.ivObjCalculation as kWriObjTypeInfoDate
 				Case kWriObjTypeInfoTime
 					Calculate ivObjList.ivObjCalculation as kWriObjTypeInfoTime
-			End Switch     ;; CHANGE_V3A7 ends
+			End Switch ## CHANGE_V3A7 ends
 	End Switch
+	Do ivOWriteRef.$setselection(0,0,ivObjList.ivObjIdent)
+	Calculate ivObjList.ivObjClickCalculation as ivOWriteRef.$curobjclickcalc
 End For
+Do ivOWriteRef.$setselection(selFirst,selLast,selObj) ## change_20220909_1
+Do ivOWriteRef.$enablescreenupdates() ## change_20220909_1

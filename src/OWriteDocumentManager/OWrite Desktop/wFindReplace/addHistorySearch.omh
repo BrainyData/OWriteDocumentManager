@@ -1,4 +1,4 @@
-;  add the current find text to our history list
+# add the current find text to our history list
 If not(cvSearchList.$linecount)
 	Do cvSearchList.$define(cvFindText)
 End If

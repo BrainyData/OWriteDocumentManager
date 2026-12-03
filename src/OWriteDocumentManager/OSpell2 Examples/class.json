@@ -1,7 +1,12 @@
 {
 	"classtype": "kFolder",
-	"internalversion": 1,
+	"omnisversion": "11.1",
+	"omnisbuild": 111037255,
+	"internalversion": 2,
 	"properties": {
+		"componentinfo": {
+
+		},
 		"componenttype": "kCompStoreHidden",
 		"createdate": "2010-04-23 14:07:45",
 		"desc": "",
@@ -11,6 +16,7 @@
 		"moddate": "2015-09-03 09:39:58",
 		"showascheckedout": false,
 		"userinfo": "",
+		"vcsrevision": 0,
 		"version": "4.00.00"
 	}
 }

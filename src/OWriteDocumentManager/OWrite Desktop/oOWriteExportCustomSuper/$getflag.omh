@@ -1,2 +1,2 @@
-Do bitshiftl(flag,pFlagShift)
-Quit method bitand(pInteger,flag)>0
+Do bitshiftl(flag1,pFlagShift)
+Quit method bitand(pInteger,flag1)>0

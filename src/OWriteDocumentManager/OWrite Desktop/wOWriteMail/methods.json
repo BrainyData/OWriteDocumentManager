@@ -1,7 +1,6 @@
 [
 	{
 		"name": "$construct",
-		"ident": 1,
 		"order": 1,
 		"pvardefs": [
 			{
@@ -35,7 +34,6 @@
 	},
 	{
 		"name": "$destruct",
-		"ident": 2,
 		"order": 2,
 		"pvardefs": [
 
@@ -46,7 +44,6 @@
 	},
 	{
 		"name": "$openurl",
-		"ident": 4,
 		"order": 3,
 		"desc": "23_09_2011_CHANGE_1 new method",
 		"pvardefs": [
@@ -66,7 +63,6 @@
 	},
 	{
 		"name": "$opendocument",
-		"ident": 5,
 		"order": 4,
 		"pvardefs": [
 			{
@@ -100,7 +96,6 @@
 	},
 	{
 		"name": "$owrite_export",
-		"ident": 3,
 		"order": 5,
 		"pvardefs": [
 			{
@@ -190,7 +185,6 @@
 	},
 	{
 		"name": "sendMail",
-		"ident": 0,
 		"order": 6,
 		"pvardefs": [
 
@@ -333,7 +327,6 @@
 	},
 	{
 		"name": "$smtpstatusproc",
-		"ident": 7,
 		"order": 8,
 		"pvardefs": [
 

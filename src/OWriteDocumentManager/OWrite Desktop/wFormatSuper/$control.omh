@@ -1,5 +1,5 @@
 If $ctask.tvDebug
-	Send to trace log {[$cclass().$name].[$cmethod().$name]: pEventCode=[pEventCode]    pNextCode = [pNextCode]    $cobj().$name=[$cobj().$name]}
+	Send to trace log [$cclass().$name].[$cmethod().$name]: pEventCode=[pEventCode]    pNextCode = [pNextCode]    $cobj().$name=[$cobj().$name]
 End If
 On evBefore
 	Switch $cobj.$objtype
@@ -9,7 +9,7 @@ On evBefore
 On evKey
 	Switch $cobj.$objtype
 		Case kEntry,kMultilineEntry,kCombo
-			Set reference ref to $cobj()     ;; in case something happens to $cobj
+			Set reference ref to $cobj() ## in case something happens to $cobj
 			Process event and continue
 			Do method contentChanged (ref) Returns changed
 			If changed
@@ -26,7 +26,7 @@ On evAfter
 On evClick
 	Switch $cobj.$objtype
 		Case kCombo
-			Set reference ref to $cobj()     ;; in case something happens to $cobj
+			Set reference ref to $cobj() ## in case something happens to $cobj
 			Process event and continue
 			Do method contentChanged (ref) Returns changed
 			If changed
@@ -45,7 +45,7 @@ On evClick
 					Set reference parentRef to $cinst
 				End If
 				While ref.$dataname=$cobj.$dataname
-					Calculate ref.$iconid as ref.$userinfo     ;; CHANGE_V3
+					Calculate ref.$iconid as ref.$userinfo ## CHANGE_V3
 					Set reference ref to parentRef.$objs.$next(ref)
 				End While
 			End If

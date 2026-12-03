@@ -1,6 +1,8 @@
 {
 	"classtype": "kObjectclass",
-	"internalversion": 1,
+	"omnisversion": "11.1",
+	"omnisbuild": 111037255,
+	"internalversion": 4,
 	"superclass": ".FileOps.FileOps",
 	"designtaskname": "Startup_Task",
 	"cvardefs": [
@@ -95,8 +97,12 @@
 		}
 	],
 	"properties": {
+		"canremotedebugwhenlocked": false,
 		"collectperformancedata": false,
 		"componenticon": 0,
+		"componentinfo": {
+
+		},
 		"componenttype": "kCompStoreHidden",
 		"createdate": "2013-11-27 10:12:15",
 		"desc": "OWrite: For exporting OWrite data to other formats implemented by developer CHANGE_2013_11_27_1 (requires OWrite version 3.5.0)",
@@ -104,10 +110,11 @@
 		"editordata": "",
 		"external": true,
 		"issupercomponent": false,
-		"moddate": "2015-09-03 09:40:01",
+		"moddate": "2026-12-02 23:08:24",
 		"selfcontained": false,
 		"showascheckedout": false,
 		"userinfo": "",
+		"vcsrevision": 0,
 		"version": ""
 	}
 }

@@ -1,4 +1,4 @@
-;  move this window away from selection if possible
+# move this window away from selection if possible
 Do ivOWriteRef.$getselbounds(top,left,bottom,right)
 Calculate top0 as $cinst.$top
 Calculate bottom0 as top0+$cinst.$height+30
@@ -9,7 +9,7 @@ If bottom0>bottom
 	Calculate bottom0 as bottom
 End If
 If top0<bottom0
-	;  see where the biggest space is
+	# see where the biggest space is
 	Calculate sheight as sys(105)
 	If sheight-bottom>top
 		Calculate $cinst.$top as bottom+20

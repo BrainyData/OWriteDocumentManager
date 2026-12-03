@@ -1,0 +1,21 @@
+Do menuList.$define(Text,ID,Flags)
+Switch pType
+	Case kWriObjTypeInfoPgNum
+		Calculate hwnd as $cinst.$objs.btnInsertPgNum.$hwnd ## change_2020_11_22__1
+		Do menuList.$add('Page Number',kWriObjTypeInfoPgNum,kWriMenuItemEnabled)
+		Do menuList.$add('... ignore first page',kWriObjTypeInfoPgNumFP,kWriMenuItemEnabled)
+		Do menuList.$add('... upper-case roman numerals',kWriObjTypeInfoPgNumUR,kWriMenuItemEnabled)
+		Do menuList.$add('... lower-case roman numerals',kWriObjTypeInfoPgNumLR,kWriMenuItemEnabled)
+	Case kWriObjTypeInfoPgCnt
+		Calculate hwnd as $cinst.$objs.btnInsertPgCnt.$hwnd ## change_2020_11_22__1
+		Do menuList.$add('Page Count',kWriObjTypeInfoPgCnt,kWriMenuItemEnabled)
+		Do menuList.$add('... ignore first page',kWriObjTypeInfoPgCntFP,kWriMenuItemEnabled)
+		Do menuList.$add('... upper-case roman numerals',kWriObjTypeInfoPgCntUR,kWriMenuItemEnabled)
+		Do menuList.$add('... lower-case roman numerals',kWriObjTypeInfoPgCntLR,kWriMenuItemEnabled)
+	Default
+		Quit method kFalse
+End Switch
+Do OWrite.$popupmenulist(hwnd,menuList,kTrue,0,0) Returns ID ## change_2020_11_22__1
+If ID
+	Do method insertInfoField (ID)
+End If

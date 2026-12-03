@@ -1,4 +1,4 @@
-On evClick     ;; Event Parameters - pRow( Itemreference )
+On evClick ## Event Parameters - pRow( Itemreference )
 	Do FileOps.$putfilename(path,"Select destinatoin file for PDF output.") Returns #F
 	If flag true
 		Do $cdevice.$assign(kDevPdf)

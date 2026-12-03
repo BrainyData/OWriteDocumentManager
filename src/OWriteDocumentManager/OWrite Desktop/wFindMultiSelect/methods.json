@@ -1,7 +1,6 @@
 [
 	{
 		"name": "$construct",
-		"ident": 1,
 		"order": 1,
 		"pvardefs": [
 
@@ -12,7 +11,6 @@
 	},
 	{
 		"name": "$destruct",
-		"ident": 2,
 		"order": 2,
 		"pvardefs": [
 
@@ -23,7 +21,6 @@
 	},
 	{
 		"name": "$event",
-		"ident": 3,
 		"order": 3,
 		"pvardefs": [
 
@@ -34,7 +31,6 @@
 	},
 	{
 		"name": "$selectionChanged",
-		"ident": 6,
 		"order": 4,
 		"pvardefs": [
 			{
@@ -52,7 +48,6 @@
 	},
 	{
 		"name": "DoSearch",
-		"ident": 0,
 		"order": 5,
 		"pvardefs": [
 			{
@@ -85,7 +80,6 @@
 	},
 	{
 		"name": "CancelSearch",
-		"ident": 4,
 		"order": 6,
 		"pvardefs": [
 
@@ -96,7 +90,6 @@
 	},
 	{
 		"name": "ClearSearch",
-		"ident": 9,
 		"order": 7,
 		"pvardefs": [
 
@@ -107,7 +100,6 @@
 	},
 	{
 		"name": "UpdateStatusText",
-		"ident": 5,
 		"order": 8,
 		"pvardefs": [
 
@@ -118,7 +110,6 @@
 	},
 	{
 		"name": "PopupMenu",
-		"ident": 7,
 		"order": 9,
 		"pvardefs": [
 
@@ -170,7 +161,6 @@
 	},
 	{
 		"name": "SetFieldBackground",
-		"ident": 8,
 		"order": 10,
 		"pvardefs": [
 

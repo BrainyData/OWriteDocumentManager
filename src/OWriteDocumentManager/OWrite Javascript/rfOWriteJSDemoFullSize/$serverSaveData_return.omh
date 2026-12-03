@@ -1,8 +1,8 @@
-;  handles case when data was saved for a PDF preview request
+# handles case when data was saved for a PDF preview request
 
-;  call super-class method for standard behaviour after a save
+# call super-class method for standard behaviour after a save
 Do inherited
-;  now test if we saved for a click on btnShowPDF
+# now test if we saved for a click on btnShowPDF
 If ivInSaveForPDF
 	Calculate ivInSaveForPDF as kFalse
 	Do $cinst.$showOverlay(kTrue)

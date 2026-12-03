@@ -1,19 +1,19 @@
 
-;  CHANGE_V3A12 begins
-;  construct path to our fontmap name
+# CHANGE_V3A12 begins
+# construct path to our fontmap name
 If len(tvFontmapPath)=0
-	;  see if we have a V3 fontmap
+	# see if we have a V3 fontmap
 	Calculate tvFontmapPath as con(ivExamplesPath,"fontmap_v3")
 	If FileOps.$doesfileexist(tvFontmapPath)
 		Calculate tvFontmapIsV2 as kFalse
 	Else
-		;  set V2 fontmap path if we don't have a V3 fontmap
+		# set V2 fontmap path if we don't have a V3 fontmap
 		Calculate tvFontmapPath as con(ivExamplesPath,"fontmap")
 		Calculate tvFontmapIsV2 as kTrue
 	End If
 End If
 
-;  load the fontmap from disk
+# load the fontmap from disk
 If FileOps.$doesfileexist(tvFontmapPath)
 	Do fontmapFile.$openfile(tvFontmapPath)
 	Do fontmapFile.$readfile(fontmapBin)
@@ -33,4 +33,4 @@ Else
 End If
 
 Quit method fontmapLoaded
-;  CHANGE_V3A12 ends
+# CHANGE_V3A12 ends

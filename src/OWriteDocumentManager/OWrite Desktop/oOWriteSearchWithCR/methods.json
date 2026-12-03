@@ -1,7 +1,6 @@
 [
 	{
 		"name": "$construct",
-		"ident": 1,
 		"order": 1,
 		"pvardefs": [
 
@@ -13,7 +12,6 @@
 	},
 	{
 		"name": "$destruct",
-		"ident": 0,
 		"order": 2,
 		"pvardefs": [
 
@@ -25,7 +23,6 @@
 	},
 	{
 		"name": "$search_with_cr",
-		"ident": 2,
 		"order": 3,
 		"pvardefs": [
 			{

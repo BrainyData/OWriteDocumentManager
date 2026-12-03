@@ -1,4 +1,4 @@
-Test for window open {wFindReplace}
+Test for window open wFindReplace
 If flag true
 	Bring window instance to front wFindReplace
 	Do $iwindows.wFindReplace.$setreadonly(ivReadOnly)

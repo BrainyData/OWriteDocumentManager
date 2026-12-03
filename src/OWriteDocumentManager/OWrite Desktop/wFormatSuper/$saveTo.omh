@@ -1,7 +1,7 @@
 
-;  CHANGE_V3A12     ;; new method
+# CHANGE_V3A12 ## new method
 
-;  apply current properties to specified OWrite field
+# apply current properties to specified OWrite field
 Set reference saved_ref to $cinst.ivEditObjRef
 Set reference ivEditObjRef to pOWriteRef
 

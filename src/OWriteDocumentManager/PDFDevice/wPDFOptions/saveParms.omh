@@ -1,4 +1,4 @@
-;  check password and prompt user with recomendations if required
+# check password and prompt user with recomendations if required
 If len(ivParams.OwnerPassword)=0&len(ivParams.UserPassword)>0
 	Yes/No message Security Options {Owner password is empty. Specifying a user password only may prevent owner access of the resulting PDF file. Continue?}
 	If flag false
@@ -6,12 +6,26 @@ If len(ivParams.OwnerPassword)=0&len(ivParams.UserPassword)>0
 		Quit method kFalse
 	End If
 End If
-;  special case for color button, page layout and mode
+# check languag which must now be specified for any PDF file change_20250316_pdfua
+If len(ivParams.PdfLang)<2
+	If ivParams.PdfProfile=kDevPdfProfileUA1
+		OK message Profile Error {A valid language or language-country code must be specified for PDF/UA profiles}
+		Calculate refTabPane.$currenttab as 6
+		Quit method kFalse
+	Else
+		Yes/No message Profile Recomendation {It is good practice to provide a language or language-country code. Continue without a code?}
+		If flag false
+			Calculate refTabPane.$currenttab as 6
+			Quit method kFalse
+		End If
+	End If
+End If
+# special case for color button, page layout and mode
 Calculate ivParams.WMTextColor as refWMTextColor.$contents
 Calculate ivParams.WMFont as refWMFontName.$contents
 Calculate ivParams.PageLayout as refPageLayout.$contents
 Calculate ivParams.PageMode as refPageMode.$contents
-;  save security permissions
+# save security permissions
 Calculate permissionBits as pick(ivPermPrint,permissionBits,bitor(permissionBits,kDevPdfPermPrint))
 Calculate permissionBits as pick(ivPermModify,permissionBits,bitor(permissionBits,kDevPdfPermModify))
 Calculate permissionBits as pick(ivPermCopy,permissionBits,bitor(permissionBits,kDevPdfPermCopy))
@@ -21,6 +35,6 @@ Calculate permissionBits as pick(ivPermExtract,permissionBits,bitor(permissionBi
 Calculate permissionBits as pick(ivPermAssemble,permissionBits,bitor(permissionBits,kDevPdfPermAssemble))
 Calculate permissionBits as pick(ivPermPrintFull,permissionBits,bitor(permissionBits,kDevPdfPermPrintFull))
 Calculate ivParams.Permissions as permissionBits
-;  now save all the device parameters
+# now save all the device parameters
 Do $devices.[kDevPdf].$setparam(kDevPdfAll,ivParams)
 Quit method kTrue

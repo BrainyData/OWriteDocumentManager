@@ -1,4 +1,4 @@
-;  termination required for PDFDevice
+# termination required for PDFDevice
 If tvCanDoPDF
-	;  termination code here
+	# termination code here
 End If

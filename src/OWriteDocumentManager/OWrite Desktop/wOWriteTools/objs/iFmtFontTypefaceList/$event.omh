@@ -1,6 +1,6 @@
 On evClick
 	Do $cinst.$setFocusOWrite()
-	;  simply assign the Omnis font name and styles
+	# simply assign the Omnis font name and styles
 	Do iFRefOWrite.$startundo()
 	Calculate iFRefOWrite.$curfont as iFmtFontTypefaceList.OmnisFontName
 	Calculate iFRefOWrite.$curbold as iFmtFontTypefaceList.OmnisStyleBold

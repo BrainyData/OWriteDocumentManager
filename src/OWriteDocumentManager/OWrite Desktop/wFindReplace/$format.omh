@@ -1,4 +1,4 @@
-;  open the required format window
+# open the required format window
 Switch pWhat
 	Case 'Font'
 		Calculate windowName as "wFormatFont"
@@ -9,7 +9,7 @@ Switch pWhat
 	Case 'Style'
 		Calculate windowName as "wFindStyle"
 End Switch
-;  this method is called by our format menus
+# this method is called by our format menus
 If pIsFind
 	Set reference objref to cvFindObj.$ref
 Else

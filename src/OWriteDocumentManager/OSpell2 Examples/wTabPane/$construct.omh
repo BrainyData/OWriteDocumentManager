@@ -1,4 +1,4 @@
-Set main file {fDocuments}
+Set main file fDocuments
 Clear main file
 Next
 Calculate ivTab1Title as fDocuments.title

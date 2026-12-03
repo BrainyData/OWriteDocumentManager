@@ -1,0 +1,12 @@
+# enables/disables the replace buttons "Replace & Find" and "Replace" which act on the current selection
+# and sets the state for the button "Replace All" accoding to contents of ivReplaceText and ivSearchText
+#
+# ## if the current selection was set by a find action, ivSearchTextFound and ivSearchText should match
+# ## and the buttons are enabled if ivReplaceText is not empty
+Calculate enable as len(ivReplaceText)&len(ivSearchTextFound)&ivSearchTextFound=ivSearchText
+Calculate $cinst.$objs.btnReplace.$enabled as enable
+Calculate $cinst.$objs.btnReplaceAndFind.$enabled as enable
+
+# ## the "Replace All" button is enabled if both ivReplaceText and ivSearchText are not empty
+Calculate enable as len(ivReplaceText)&len(ivSearchText)
+Calculate $cinst.$objs.btnReplaceAll.$enabled as enable

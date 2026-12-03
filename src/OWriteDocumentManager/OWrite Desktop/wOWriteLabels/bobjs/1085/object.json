@@ -4,6 +4,9 @@
 	"objtype": "kLine",
 	"properties": {
 		"bordercolor": "kDarkGray",
+		"componentinfo": {
+
+		},
 		"designactive": true,
 		"edgefloat": "kEFall",
 		"effect": "kBorderNone",

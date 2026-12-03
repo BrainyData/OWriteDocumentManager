@@ -1,5 +1,5 @@
-;  import label data from a tab delimited text file
-;  the first line must contain the field names
+# import label data from a tab delimited text file
+# the first line must contain the field names
 
 Do theFile.$openfile(pFilePath,kTrue) Returns #F
 If flag true
@@ -10,7 +10,7 @@ If flag true
 	Do cvSampleData.$define()
 	Calculate theData as replaceall(theData,chr(13,10),chr(13))
 	Calculate theData as replaceall(theData,chr(10,13),chr(13))
-	;  get the record column names and define the lists
+	# get the record column names and define the lists
 	Calculate theRec as strtok('theData',chr(13))
 	While len(theRec)
 		Calculate theValue as strtok('theRec',chr(kTab))
@@ -19,7 +19,7 @@ If flag true
 		Do cvSampleData.$cols.$add('col_name',kCharacter,kSimplechar,100) Returns refCol
 		Calculate refCol.$name as theValue
 	End While
-	;  load the data
+	# load the data
 	While len(theData)
 		Calculate theRec as strtok('theData',chr(13))
 		Calculate cnt as 1

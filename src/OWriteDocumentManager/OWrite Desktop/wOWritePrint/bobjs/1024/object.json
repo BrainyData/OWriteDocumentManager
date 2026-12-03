@@ -4,6 +4,9 @@
 	"objtype": "kBackpicture",
 	"properties": {
 		"cachepicture": false,
+		"componentinfo": {
+
+		},
 		"designactive": true,
 		"edgefloat": "kEFnone",
 		"fieldstyle": "",

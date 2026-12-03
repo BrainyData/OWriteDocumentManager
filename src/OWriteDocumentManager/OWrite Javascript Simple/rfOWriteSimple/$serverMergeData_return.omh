@@ -1,3 +1,3 @@
-;  load our data after a merge data call to the server
+# load our data after a merge data call to the server
 Do $cinst.$objs.OWrite.$loaddata()
-Do $cinst.$objs.OWrite.$modified.$assign(kTrue)     ;; $loaddata clears modified state
+Do $cinst.$objs.OWrite.$modified.$assign(kTrue) ## $loaddata clears modified state

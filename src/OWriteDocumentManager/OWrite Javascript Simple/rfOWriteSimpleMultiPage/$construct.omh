@@ -1,4 +1,4 @@
-;  load some test documents
+# load some test documents
 Do objServerOWrite.$loaddata("Test document one",kWriFmtText)
 Do objServerOWrite.$savedata(ivDocOne,kWriFmtDefault,kFalse,kWriSaveAsList,kTrue,kWriSaveRawPicts,kTrue)
 

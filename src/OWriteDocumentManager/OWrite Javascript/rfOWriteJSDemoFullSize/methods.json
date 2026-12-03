@@ -1,7 +1,6 @@
 [
 	{
 		"name": "$=== rfOWriteJSDemoFullSize ===",
-		"ident": 2,
 		"order": 1,
 		"clientexec": false,
 		"pvardefs": [
@@ -14,7 +13,6 @@
 	},
 	{
 		"name": "$setButtonStates",
-		"ident": 0,
 		"order": 2,
 		"clientexec": true,
 		"pvardefs": [
@@ -26,7 +24,6 @@
 	},
 	{
 		"name": "$serverSaveData_return",
-		"ident": 1,
 		"order": 3,
 		"clientexec": true,
 		"pvardefs": [

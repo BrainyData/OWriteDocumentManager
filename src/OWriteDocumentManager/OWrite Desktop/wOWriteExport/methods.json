@@ -1,7 +1,6 @@
 [
 	{
 		"name": "$construct",
-		"ident": 1,
 		"order": 1,
 		"pvardefs": [
 			{
@@ -50,7 +49,6 @@
 	},
 	{
 		"name": "$destruct",
-		"ident": 2,
 		"order": 2,
 		"pvardefs": [
 
@@ -61,7 +59,6 @@
 	},
 	{
 		"name": "$control",
-		"ident": 9,
 		"order": 3,
 		"pvardefs": [
 
@@ -95,7 +92,6 @@
 	},
 	{
 		"name": "$setbuttons",
-		"ident": 10,
 		"order": 4,
 		"pvardefs": [
 
@@ -153,7 +149,6 @@
 	},
 	{
 		"name": "$opendocument",
-		"ident": 6,
 		"order": 5,
 		"pvardefs": [
 			{
@@ -202,7 +197,6 @@
 	},
 	{
 		"name": "$openurl",
-		"ident": 8,
 		"order": 6,
 		"desc": "23_09_2011_CHANGE_1 new method",
 		"pvardefs": [
@@ -222,7 +216,6 @@
 	},
 	{
 		"name": "$owrite_export",
-		"ident": 3,
 		"order": 7,
 		"pvardefs": [
 			{
@@ -354,7 +347,6 @@
 	},
 	{
 		"name": "export",
-		"ident": 0,
 		"order": 8,
 		"pvardefs": [
 
@@ -428,7 +420,6 @@
 	},
 	{
 		"name": "exportOneDoc",
-		"ident": 5,
 		"order": 9,
 		"pvardefs": [
 			{
@@ -492,7 +483,6 @@
 	},
 	{
 		"name": "writeOneFile",
-		"ident": 4,
 		"order": 10,
 		"pvardefs": [
 			{
@@ -524,7 +514,6 @@
 	},
 	{
 		"name": "validatePath",
-		"ident": 7,
 		"order": 11,
 		"pvardefs": [
 			{
@@ -542,7 +531,6 @@
 	},
 	{
 		"name": "validateNameForURL",
-		"ident": 11,
 		"order": 12,
 		"pvardefs": [
 			{
@@ -555,7 +543,13 @@
 			}
 		],
 		"lvardefs": [
-
+			{
+				"name": "result",
+				"order": 2,
+				"type": "kCharacter",
+				"subtype": "kSimplechar",
+				"sublen": 100000000
+			}
 		]
 	}
 ]

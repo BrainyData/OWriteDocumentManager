@@ -6,7 +6,7 @@ If mid(iWRefOWrite().$name,1,7)='wOWrite'
 				Calculate lCalculation as con(iFileCategoryList.iFile,".",iFieldList.iFieldName)
 				Calculate lToolTip as iFieldList.iFieldDefinition
 				Set reference lFldRef to $clib.$files.[iFieldList.iFileName].$objs.[iFieldList.iFieldName].$ref
-				Calculate lPicture as lFldRef.$objtype=kPicture|lFldRef.$objtype=kBinary     ;; CHANGE_1014_07_18__1 only appears in list if intended so binary is typically raw image JPEG or PNG
+				Calculate lPicture as lFldRef.$objtype=kPicture|lFldRef.$objtype=kBinary ## CHANGE_1014_07_18__1 only appears in list if intended so binary is typically raw image JPEG or PNG
 			Case cTypeOther
 				Calculate lDisplayName as iFieldList.iFileName
 				Calculate lCalculation as iFieldList.iFieldName

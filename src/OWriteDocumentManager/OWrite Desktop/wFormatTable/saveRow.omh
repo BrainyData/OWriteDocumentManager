@@ -1,4 +1,4 @@
-;  size
+# size
 Do method $cinst.$saveProperty (ivEditObjRef.$curtblrowheight.$ref,refRowHeight)
-;  row behaviour
+# row behaviour
 Do method $cinst.$saveProperty (ivEditObjRef.$curtblrowtype.$ref,refRowTypeNone)

@@ -1,0 +1,11 @@
+# called by replace all button
+
+# calculate search flags and search type
+Calculate searchFlags as pick(ivSearchOptMatchCase,con(searchFlags,"i"),searchFlags)
+Calculate searchFlags as pick(ivSearchOptWholeWord,searchFlags,con(searchFlags,"w"))
+Calculate searchType as pick(ivSearchOptRegExp,"text","textRegExp")
+Calculate searchMode as "ReplaceAll"
+# call owrite $search
+# JavaScript: console.log("type:"+searchType+"  flags:"+searchFlags+"  mode:"+searchMode)
+Do $cwind.$objs.jsOWrite.$searchex(searchType,ivSearchText,searchFlags,searchMode,ivReplaceText,"replaceAll",ivSearchText)
+# ## Note: last two parameters are the async parameters (the action and the action data)

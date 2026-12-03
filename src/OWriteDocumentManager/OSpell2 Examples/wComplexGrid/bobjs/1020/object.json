@@ -6,15 +6,21 @@
 		"align": "kLeftJst",
 		"backcolor": "kColor3DFace",
 		"backpattern": 15,
+		"bordercolor": "RGB(0,0,0)",
+		"componentinfo": {
+
+		},
 		"designactive": true,
 		"edgefloat": "kEFnone",
-		"fieldstyle": "CtrlPushButton",
+		"effect": "kBorderNone",
+		"fieldstyle": "CtrlPushButton2",
 		"font": 8,
 		"fontsize": 0,
 		"fontstyle": "kPlain",
 		"forecolor": "kColorForeFill",
 		"height": 73,
 		"left": 184,
+		"linestyle": 1,
 		"objlink": 0,
 		"text": {
 			"type": 14,

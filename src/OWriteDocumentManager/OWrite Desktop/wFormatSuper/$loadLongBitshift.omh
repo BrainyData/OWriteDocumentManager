@@ -1,5 +1,5 @@
-;  load window field with property value using a bit value
-;       ;; this is for radio groups only
+# load window field with property value using a bit value
+# ## this is for radio groups only
 
 If isnull(pInLong)
 	Calculate $cinst.[pFieldRef.$dataname] as kNullRadio

@@ -1,12 +1,12 @@
-;  initialize variables
+# initialize variables
 Do ivRefList.$define(ref)
-;  are we a subwindow
+# are we a subwindow
 Calculate ivIsSubWindow as $cwind().$name<>$cinst().$name
 If ivIsSubWindow
-	;  hide our buttons if we are a subwindow
-	Hide fields {buttRevert,buttCancel,buttApply}
+	# hide our buttons if we are a subwindow
+	Hide fields buttRevert,buttCancel,buttApply
 Else
-	Calculate $root.$prefs.$usecms as pOWriteRef.$showcms     ;; CHANGE_V3 fixed notation error
+	Calculate $root.$prefs.$usecms as pOWriteRef.$showcms ## CHANGE_V3 fixed notation error
 	Set reference ivEditObjRef to pEditObjRef.$ref
 	Set reference ivOWriteRef to pOWriteRef.$ref
 	Calculate ivIsForFind as pIsForFind

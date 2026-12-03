@@ -1,8 +1,8 @@
 Set reference ivCallingWindow to pCallingWindow
-;  copy data into instance row
+# copy data into instance row
 Do ivData.$copydefinition(pDataList)
 Calculate ivData as pDataList.[pLine]
-;  create labels and entry fields
+# create labels and entry fields
 For ln from 1 to pPickList.$linecount step 1
 	If pPickList.[ln].Selected
 		Do $cinst.$bobjs.$add(kLabel,ypos,cLabelLeft,cLabelHeight,cLabelWidth) Returns iref
@@ -15,9 +15,9 @@ For ln from 1 to pPickList.$linecount step 1
 		Calculate ypos as ypos+25
 	End If
 End For
-;  position buttons
+# position buttons
 Calculate refSave.$top as ypos+10
 Calculate refCancel.$top as ypos+10
-;  size window
+# size window
 Calculate $cinst.$height as ypos+40
 Calculate $cinst.$title as con("Label ",pLine," Details")

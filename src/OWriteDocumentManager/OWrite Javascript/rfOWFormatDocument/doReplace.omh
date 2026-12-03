@@ -1,0 +1,4 @@
+# called after a successful search ## use insert to replace current selection
+#
+Do $cwind.$objs.jsOWrite.$insert(kWriObjTypeText,ivReplaceText,kWriInsertOver,"replace",ivReplaceText)
+# ## Note: last two parameters are the async parameters (the action and the action data)

@@ -4,6 +4,9 @@
 	"objtype": "kToolSpacer",
 	"properties": {
 		"blank": false,
+		"componentinfo": {
+
+		},
 		"flexible": false
 	}
 }

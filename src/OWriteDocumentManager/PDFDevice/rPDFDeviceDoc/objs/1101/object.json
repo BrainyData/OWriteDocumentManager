@@ -4,6 +4,9 @@
 	"objtype": "kText",
 	"properties": {
 		"align": "kLeftJst",
+		"componentinfo": {
+
+		},
 		"desgroup": 0,
 		"deslock": false,
 		"fieldstyle": "",
@@ -17,6 +20,8 @@
 		"lineno": 55,
 		"lineoffset": 0.0,
 		"printontop": false,
+		"readingordergrp": 0,
+		"readingorderindex": 0,
 		"text": {
 			"type": 14,
 			"calc": "Images can be compressed using the JPEG compression format. The compression ratio can be specified to control the amount of compression and the image quality. A high quality setting produces larger files. A setting of 75% produces good quality images with good compression.\r\rIf JPEG compression is disabled, the image’s RGB values are compressed using standard deflate compression.\r"
@@ -24,6 +29,7 @@
 		"textcolor": "kColorWindowText",
 		"userinfo": "",
 		"vertextend": false,
+		"visible": true,
 		"width": 16.299
 	}
 }

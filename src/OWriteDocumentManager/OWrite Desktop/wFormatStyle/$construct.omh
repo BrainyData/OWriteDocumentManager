@@ -1,13 +1,20 @@
-;  Enter your initialization code here
+# Enter your initialization code here
 Calculate $root.$prefs.$usecms as pEditObjRef.$showcms
 Set reference ivEditObjRef to pEditObjRef.$ref
-;  build style list
+# build style list
 Do ivStyleList.$define(ivStyleName)
 Do ivEditObjRef.$getstylelist(ivStyleList)
 Do ivStyleList.$sort($ref.ivStyleName,kFalse)
 Do ivStyleList.$search($ref.ivStyleName=ivEditObjRef.$curstylename,kTrue,kFalse,kFalse,kFalse)
 Do ivStyleList.$loadcols()
 Calculate ivStyleListAfter as ivStyleList
+# build tag list ## change_pdfua begins
+Do ivStyleTagList.$define(TagName,TagValue)
+Do ivStyleTagList.$add("P",0)
+For x from 1 to 6 step 1
+	Do ivStyleTagList.$add(con("H",x),x)
+End For ## change_pdfua ends
+
 Calculate $cinst.$title as con('Format Style ',ivStyleName)
-;  load current styles properties
+# load current styles properties
 Do method load

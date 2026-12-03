@@ -6,8 +6,13 @@
 		"align": "kRightJst",
 		"backcolor": "kColorBackFill",
 		"backpattern": 15,
+		"bordercolor": "RGB(0,0,0)",
+		"componentinfo": {
+
+		},
 		"designactive": true,
 		"edgefloat": "kEFall",
+		"effect": "kBorderNone",
 		"fieldstyle": "stdTinyLabel",
 		"font": 3,
 		"fontsize": 9,
@@ -15,6 +20,7 @@
 		"forecolor": "kDarkGray",
 		"height": 10,
 		"left": 555,
+		"linestyle": 1,
 		"objlink": 0,
 		"text": "Horz.:",
 		"textcolor": "kColorWindowText",

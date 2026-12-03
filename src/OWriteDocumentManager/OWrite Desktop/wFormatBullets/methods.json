@@ -1,7 +1,6 @@
 [
 	{
 		"name": "$=== wFormatBullets ===",
-		"ident": 9,
 		"order": 1,
 		"pvardefs": [
 
@@ -13,7 +12,6 @@
 	},
 	{
 		"name": "$initializeWindow",
-		"ident": 10,
 		"order": 2,
 		"pvardefs": [
 
@@ -24,7 +22,6 @@
 	},
 	{
 		"name": "$load",
-		"ident": 8,
 		"order": 3,
 		"pvardefs": [
 
@@ -35,7 +32,6 @@
 	},
 	{
 		"name": "$save",
-		"ident": 1,
 		"order": 4,
 		"pvardefs": [
 

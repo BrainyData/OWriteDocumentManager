@@ -1,4 +1,4 @@
-;  prompt for a new name
+# prompt for a new name
 If tvStudio4
 	Do $windows.wOWriteInsertDocument.$open('*',kWindowCenterRelative,$cwind,pName,pGroup,pCanChangeGroup)
 Else

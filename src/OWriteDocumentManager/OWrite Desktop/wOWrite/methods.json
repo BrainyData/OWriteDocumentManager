@@ -1,7 +1,6 @@
 [
 	{
 		"name": "$construct",
-		"ident": 1,
 		"order": 1,
 		"pvardefs": [
 
@@ -12,7 +11,6 @@
 	},
 	{
 		"name": "$destruct",
-		"ident": 2,
 		"order": 2,
 		"pvardefs": [
 
@@ -23,7 +21,6 @@
 	},
 	{
 		"name": "$event",
-		"ident": 62,
 		"order": 3,
 		"pvardefs": [
 
@@ -34,7 +31,6 @@
 	},
 	{
 		"name": "$canclose",
-		"ident": 5,
 		"order": 4,
 		"pvardefs": [
 
@@ -45,7 +41,6 @@
 	},
 	{
 		"name": "$owrite_export",
-		"ident": 28,
 		"order": 5,
 		"pvardefs": [
 			{
@@ -177,7 +172,6 @@
 	},
 	{
 		"name": "$mailmerge",
-		"ident": 31,
 		"order": 6,
 		"pvardefs": [
 
@@ -201,7 +195,6 @@
 	},
 	{
 		"name": "$setstatustext",
-		"ident": 73,
 		"order": 7,
 		"pvardefs": [
 			{
@@ -219,7 +212,6 @@
 	},
 	{
 		"name": "$getdataJS",
-		"ident": 74,
 		"order": 8,
 		"pvardefs": [
 			{
@@ -251,7 +243,6 @@
 	},
 	{
 		"name": "$setdataJS",
-		"ident": 75,
 		"order": 9,
 		"pvardefs": [
 			{
@@ -269,7 +260,6 @@
 	},
 	{
 		"name": "--- spell checker ---",
-		"ident": 49,
 		"order": 10,
 		"pvardefs": [
 
@@ -281,7 +271,6 @@
 	},
 	{
 		"name": "$cancheckfield",
-		"ident": 16,
 		"order": 11,
 		"pvardefs": [
 			{
@@ -299,7 +288,6 @@
 	},
 	{
 		"name": "--- toolbar support ---",
-		"ident": 34,
 		"order": 12,
 		"pvardefs": [
 
@@ -311,7 +299,6 @@
 	},
 	{
 		"name": "$newDocument",
-		"ident": 53,
 		"order": 13,
 		"pvardefs": [
 
@@ -322,7 +309,6 @@
 	},
 	{
 		"name": "$renameDocument",
-		"ident": 54,
 		"order": 14,
 		"pvardefs": [
 
@@ -333,7 +319,6 @@
 	},
 	{
 		"name": "$deleteDocument",
-		"ident": 55,
 		"order": 15,
 		"pvardefs": [
 
@@ -344,7 +329,6 @@
 	},
 	{
 		"name": "$save",
-		"ident": 36,
 		"order": 16,
 		"pvardefs": [
 
@@ -355,7 +339,6 @@
 	},
 	{
 		"name": "$print",
-		"ident": 37,
 		"order": 17,
 		"pvardefs": [
 
@@ -366,7 +349,6 @@
 	},
 	{
 		"name": "$send",
-		"ident": 38,
 		"order": 18,
 		"pvardefs": [
 
@@ -377,7 +359,6 @@
 	},
 	{
 		"name": "$export",
-		"ident": 39,
 		"order": 19,
 		"pvardefs": [
 
@@ -388,7 +369,6 @@
 	},
 	{
 		"name": "$import",
-		"ident": 40,
 		"order": 20,
 		"pvardefs": [
 
@@ -399,7 +379,6 @@
 	},
 	{
 		"name": "$undo",
-		"ident": 41,
 		"order": 21,
 		"pvardefs": [
 
@@ -410,7 +389,6 @@
 	},
 	{
 		"name": "$redo",
-		"ident": 42,
 		"order": 22,
 		"pvardefs": [
 
@@ -421,7 +399,6 @@
 	},
 	{
 		"name": "$find",
-		"ident": 45,
 		"order": 23,
 		"pvardefs": [
 
@@ -432,7 +409,6 @@
 	},
 	{
 		"name": "$navigateBack",
-		"ident": 65,
 		"order": 24,
 		"pvardefs": [
 
@@ -443,7 +419,6 @@
 	},
 	{
 		"name": "$navigateForward",
-		"ident": 66,
 		"order": 25,
 		"pvardefs": [
 
@@ -454,7 +429,6 @@
 	},
 	{
 		"name": "$navigateSave",
-		"ident": 67,
 		"order": 26,
 		"pvardefs": [
 			{
@@ -521,7 +495,6 @@
 	},
 	{
 		"name": "$navigateLoad",
-		"ident": 68,
 		"order": 27,
 		"pvardefs": [
 			{
@@ -548,7 +521,6 @@
 	},
 	{
 		"name": "--- menu support ---",
-		"ident": 43,
 		"order": 28,
 		"pvardefs": [
 
@@ -560,7 +532,6 @@
 	},
 	{
 		"name": "$getcurobjmenuname",
-		"ident": 9,
 		"order": 29,
 		"pvardefs": [
 			{
@@ -578,7 +549,6 @@
 	},
 	{
 		"name": "$canformat",
-		"ident": 30,
 		"order": 30,
 		"pvardefs": [
 
@@ -589,7 +559,6 @@
 	},
 	{
 		"name": "$format",
-		"ident": 8,
 		"order": 31,
 		"pvardefs": [
 			{
@@ -607,7 +576,6 @@
 	},
 	{
 		"name": "$formatcurobj",
-		"ident": 10,
 		"order": 32,
 		"pvardefs": [
 
@@ -618,7 +586,6 @@
 	},
 	{
 		"name": "$caninsertcustom",
-		"ident": 44,
 		"order": 33,
 		"pvardefs": [
 
@@ -629,7 +596,6 @@
 	},
 	{
 		"name": "$insert",
-		"ident": 11,
 		"order": 34,
 		"pvardefs": [
 			{
@@ -667,7 +633,6 @@
 	},
 	{
 		"name": "$promptedInsert",
-		"ident": 59,
 		"order": 35,
 		"pvardefs": [
 			{
@@ -685,7 +650,6 @@
 	},
 	{
 		"name": "$buildcontents",
-		"ident": 63,
 		"order": 36,
 		"pvardefs": [
 			{
@@ -716,7 +680,6 @@
 	},
 	{
 		"name": "$execmenu",
-		"ident": 71,
 		"order": 37,
 		"desc": "new method called from local menus CHANGE_V3A8",
 		"pvardefs": [
@@ -735,7 +698,6 @@
 	},
 	{
 		"name": "openFormatWindow",
-		"ident": 69,
 		"order": 38,
 		"pvardefs": [
 			{
@@ -753,7 +715,6 @@
 	},
 	{
 		"name": "insertDocLink",
-		"ident": 50,
 		"order": 39,
 		"pvardefs": [
 
@@ -798,7 +759,6 @@
 	},
 	{
 		"name": "insertWebLink",
-		"ident": 76,
 		"order": 40,
 		"pvardefs": [
 
@@ -843,7 +803,6 @@
 	},
 	{
 		"name": "insertCustom",
-		"ident": 51,
 		"order": 41,
 		"pvardefs": [
 
@@ -888,7 +847,6 @@
 	},
 	{
 		"name": "insertTextbox",
-		"ident": 52,
 		"order": 42,
 		"pvardefs": [
 
@@ -905,7 +863,6 @@
 	},
 	{
 		"name": "insertContents",
-		"ident": 56,
 		"order": 43,
 		"pvardefs": [
 			{
@@ -1011,7 +968,6 @@
 	},
 	{
 		"name": "--- field evaluation ---",
-		"ident": 46,
 		"order": 44,
 		"pvardefs": [
 
@@ -1023,7 +979,6 @@
 	},
 	{
 		"name": "$eval",
-		"ident": 12,
 		"order": 45,
 		"pvardefs": [
 			{
@@ -1047,7 +1002,6 @@
 	},
 	{
 		"name": "$evalList",
-		"ident": 60,
 		"order": 46,
 		"pvardefs": [
 			{
@@ -1073,7 +1027,6 @@
 	},
 	{
 		"name": "$evalListTotal",
-		"ident": 61,
 		"order": 47,
 		"pvardefs": [
 			{
@@ -1097,7 +1050,6 @@
 	},
 	{
 		"name": "$nextrecord",
-		"ident": 22,
 		"order": 48,
 		"pvardefs": [
 
@@ -1108,7 +1060,6 @@
 	},
 	{
 		"name": "$previousrecord",
-		"ident": 23,
 		"order": 49,
 		"pvardefs": [
 
@@ -1119,7 +1070,6 @@
 	},
 	{
 		"name": "$pagecount",
-		"ident": 47,
 		"order": 50,
 		"pvardefs": [
 
@@ -1130,7 +1080,6 @@
 	},
 	{
 		"name": "$pagenumber",
-		"ident": 48,
 		"order": 51,
 		"pvardefs": [
 
@@ -1141,7 +1090,6 @@
 	},
 	{
 		"name": "$opendocument",
-		"ident": 20,
 		"order": 52,
 		"pvardefs": [
 			{
@@ -1204,7 +1152,6 @@
 	},
 	{
 		"name": "$openurl",
-		"ident": 72,
 		"order": 53,
 		"desc": "23_09_2011_CHANGE_1 new method",
 		"pvardefs": [
@@ -1244,7 +1191,6 @@
 	},
 	{
 		"name": "$loadsampledata",
-		"ident": 58,
 		"order": 54,
 		"pvardefs": [
 
@@ -1255,7 +1201,6 @@
 	},
 	{
 		"name": "browseData",
-		"ident": 13,
 		"order": 55,
 		"pvardefs": [
 			{
@@ -1273,7 +1218,6 @@
 	},
 	{
 		"name": "--- private ---",
-		"ident": 35,
 		"order": 56,
 		"pvardefs": [
 
@@ -1285,7 +1229,6 @@
 	},
 	{
 		"name": "buildLists",
-		"ident": 0,
 		"order": 57,
 		"pvardefs": [
 
@@ -1296,7 +1239,6 @@
 	},
 	{
 		"name": "sizeWindow",
-		"ident": 64,
 		"order": 58,
 		"pvardefs": [
 
@@ -1307,7 +1249,6 @@
 	},
 	{
 		"name": "openTools",
-		"ident": 32,
 		"order": 59,
 		"pvardefs": [
 
@@ -1331,7 +1272,6 @@
 	},
 	{
 		"name": "closeTools",
-		"ident": 33,
 		"order": 60,
 		"pvardefs": [
 
@@ -1342,7 +1282,6 @@
 	},
 	{
 		"name": "loadData",
-		"ident": 3,
 		"order": 61,
 		"pvardefs": [
 			{
@@ -1387,7 +1326,6 @@
 	},
 	{
 		"name": "saveData",
-		"ident": 4,
 		"order": 62,
 		"pvardefs": [
 			{
@@ -1433,7 +1371,6 @@
 	},
 	{
 		"name": "importData",
-		"ident": 7,
 		"order": 63,
 		"pvardefs": [
 			{
@@ -1543,7 +1480,6 @@
 	},
 	{
 		"name": "startGlossary",
-		"ident": 14,
 		"order": 64,
 		"pvardefs": [
 
@@ -1554,7 +1490,6 @@
 	},
 	{
 		"name": "stopGlossary",
-		"ident": 15,
 		"order": 65,
 		"pvardefs": [
 
@@ -1565,7 +1500,6 @@
 	},
 	{
 		"name": "newDocument",
-		"ident": 19,
 		"order": 66,
 		"pvardefs": [
 			{
@@ -1576,6 +1510,15 @@
 				"sublen": 0,
 				"param": 1,
 				"initval": "kTrue"
+			},
+			{
+				"name": "pDuplicateExisting",
+				"order": 2,
+				"type": "kBoolean",
+				"subtype": 0,
+				"sublen": 0,
+				"param": 2,
+				"initval": "kFalse"
 			}
 		],
 		"lvardefs": [
@@ -1584,7 +1527,6 @@
 	},
 	{
 		"name": "renameDocument",
-		"ident": 21,
 		"order": 67,
 		"pvardefs": [
 
@@ -1608,7 +1550,6 @@
 	},
 	{
 		"name": "deleteDocument",
-		"ident": 29,
 		"order": 68,
 		"pvardefs": [
 
@@ -1619,7 +1560,6 @@
 	},
 	{
 		"name": "newDocumentName",
-		"ident": 18,
 		"order": 69,
 		"pvardefs": [
 			{
@@ -1660,7 +1600,6 @@
 	},
 	{
 		"name": "loadGroupList",
-		"ident": 26,
 		"order": 70,
 		"pvardefs": [
 			{
@@ -1687,7 +1626,6 @@
 	},
 	{
 		"name": "loadDocumentsList",
-		"ident": 17,
 		"order": 71,
 		"pvardefs": [
 			{
@@ -1714,7 +1652,6 @@
 	},
 	{
 		"name": "pasteFromFile",
-		"ident": 24,
 		"order": 72,
 		"pvardefs": [
 
@@ -1801,7 +1738,6 @@
 	},
 	{
 		"name": "setReadOnly",
-		"ident": 25,
 		"order": 73,
 		"pvardefs": [
 
@@ -1812,7 +1748,6 @@
 	},
 	{
 		"name": "resolveHtmlLink",
-		"ident": 27,
 		"order": 74,
 		"pvardefs": [
 			{
@@ -1846,7 +1781,6 @@
 	},
 	{
 		"name": "curObjChanged",
-		"ident": 70,
 		"order": 75,
 		"pvardefs": [
 			{
@@ -1864,7 +1798,6 @@
 	},
 	{
 		"name": "--- context menu ---",
-		"ident": 6,
 		"order": 76,
 		"pvardefs": [
 
@@ -1876,7 +1809,6 @@
 	},
 	{
 		"name": "popupContextMenu",
-		"ident": 57,
 		"order": 77,
 		"pvardefs": [
 

@@ -2,11 +2,11 @@ If ivGroupList.group<>ivNavigateHistory.navGroup
 	Do ivGroupList.$search($ref.group=ivNavigateHistory.navGroup,kTrue,kFalse,kFalse,kFalse) Returns ivGroupList.$line
 	Do method loadDocumentsList (ivNavigateHistory.navSeq,ivNavigateHistory.navGroup)
 	Do method loadData
-	Redraw {GroupList,DocumentList}
+	Redraw GroupList,DocumentList
 Else If ivDocumentsList.seq<>ivNavigateHistory.navSeq
 	Do ivDocumentsList.$search($ref.seq=ivNavigateHistory.navSeq,kTrue,kFalse,kFalse,kFalse) Returns ivDocumentsList.$line
 	Do method loadData
-	Redraw {DocumentList}
+	Redraw DocumentList
 End If
 Calculate ivEdit.$hscroll as ivNavigateHistory.navHScroll
 Calculate ivEdit.$vscroll as ivNavigateHistory.navVScroll

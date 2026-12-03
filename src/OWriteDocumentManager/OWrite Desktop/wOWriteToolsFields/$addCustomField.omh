@@ -6,5 +6,5 @@ Calculate iCustomFields.$line as iCustomFields.$linecount
 Calculate iFileCategoryList.$line as iFileCategoryList.$search($ref.iFile="CUS")
 If iFileCategoryList.iFile='CUS'
 	Calculate iFieldList as iCustomFields
-	Redraw {iFileCategoryList,iFieldList}
+	Redraw iFileCategoryList,iFieldList
 End If

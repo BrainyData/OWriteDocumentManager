@@ -6,8 +6,13 @@
 		"align": "kLeftJst",
 		"backcolor": "kColor3DFace",
 		"backpattern": 15,
+		"bordercolor": "RGB(0,0,0)",
+		"componentinfo": {
+
+		},
 		"designactive": true,
 		"edgefloat": "kEFnone",
+		"effect": "kBorderNone",
 		"fieldstyle": "CtrlInfo",
 		"font": 1,
 		"fontsize": 0,
@@ -15,6 +20,7 @@
 		"forecolor": "kColorForeFill",
 		"height": 72,
 		"left": 180,
+		"linestyle": 1,
 		"objlink": 0,
 		"text": {
 			"type": 14,

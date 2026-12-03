@@ -1,9 +1,11 @@
 {
 	"classtype": "kWindow",
-	"internalversion": 2,
+	"omnisversion": "11.1",
+	"omnisbuild": 111037255,
+	"internalversion": 6,
 	"superclass": "wFormatSuper",
 	"designtaskname": "Startup_Task",
-	"nextident": 1143,
+	"nextident": 1145,
 	"lastgroupident": 0,
 	"cvardefs": [
 		{
@@ -57,6 +59,14 @@
 			"type": "kCharacter",
 			"subtype": "kSimplechar",
 			"sublen": 100000000
+		},
+		{
+			"name": "ivEvalMaxHeight",
+			"order": 45,
+			"type": "kNumber",
+			"subtype": "k2dp",
+			"sublen": 0,
+			"desc": "change_2020_12_01__1"
 		},
 		{
 			"name": "ivFillColorList",
@@ -210,6 +220,15 @@
 			"initval": "$cinst.$objs.Pages.$objs.DisplayName"
 		},
 		{
+			"name": "refEvalMaxHeight",
+			"order": 46,
+			"type": "kItemref",
+			"subtype": "",
+			"sublen": 0,
+			"initval": "$cinst.$objs.Pages.$objs.EvalMaxHeight",
+			"desc": "change_2020_12_01__1"
+		},
+		{
 			"name": "refFillColorButt",
 			"order": 42,
 			"type": "kItemref",
@@ -355,14 +374,19 @@
 		"backgroundtheme": "kBGThemeWindow",
 		"backpattern": 0,
 		"bringinfront": true,
+		"canremotedebugwhenlocked": false,
 		"clickbehind": false,
 		"closebox": true,
 		"collectperformancedata": false,
 		"componenticon": 0,
+		"componentinfo": {
+
+		},
 		"componenttype": "kCompStoreHidden",
 		"contextmenu": "",
 		"createdate": "2010-04-23 14:07:51",
 		"desc": "OWrite: formatting window used by all examples",
+		"designguides": "",
 		"dockingedge": "kBorderChisel",
 		"dropmode": "kAcceptNone",
 		"edgefloat": "kEFnone",
@@ -384,14 +408,18 @@
 		"issubwindow": false,
 		"issupercomponent": false,
 		"keepclicks": true,
-		"left": 100,
+		"left": 904,
 		"menuedge": "kBorderChisel",
 		"menunames": "",
+		"minheight": 0,
 		"minimizebox": false,
 		"minimizeiconid": 2006,
-		"moddate": "2016-08-11 21:58:41",
+		"minwidth": 0,
+		"moddate": "2023-03-20 11:58:32",
 		"modelessdata": true,
-		"showascheckedout": false,
+		"movebehind": true,
+		"osdropflags": "kOSDROPnone",
+		"showascheckedout": true,
 		"showcommands": false,
 		"showgrid": false,
 		"showtitle": false,
@@ -407,9 +435,10 @@
 		"toolbarnames": "",
 		"toolbaroptions": "kTBOptionNone",
 		"toolbarpos": "kDockingAreaNone",
-		"top": 692,
+		"top": 362,
 		"userinfo": "",
 		"usesheets": false,
+		"vcsrevision": 0,
 		"version": "4.30.00",
 		"vertgrid": 8,
 		"vertscroll": false,
@@ -417,6 +446,7 @@
 		"zoombox": false
 	},
 	"statusbar": {
+		"inherited": false,
 		"properties": {
 			"fieldstyle": "",
 			"font": 1,

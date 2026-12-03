@@ -1,0 +1,14 @@
+# Enter your initialization code here
+Do $cinst.$title.$assign(pTitle)
+Do refMessage.$text.$assign(pMessage)
+If len(pOKText)
+	Calculate refBtnOK.$text as pOKText
+End If
+If len(pCancelText)
+	Calculate refBtnCancel.$text as pCancelText
+	Calculate refBtnCancel.$visible as kTrue ## cancel button is by default invisible
+End If
+Enter data
+Calculate pOutResult as #F
+Send to trace log pOutResult=[pOutResult]
+Do $cinst.$close()

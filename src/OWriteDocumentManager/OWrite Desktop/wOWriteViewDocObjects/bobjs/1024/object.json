@@ -1,0 +1,33 @@
+{
+	"ident": 1024,
+	"order": 16385,
+	"objtype": "kLabel",
+	"properties": {
+		"align": "kRightJst",
+		"backcolor": "kColorBackFill",
+		"backpattern": 15,
+		"bordercolor": "RGB(0,0,0)",
+		"componentinfo": {
+
+		},
+		"designactive": true,
+		"edgefloat": "kEFall",
+		"effect": "kBorderNone",
+		"fieldstyle": "CtrlCheckBox",
+		"font": 2,
+		"fontsize": 0,
+		"fontstyle": "kPlain",
+		"forecolor": "kColorForeFill",
+		"height": 19,
+		"left": 408,
+		"linestyle": 1,
+		"objlink": 0,
+		"text": "Target String",
+		"textcolor": "RGB(0,0,0)",
+		"top": 716,
+		"userinfo": "",
+		"vertcentertext": false,
+		"visible": true,
+		"width": 92
+	}
+}

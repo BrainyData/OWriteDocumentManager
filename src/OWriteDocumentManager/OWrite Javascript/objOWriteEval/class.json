@@ -1,6 +1,8 @@
 {
 	"classtype": "kObjectclass",
-	"internalversion": 85,
+	"omnisversion": "11.1",
+	"omnisbuild": 111037255,
+	"internalversion": 92,
 	"superclass": ".OWrite.OWriteDoc",
 	"designtaskname": "rtOWriteJS",
 	"cvardefs": [
@@ -33,8 +35,12 @@
 		}
 	],
 	"properties": {
+		"canremotedebugwhenlocked": false,
 		"collectperformancedata": false,
 		"componenticon": 0,
+		"componentinfo": {
+
+		},
 		"componenttype": "kCompStoreHidden",
 		"createdate": "2016-08-19 13:54:03",
 		"desc": "This objects function is to merge OWrite documents with data on the server",
@@ -42,10 +48,11 @@
 		"editordata": "",
 		"external": true,
 		"issupercomponent": false,
-		"moddate": "2018-07-31 14:51:46",
+		"moddate": "2023-09-22 07:56:21",
 		"selfcontained": false,
-		"showascheckedout": false,
+		"showascheckedout": true,
 		"userinfo": "",
+		"vcsrevision": 0,
 		"version": ""
 	}
 }

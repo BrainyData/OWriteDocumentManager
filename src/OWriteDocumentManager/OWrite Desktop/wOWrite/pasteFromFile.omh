@@ -1,4 +1,4 @@
-;  CHANGE_07FEB2008     ;; various changes throughout
+# CHANGE_07FEB2008 ## various changes throughout
 If sys(6)='M'|sys(6)='X'
 	If tvIsUnicode
 		Do FileOps.$getfilename(theFileName,"Select file","Text Files|TEXT|Text Files (*.txt)|*.txt|Unicode Text Files (*.utxt)|*.utxt|RTF Files (*.rtf)|*.rtf|JPEG Image (*.jpg)|*.jpg|JPEG Image (*.jpeg)|*.jpeg|Portable Network Graphic (*.png)|*.png|PCX Image (*.pcx)|*.pcx") Returns ok
@@ -7,7 +7,7 @@ If sys(6)='M'|sys(6)='X'
 	End If
 Else
 	If tvIsUnicode
-		Do FileOps.$getfilename(theFileName,"Select file","Text Files (*.txt)|*.txt|Unicode Text Files (*.utxt)|*.utxt|RTF Files (*.rtf)|*.rtf|JPEG Image (*.jpg)|*.jpg|JPEG Image (*.jpeg)|Portable Network Graphic (*.png)|*.png|PCX Image (*.pcx)|*.pcx") Returns ok
+		Do FileOps.$getfilename(theFileName,"Select file","Text Files (*.txt)|*.txt|Unicode Text Files (*.utxt)|*.utxt|RTF Files (*.rtf)|*.rtf|JPEG Image (*.jpg)|*.jpg|JPEG Image (*.jpeg)|*.jpeg|Portable Network Graphic (*.png)|*.png|PCX Image (*.pcx)|*.pcx|Omnis CS24 Image (*.cs24)|*.cs24") Returns ok
 	Else
 		Do FileOps.$getfilename(theFileName,"Select file","Text Files (*.txt)|*.txt|RTF Files (*.rtf)|*.rtf|JPEG Image (*.jpg)|JPEG Image (*.jpeg)|*.jpg|Portable Network Graphic (*.png)|*.png|PCX Image (*.pcx)|*.pcx") Returns ok
 	End If
@@ -28,15 +28,15 @@ If ok
 		Do ivEdit.$::insert(kWriObjTypeText,theTextData)
 	Else
 		Do theFile.$readfile(thePictData)
-		If pos('.jpg',theFileName)>0|pos('.jpeg',theFileName)>0|pos('.png',theFileName)>0     ;; CHANGE_2014_07_10__1 begins  (raw pict support)
-			;  OWrite can now handle raw data for PNGs and JPEGs
+		If pos('.jpg',theFileName)>0|pos('.jpeg',theFileName)>0|pos('.png',theFileName)>0|pos('.cs24',theFileName)>0 ## CHANGE_2014_07_10__1 begins  (raw pict support)
+			# OWrite can now handle raw data for PNGs and JPEGs
 			Do ivEdit.$::insert(kWriObjTypePict,thePictData)
 		Else
 			If pos('.pcx',theFileName)>0
 				Calculate thePict as pictconvfrom('PCX',thePictData)
 			End If
 			Do ivEdit.$::insert(kWriObjTypePict,thePict)
-		End If     ;; CHANGE_2014_07_10__1 ends  (raw pict support)
+		End If ## CHANGE_2014_07_10__1 ends  (raw pict support)
 	End If
 	Do theFile.$closefile()
 End If

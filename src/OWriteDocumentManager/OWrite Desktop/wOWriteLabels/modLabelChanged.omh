@@ -3,7 +3,7 @@ Switch pDataName
 		Do method contentCalcRebuild
 		Do method previewRebuild
 		Do method previewScale
-		Do $cinst.$setButtons()     ;; on a label change we must enable/disable appropriate buttons
+		Do $cinst.$setButtons() ## on a label change we must enable/disable appropriate buttons
 	Default
 		Do method contentCalcRebuild
 		Do method previewRebuild

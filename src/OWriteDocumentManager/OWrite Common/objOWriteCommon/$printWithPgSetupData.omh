@@ -1,0 +1,20 @@
+# load our document for printing
+Do $cinst.$loaddata(pDocData)
+
+# first save and load the global page setup data so we can abstract the page information we need
+Do savedPgSetupData.$assign($root.$prefs.$pagesetupdata)
+Do $root.$prefs.$pagesetupdata.$assign(pPgSetupBinary)
+
+# apply Omnis global page info to this (this being a subclass to the external OWriteDoc object)
+Do $cinst.$paper.$assign($root.$prefs.$paper)
+If $root.$prefs.$paper=kPaCustom
+	Do $cinst.$paperlength.$assign($root.$prefs.$paperlength)
+	Do $cinst.$paperwidth.$assign($root.$prefs.$paperwidth)
+End If
+Do $cinst.$orientation.$assign($root.$prefs.$orientation)
+
+# print our document
+Do $cinst.$print("OWrite Document",kTrue)
+
+# restore the global page setup data
+Do $root.$prefs.$pagesetupdata.$assign(savedPgSetupData)

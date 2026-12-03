@@ -1,6 +1,8 @@
 {
 	"classtype": "kTable",
-	"internalversion": 2,
+	"omnisversion": "11.1",
+	"omnisbuild": 111037255,
+	"internalversion": 5,
 	"designtaskname": "Startup_Task",
 	"cvardefs": [
 		{
@@ -107,8 +109,12 @@
 		}
 	],
 	"properties": {
+		"canremotedebugwhenlocked": false,
 		"collectperformancedata": false,
 		"componenticon": 0,
+		"componentinfo": {
+
+		},
 		"componenttype": "kCompStoreHidden",
 		"createdate": "2010-04-23 14:07:49",
 		"desc": "OWrite: table for label records",
@@ -116,10 +122,11 @@
 		"editordata": "",
 		"external": false,
 		"issupercomponent": false,
-		"moddate": "2016-01-15 20:57:42",
-		"showascheckedout": false,
+		"moddate": "2026-12-03 00:23:37",
+		"showascheckedout": true,
 		"sqlclassname": "sOWriteLabels",
 		"userinfo": "",
+		"vcsrevision": 0,
 		"version": "4.00.09"
 	}
 }

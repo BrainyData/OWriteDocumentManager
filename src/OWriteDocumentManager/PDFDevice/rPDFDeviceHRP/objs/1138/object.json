@@ -4,6 +4,9 @@
 	"objtype": "kLabel",
 	"properties": {
 		"align": "kLeftJst",
+		"componentinfo": {
+
+		},
 		"desgroup": 0,
 		"deslock": false,
 		"fieldstyle": "",
@@ -17,9 +20,12 @@
 		"lineno": 6,
 		"lineoffset": 0.0,
 		"printontop": false,
+		"readingordergrp": 0,
+		"readingorderindex": 0,
 		"text": "Patterns",
 		"textcolor": "kColorWindowText",
 		"userinfo": "",
+		"visible": true,
 		"width": 3.985
 	}
 }

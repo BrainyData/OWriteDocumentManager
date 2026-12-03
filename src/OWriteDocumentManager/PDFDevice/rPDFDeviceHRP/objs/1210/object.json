@@ -6,6 +6,9 @@
 		"backcolor": "RGB(153,153,0)",
 		"backpattern": 1,
 		"bordercolor": "RGB(187,68,0)",
+		"componentinfo": {
+
+		},
 		"desgroup": 0,
 		"deslock": false,
 		"fieldstyle": "",

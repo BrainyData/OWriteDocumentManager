@@ -1,4 +1,4 @@
-;  Enter your initialization code here
+# Enter your initialization code here
 Calculate ivDisplayName as pDisplayName
 Calculate ivDescription as pDescription
 Calculate ivStripEmptyLines as pStripEmptyLines

@@ -3,6 +3,10 @@
 	"order": 2,
 	"objtype": "kBackpicture",
 	"properties": {
+		"alt": "",
+		"componentinfo": {
+
+		},
 		"desgroup": 0,
 		"deslock": false,
 		"fieldstyle": "",
@@ -18,6 +22,8 @@
 			}
 		},
 		"printontop": false,
+		"readingordergrp": 0,
+		"readingorderindex": 0,
 		"userinfo": "",
 		"vertextend": false,
 		"width": 3.211

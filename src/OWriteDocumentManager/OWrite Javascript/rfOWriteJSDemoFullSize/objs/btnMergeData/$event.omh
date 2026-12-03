@@ -5,9 +5,9 @@ On evClick
 	Do $cinst.$objs.overlayFetchingData.$height.$assign($cinst.$objs.jsOWrite.$height)
 	Do $cinst.$objs.overlayFetchingData.$visible.$assign(kTrue)
 	If $cinst.$objs.jsOWrite.$modified
-		JavaScript: ok = confirm("Document requires saving first. Save document?");
+		JavaScript:ok = confirm("Document requires saving first. Save document?");
 		If ok
-			;  trigger an async save operation, our overidden $serverSaveData_return method will pick up the PDF display
+			# trigger an async save operation, our overidden $serverSaveData_return method will pick up the PDF display
 			Calculate ivInSaveForPreview as kTrue
 			Do $cinst.$objs.jsOWrite.$savedata()
 		End If

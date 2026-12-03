@@ -1,0 +1,15 @@
+# Enter your initialization code here
+Do ivDataList.$define("fOWriteDoc")
+Begin reversible block
+	Set read/write files fOWriteDoc
+End reversible block
+Set main file fOWriteDoc
+Set current list ivDataList
+Build list from file on fOWriteDoc.seq
+
+Do ivDataList.$sort($ref.group,kFalse,$ref.name,kFalse)
+
+For ivDataList.$line from 1 to ivDataList.$linecount step 1
+	Do $cinst.$printrecord()
+End For
+Do $cinst.$endprint()

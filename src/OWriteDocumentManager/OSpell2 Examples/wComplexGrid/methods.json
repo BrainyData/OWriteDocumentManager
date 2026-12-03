@@ -1,7 +1,6 @@
 [
 	{
 		"name": "$construct",
-		"ident": 1,
 		"order": 1,
 		"pvardefs": [
 
@@ -12,7 +11,6 @@
 	},
 	{
 		"name": "$destruct",
-		"ident": 2,
 		"order": 2,
 		"pvardefs": [
 
@@ -23,7 +21,6 @@
 	},
 	{
 		"name": "$cancheckfield",
-		"ident": 5,
 		"order": 3,
 		"pvardefs": [
 			{
@@ -41,7 +38,6 @@
 	},
 	{
 		"name": "$getspelldata",
-		"ident": 4,
 		"order": 4,
 		"pvardefs": [
 			{
@@ -112,7 +108,6 @@
 	},
 	{
 		"name": "$setspelldata",
-		"ident": 3,
 		"order": 5,
 		"pvardefs": [
 			{
@@ -175,7 +170,6 @@
 	},
 	{
 		"name": "loadList",
-		"ident": 0,
 		"order": 6,
 		"pvardefs": [
 

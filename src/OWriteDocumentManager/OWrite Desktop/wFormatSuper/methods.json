@@ -1,7 +1,6 @@
 [
 	{
 		"name": "$=== wFormatSuper ===",
-		"ident": 22,
 		"order": 1,
 		"pvardefs": [
 
@@ -13,7 +12,6 @@
 	},
 	{
 		"name": "$--- construction ---",
-		"ident": 16,
 		"order": 2,
 		"pvardefs": [
 
@@ -25,7 +23,6 @@
 	},
 	{
 		"name": "$construct",
-		"ident": 1,
 		"order": 3,
 		"pvardefs": [
 			{
@@ -75,7 +72,6 @@
 	},
 	{
 		"name": "$destruct",
-		"ident": 2,
 		"order": 4,
 		"pvardefs": [
 
@@ -86,7 +82,6 @@
 	},
 	{
 		"name": "$initializeWindow",
-		"ident": 20,
 		"order": 5,
 		"pvardefs": [
 			{
@@ -144,7 +139,6 @@
 	},
 	{
 		"name": "$loadParams",
-		"ident": 30,
 		"order": 6,
 		"pvardefs": [
 			{
@@ -162,7 +156,6 @@
 	},
 	{
 		"name": "$--- event handling ---",
-		"ident": 17,
 		"order": 7,
 		"pvardefs": [
 
@@ -174,7 +167,6 @@
 	},
 	{
 		"name": "$control",
-		"ident": 3,
 		"order": 8,
 		"pvardefs": [
 
@@ -212,7 +204,6 @@
 	},
 	{
 		"name": "$--- property loading ---",
-		"ident": 14,
 		"order": 9,
 		"pvardefs": [
 
@@ -224,7 +215,6 @@
 	},
 	{
 		"name": "$load",
-		"ident": 19,
 		"order": 10,
 		"pvardefs": [
 			{
@@ -243,7 +233,6 @@
 	},
 	{
 		"name": "$loadProperty",
-		"ident": 0,
 		"order": 11,
 		"pvardefs": [
 			{
@@ -289,7 +278,6 @@
 	},
 	{
 		"name": "$loadProperty_list",
-		"ident": 29,
 		"order": 12,
 		"pvardefs": [
 			{
@@ -338,7 +326,6 @@
 	},
 	{
 		"name": "$loadProperty_color",
-		"ident": 24,
 		"order": 13,
 		"pvardefs": [
 			{
@@ -385,7 +372,6 @@
 	},
 	{
 		"name": "$loadProperty_calculations",
-		"ident": 35,
 		"order": 14,
 		"pvardefs": [
 			{
@@ -449,7 +435,6 @@
 	},
 	{
 		"name": "$loadProperty_clickcalc",
-		"ident": 36,
 		"order": 15,
 		"pvardefs": [
 
@@ -461,7 +446,6 @@
 	},
 	{
 		"name": "$loadProperty_font_fam_face",
-		"ident": 11,
 		"order": 16,
 		"pvardefs": [
 			{
@@ -527,7 +511,6 @@
 	},
 	{
 		"name": "$loadLongBitand",
-		"ident": 5,
 		"order": 17,
 		"pvardefs": [
 			{
@@ -561,7 +544,6 @@
 	},
 	{
 		"name": "$loadLongBitshift",
-		"ident": 8,
 		"order": 18,
 		"pvardefs": [
 			{
@@ -595,7 +577,6 @@
 	},
 	{
 		"name": "$--- property saving ---",
-		"ident": 15,
 		"order": 19,
 		"pvardefs": [
 
@@ -607,7 +588,6 @@
 	},
 	{
 		"name": "$save",
-		"ident": 21,
 		"order": 20,
 		"pvardefs": [
 
@@ -618,7 +598,6 @@
 	},
 	{
 		"name": "$saveTo",
-		"ident": 37,
 		"order": 21,
 		"pvardefs": [
 			{
@@ -642,7 +621,6 @@
 	},
 	{
 		"name": "$saveProperty",
-		"ident": 4,
 		"order": 22,
 		"pvardefs": [
 			{
@@ -681,7 +659,6 @@
 	},
 	{
 		"name": "$savePropertyLong",
-		"ident": 9,
 		"order": 23,
 		"pvardefs": [
 			{
@@ -725,7 +702,6 @@
 	},
 	{
 		"name": "$saveProperty_calculations",
-		"ident": 10,
 		"order": 24,
 		"pvardefs": [
 			{
@@ -783,7 +759,6 @@
 	},
 	{
 		"name": "$saveProperty_font_fam_face",
-		"ident": 38,
 		"order": 25,
 		"pvardefs": [
 			{
@@ -842,7 +817,6 @@
 	},
 	{
 		"name": "$saveLongBitor",
-		"ident": 6,
 		"order": 26,
 		"pvardefs": [
 			{
@@ -882,7 +856,6 @@
 	},
 	{
 		"name": "$saveLongBitshift",
-		"ident": 7,
 		"order": 27,
 		"pvardefs": [
 			{
@@ -922,7 +895,6 @@
 	},
 	{
 		"name": "$--- utility ---",
-		"ident": 25,
 		"order": 28,
 		"pvardefs": [
 
@@ -934,7 +906,6 @@
 	},
 	{
 		"name": "$buildPaperList",
-		"ident": 34,
 		"order": 29,
 		"pvardefs": [
 			{
@@ -965,7 +936,6 @@
 	},
 	{
 		"name": "$buildFontList",
-		"ident": 32,
 		"order": 30,
 		"pvardefs": [
 			{
@@ -989,7 +959,6 @@
 	},
 	{
 		"name": "$buildFontSizeList",
-		"ident": 33,
 		"order": 31,
 		"pvardefs": [
 			{
@@ -1013,7 +982,6 @@
 	},
 	{
 		"name": "$buildColorList",
-		"ident": 31,
 		"order": 32,
 		"pvardefs": [
 			{
@@ -1044,7 +1012,6 @@
 	},
 	{
 		"name": "$selectColorInList",
-		"ident": 23,
 		"order": 33,
 		"pvardefs": [
 			{
@@ -1097,7 +1064,6 @@
 	},
 	{
 		"name": "$selectColorInButt",
-		"ident": 26,
 		"order": 34,
 		"pvardefs": [
 			{
@@ -1123,7 +1089,6 @@
 	},
 	{
 		"name": "$doComboSearch",
-		"ident": 27,
 		"order": 35,
 		"pvardefs": [
 			{
@@ -1162,7 +1127,6 @@
 	},
 	{
 		"name": "$modified",
-		"ident": 28,
 		"order": 36,
 		"pvardefs": [
 
@@ -1179,7 +1143,6 @@
 	},
 	{
 		"name": "--- private methods ---",
-		"ident": 18,
 		"order": 37,
 		"pvardefs": [
 
@@ -1191,7 +1154,6 @@
 	},
 	{
 		"name": "contentChanged",
-		"ident": 12,
 		"order": 38,
 		"pvardefs": [
 			{
@@ -1230,7 +1192,6 @@
 	},
 	{
 		"name": "dataChanged",
-		"ident": 13,
 		"order": 39,
 		"pvardefs": [
 			{

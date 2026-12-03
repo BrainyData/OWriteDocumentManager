@@ -1,14 +1,14 @@
 Calculate savedPath as ivPath
 Calculate savedLink as ivLink
 Calculate ivLink as ivPath
-;  do we need to sort our list?
-;       ;; we sort style run lists according to pos and styleid
+# do we need to sort our list?
+# ## we sort style run lists according to pos and styleid
 If pMasterList.$cols.$findname("StyleRunStart")
 	Do
 	Do pMasterList.$sort($ref.StyleRunStart,kFalse,$ref.StyleId,kFalse)
 	Do pClientList.$sort($ref.StyleRunStart,kFalse,$ref.StyleId,kFalse)
 End If
-;       ;; we sort child object lists according to pos and offset
+# ## we sort child object lists according to pos and offset
 If pMasterList.$cols.$findname("ObjPos")
 	Do pMasterList.$sort($ref.ObjPos,kFalse,$ref.ObjHorzOffset,kFalse,$ref.ObjVertOffset)
 	Do pClientList.$sort($ref.ObjPos,kFalse,$ref.ObjHorzOffset,kFalse,$ref.ObjVertOffset)

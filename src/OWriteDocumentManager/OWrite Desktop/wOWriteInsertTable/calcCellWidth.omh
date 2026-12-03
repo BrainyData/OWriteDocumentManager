@@ -4,5 +4,5 @@ If ivSizeToFit
 	Else
 		Calculate ivColWidth as (ivOWriteRef.$::paperwidth-ivOWriteRef.$::leftmargin-ivOWriteRef.$::rightmargin)/ivColumns
 	End If
-	Redraw {ColWidth}
+	Redraw ColWidth
 End If

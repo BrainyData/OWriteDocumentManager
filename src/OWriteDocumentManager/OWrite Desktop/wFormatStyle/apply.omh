@@ -2,6 +2,7 @@ Do ivEditObjRef.$startundo()
 Calculate ivEditObjRef.$holdupdates as kTrue
 Calculate ivEditObjRef.$editstylename as ivStyleName
 Calculate ivEditObjRef.$styleafter as ivStyleAfter
+Calculate ivEditObjRef.$styletag as ivStyleTagList.TagValue ## change_pdfua
 
 Do ivFormatFont.$save()
 Do ivFormatParagraph.$save()

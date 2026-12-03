@@ -6,6 +6,10 @@
 		"backcolor": "kWhite",
 		"backpattern": 1,
 		"bordercolor": "RGB(204,204,204)",
+		"componentinfo": {
+
+		},
+		"cornerradius": 0,
 		"designactive": true,
 		"edgefloat": "kEFnone",
 		"fieldstyle": "",

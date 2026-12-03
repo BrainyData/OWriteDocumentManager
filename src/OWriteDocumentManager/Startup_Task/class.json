@@ -1,6 +1,8 @@
 {
 	"classtype": "kTask",
-	"internalversion": 30,
+	"omnisversion": "11.1",
+	"omnisbuild": 111037255,
+	"internalversion": 71,
 	"tvardefs": [
 		{
 			"name": "OWRITE_TMP_VAR",
@@ -15,7 +17,8 @@
 			"order": 11,
 			"type": "kBoolean",
 			"subtype": 0,
-			"sublen": 0
+			"sublen": 0,
+			"initval": "kTrue"
 		},
 		{
 			"name": "tvCanDoCustomExport",
@@ -156,8 +159,12 @@
 		}
 	],
 	"properties": {
+		"canremotedebugwhenlocked": false,
 		"collectperformancedata": false,
 		"componenticon": 0,
+		"componentinfo": {
+
+		},
 		"componenttype": "kCompStoreHidden",
 		"createdate": "2010-04-23 14:07:45",
 		"desc": "Startup:",
@@ -165,9 +172,10 @@
 		"editordata": "",
 		"external": false,
 		"issupercomponent": false,
-		"moddate": "2019-02-18 15:01:01",
-		"showascheckedout": false,
+		"moddate": "2023-03-20 14:40:23",
+		"showascheckedout": true,
 		"userinfo": "",
+		"vcsrevision": 0,
 		"version": "4.66.00"
 	}
 }

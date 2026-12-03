@@ -1,8 +1,8 @@
 On evClick
 	While len(newName)=0
-		JavaScript: newName = window.prompt(prompt,defaultName)
+		JavaScript:newName = window.prompt(prompt,defaultName)
 		If len(newName)
-			;  check if it is a duplicate
+			# check if it is a duplicate
 			Do ivDocumentList.$search($ref.C1=newName) Returns line
 			If line
 				Calculate defaultName as newName

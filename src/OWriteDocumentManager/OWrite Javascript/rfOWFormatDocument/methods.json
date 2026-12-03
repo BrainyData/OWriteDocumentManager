@@ -1,20 +1,7 @@
 [
 	{
-		"name": "$init",
-		"ident": 3,
-		"order": 1,
-		"clientexec": true,
-		"pvardefs": [
-
-		],
-		"lvardefs": [
-
-		]
-	},
-	{
 		"name": "$construct",
-		"ident": 1,
-		"order": 2,
+		"order": 1,
 		"clientexec": false,
 		"pvardefs": [
 
@@ -25,8 +12,7 @@
 	},
 	{
 		"name": "$destruct",
-		"ident": 2,
-		"order": 3,
+		"order": 2,
 		"clientexec": false,
 		"pvardefs": [
 
@@ -36,9 +22,81 @@
 		]
 	},
 	{
+		"name": "$init",
+		"order": 3,
+		"clientexec": true,
+		"pvardefs": [
+
+		],
+		"lvardefs": [
+
+		]
+	},
+	{
+		"name": "$asyncDone",
+		"order": 4,
+		"clientexec": true,
+		"desc": "change_20190531 - find & replace example",
+		"pvardefs": [
+			{
+				"name": "pAsyncId",
+				"order": 1,
+				"type": "kCharacter",
+				"subtype": "kSimplechar",
+				"sublen": 100000000,
+				"param": 1
+			},
+			{
+				"name": "pAsyncData",
+				"order": 2,
+				"type": "kCharacter",
+				"subtype": "kSimplechar",
+				"sublen": 100000000,
+				"param": 2
+			},
+			{
+				"name": "pAsyncResultData",
+				"order": 3,
+				"type": "kCharacter",
+				"subtype": "kSimplechar",
+				"sublen": 100000000,
+				"param": 3
+			}
+		],
+		"lvardefs": [
+			{
+				"name": "_occurrences_of",
+				"order": 4,
+				"type": "kCharacter",
+				"subtype": "kSimplechar",
+				"sublen": 100000000,
+				"initval": "pick(ivSearchOptRegExp,\"occurrences of\",\"occurrences of the regular expression\")"
+			},
+			{
+				"name": "_searching_for",
+				"order": 5,
+				"type": "kCharacter",
+				"subtype": "kSimplechar",
+				"sublen": 100000000,
+				"initval": "pick(ivSearchOptRegExp,\"searching for\",\"searching for the regular expression\")"
+			}
+		]
+	},
+	{
+		"name": "$clearSearch",
+		"order": 7,
+		"clientexec": true,
+		"desc": "change_20190531 - find & replace example",
+		"pvardefs": [
+
+		],
+		"lvardefs": [
+
+		]
+	},
+	{
 		"name": "buildPaperList",
-		"ident": 4,
-		"order": 5,
+		"order": 8,
 		"clientexec": true,
 		"pvardefs": [
 
@@ -71,6 +129,111 @@
 				"type": "kNumber",
 				"subtype": "k3dp",
 				"sublen": 0
+			}
+		]
+	},
+	{
+		"name": "setReplaceButtonStates",
+		"order": 9,
+		"clientexec": true,
+		"desc": "change_20190531 - find & replace example",
+		"pvardefs": [
+
+		],
+		"lvardefs": [
+			{
+				"name": "enable",
+				"order": 2,
+				"type": "kCharacter",
+				"subtype": "kSimplechar",
+				"sublen": 100000000
+			},
+			{
+				"name": "text",
+				"order": 1,
+				"type": "kCharacter",
+				"subtype": "kSimplechar",
+				"sublen": 100000000
+			}
+		]
+	},
+	{
+		"name": "doFind",
+		"order": 10,
+		"clientexec": true,
+		"desc": "change_20190531 - find & replace example",
+		"pvardefs": [
+
+		],
+		"lvardefs": [
+			{
+				"name": "searchFlags",
+				"order": 3,
+				"type": "kCharacter",
+				"subtype": "kSimplechar",
+				"sublen": 100000000,
+				"initval": "\"g\"",
+				"desc": "always require 'g' flag"
+			},
+			{
+				"name": "searchMode",
+				"order": 1,
+				"type": "kCharacter",
+				"subtype": "kSimplechar",
+				"sublen": 100000000
+			},
+			{
+				"name": "searchType",
+				"order": 2,
+				"type": "kCharacter",
+				"subtype": "kSimplechar",
+				"sublen": 100000000
+			}
+		]
+	},
+	{
+		"name": "doReplace",
+		"order": 11,
+		"clientexec": true,
+		"desc": "change_20190531 - find & replace example",
+		"pvardefs": [
+
+		],
+		"lvardefs": [
+
+		]
+	},
+	{
+		"name": "doReplaceAll",
+		"order": 12,
+		"clientexec": true,
+		"desc": "change_20190531 - find & replace example",
+		"pvardefs": [
+
+		],
+		"lvardefs": [
+			{
+				"name": "searchFlags",
+				"order": 3,
+				"type": "kCharacter",
+				"subtype": "kSimplechar",
+				"sublen": 100000000,
+				"initval": "\"g\"",
+				"desc": "always require 'g' flag"
+			},
+			{
+				"name": "searchMode",
+				"order": 1,
+				"type": "kCharacter",
+				"subtype": "kSimplechar",
+				"sublen": 100000000
+			},
+			{
+				"name": "searchType",
+				"order": 2,
+				"type": "kCharacter",
+				"subtype": "kSimplechar",
+				"sublen": 100000000
 			}
 		]
 	}

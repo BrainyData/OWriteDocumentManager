@@ -2,7 +2,7 @@
 If pNewStartPage<0
 	Calculate pNewStartPage as 0
 Else If pNewStartPage>=iEvalPageCount
-	Calculate pNewStartPage as iEvalPageCount-1     ;; start page must be one less then page count
+	Calculate pNewStartPage as iEvalPageCount-1 ## start page must be one less then page count
 End If
 
 If iEvalStartPage<>pNewStartPage

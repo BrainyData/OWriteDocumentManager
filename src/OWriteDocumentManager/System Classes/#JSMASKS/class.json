@@ -1,0 +1,28 @@
+{
+	"classtype": "kSystemtable",
+	"omnisversion": "11.1",
+	"omnisbuild": 111037255,
+	"internalversion": 1,
+	"properties": {
+		"componenttype": "kCompStoreHidden",
+		"createdate": "2023-03-20 11:58:31",
+		"desc": "",
+		"external": false,
+		"moddate": "2023-03-20 11:58:31",
+		"showascheckedout": false,
+		"userinfo": "",
+		"vcsrevision": 0,
+		"version": ""
+	},
+	"formats": [
+		"(###) ###-####",
+		"(###) ###-#### Ext(#####)",
+		"(####) ######",
+		"(####) ###### Ext.###",
+		"#### #### #### ####",
+		"###-###-###",
+		"aa ## ## ## a",
+		"##-aaa-##",
+		"##-aaa-####"
+	]
+}

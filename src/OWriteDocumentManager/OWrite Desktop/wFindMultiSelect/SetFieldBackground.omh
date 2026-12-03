@@ -1,4 +1,4 @@
-;  set appearance of our find field
+# set appearance of our find field
 If $ctarget().$name="fldSearchText"
 	If refFindText.$contents=''
 		Calculate refFindBkgFocusNoCancel.$visible as kTrue

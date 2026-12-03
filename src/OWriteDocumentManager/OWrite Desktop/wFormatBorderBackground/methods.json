@@ -1,7 +1,6 @@
 [
 	{
 		"name": "$initializeWindow",
-		"ident": 10,
 		"order": 1,
 		"pvardefs": [
 
@@ -12,7 +11,6 @@
 	},
 	{
 		"name": "buildLists",
-		"ident": 0,
 		"order": 2,
 		"pvardefs": [
 			{
@@ -30,7 +28,6 @@
 	},
 	{
 		"name": "--- loading/saving ---",
-		"ident": 7,
 		"order": 3,
 		"pvardefs": [
 
@@ -42,7 +39,6 @@
 	},
 	{
 		"name": "$load",
-		"ident": 1,
 		"order": 4,
 		"pvardefs": [
 			{
@@ -67,7 +63,6 @@
 	},
 	{
 		"name": "$save",
-		"ident": 2,
 		"order": 5,
 		"pvardefs": [
 
@@ -84,7 +79,6 @@
 	},
 	{
 		"name": "--- field handling ---",
-		"ident": 8,
 		"order": 6,
 		"pvardefs": [
 
@@ -96,7 +90,6 @@
 	},
 	{
 		"name": "setButtons",
-		"ident": 3,
 		"order": 7,
 		"pvardefs": [
 
@@ -138,7 +131,6 @@
 	},
 	{
 		"name": "setColor",
-		"ident": 9,
 		"order": 8,
 		"pvardefs": [
 			{
@@ -172,7 +164,6 @@
 	},
 	{
 		"name": "addCustomColor",
-		"ident": 4,
 		"order": 9,
 		"pvardefs": [
 			{

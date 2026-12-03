@@ -3,7 +3,10 @@
 	"order": 16386,
 	"objtype": "kLine",
 	"properties": {
-		"bordercolor": "kDarkGray",
+		"bordercolor": "RGBA(kDarkGray,255)",
+		"componentinfo": {
+
+		},
 		"designactive": true,
 		"edgefloat": "kEFbottom",
 		"effect": "kBorderNone",

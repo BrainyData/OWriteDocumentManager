@@ -1,4 +1,4 @@
-If rpos(']',pPath)=len(pPath)     ;; test if our final path item is a row-number which we would like to subtract from the main link
+If rpos(']',pPath)=len(pPath) ## test if our final path item is a row-number which we would like to subtract from the main link
 	Calculate lnkDataList as mid(pPath,1,rpos('.',pPath)-1)
 	Calculate lnkDataRow as mid(pPath,rpos('[',pPath)+1,rpos(']',pPath)-rpos('[',pPath)-1)
 End If
@@ -7,7 +7,7 @@ If pos('[',pMessage)
 End If
 
 Begin text block
-Text: {inspect~inspect;~$cinst.$inspect("[lnkDataList]",[lnkDataRow],"[lnkDataColumn]")}
+Text:inspect~inspect;~$cinst.$inspect("[lnkDataList]",[lnkDataRow],"[lnkDataColumn]")
 End text block
 Get text block lnkData
 

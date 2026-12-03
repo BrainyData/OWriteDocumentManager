@@ -1,7 +1,7 @@
-;  use OWrite to popup our context menu from a list
+# use OWrite to popup our context menu from a list
 
-;  build our menu list
-;  custom IDs must be 100 or more, IDs below 100 are reserved by OWrite
+# build our menu list
+# custom IDs must be 100 or more, IDs below 100 are reserved by OWrite
 Calculate canFormat as pick(ivEdit.$readonly,kWriMenuItemEnabled,kWriMenuItemNone)
 Do menuList.$define(Text,ID,Flags,SubMenuList)
 Do menuList.$add('Style Gallery...',101,canFormat)
@@ -30,14 +30,14 @@ Switch ivEdit.$curobjtype
 		Do SubMenuList.$add('',0,kFalse)
 		Do SubMenuList.$add('Delete Selected Cells',207,ivEdit.$tableaction(kWriTblActDeleteCells,kFalse))
 		Do SubMenuList.$add('Merge Selected Cells',208,ivEdit.$tableaction(kWriTblActMergeCells,kFalse))
-		Do SubMenuList.$add('Split Current Cell',209,ivEdit.$tableaction(kWriTblActSplitCellHorz,kFalse))     ;; CHANGE_2018_02_08__1 (fixed constant)
+		Do SubMenuList.$add('Split Current Cell',209,ivEdit.$tableaction(kWriTblActSplitCellHorz,kFalse)) ## CHANGE_2018_02_08__1 (fixed constant)
 		Do SubMenuList.$add('',0,kFalse)
 		Do SubMenuList.$add('Align Left',210,ivEdit.$tableaction(kWriTblActAlignLeft,kFalse))
 		Do SubMenuList.$add('Align Right',211,ivEdit.$tableaction(kWriTblActAlignRight,kFalse))
 		
 		Do menuList.$add('Table Options',-1,canFormat,SubMenuList)
 End Switch
-;  add edit menu items     ;; OWrite recognizes ID's 1 to 7 as edit menu item IDs and sets them accordingly
+# add edit menu items ## OWrite recognizes ID's 1 to 7 as edit menu item IDs and sets them accordingly
 Do menuList.$add('',0,kWriMenuItemNone)
 Do menuList.$add(ivEdit.$undotext,kWriMenuItemEditUndo,kWriMenuItemEnabled)
 Do menuList.$add(ivEdit.$redotext,kWriMenuItemEditRedo,kWriMenuItemEnabled)
@@ -48,16 +48,25 @@ Do menuList.$add('Paste',kWriMenuItemEditPaste,kWriMenuItemEnabled)
 Do menuList.$add('Clear',kWriMenuItemEditClear,kWriMenuItemEnabled)
 Do menuList.$add('Select All',kWriMenuItemEditSelectAll,kWriMenuItemEnabled)
 Do menuList.$add('',0,kWriMenuItemNone)
-Do menuList.$add('Show Invisible Characters',400,pick(ivEdit.$showinvisibles,kWriMenuItemEnabled,kWriMenuItemEnabled+kWriMenuItemChecked))     ;; CHANGE_V3A7
+Do menuList.$add('Show Invisible Characters',400,pick(ivEdit.$showinvisibles,kWriMenuItemEnabled,kWriMenuItemEnabled+kWriMenuItemChecked)) ## CHANGE_V3A7
 Do menuList.$add('',0,kWriMenuItemNone)
-;  CHANGE_V3A10 begins (bookmarks)
+
+Do menuList.$add('Show Reading Order',401,pick(ivEdit.$showreaddir,kWriMenuItemEnabled,kWriMenuItemEnabled+kWriMenuItemChecked)) ## change_pdfua begins
+Do SubMenuList.$define(Text,ID,Flags)
+Do SubMenuList.$add('Group (selected columns-left-to-right)',402,pick(ivEdit.$setreaddir(kWriReadDirGroup,kTrue),kWriMenuItemNone,kWriMenuItemEnabled))
+Do SubMenuList.$add('Column (selected columns top-to-bottom)',403,pick(ivEdit.$setreaddir(kWriReadDirColumn,kTrue),kWriMenuItemNone,kWriMenuItemEnabled))
+Do SubMenuList.$add('Row (selected rows left-to-right)',404,pick(ivEdit.$setreaddir(kWriReadDirDefault,kTrue),kWriMenuItemNone,kWriMenuItemEnabled))
+Do menuList.$add('Set Reading Order',-1,canFormat,SubMenuList) ## change_pdfua ends
+
+# CHANGE_V3A10 begins (bookmarks)
 If len(ivEdit.$curbookmark)
-	Do menuList.$add(con("Remove Bookmark '",ivEdit.$curbookmark,"'"),401,kWriMenuItemEnabled)
+	Do menuList.$add(con("Remove Bookmark '",ivEdit.$curbookmark,"'"),405,kWriMenuItemEnabled) ## change_pdfua: 405 was 401
 Else
-	Do menuList.$add('Add Bookmark',402,pick(ivEdit.$firstsel<>ivEdit.$lastsel,kWriMenuItemNone,kWriMenuItemEnabled))
+	Do menuList.$add('Add Bookmark',406,pick(ivEdit.$firstsel<>ivEdit.$lastsel,kWriMenuItemNone,kWriMenuItemEnabled)) ## change_pdfua: 406 was 402
 End If
+
 Do ivEdit.$getbookmarks(BookmarkList)
-Do SubMenuList.$define(Text,ID,Flags)     ;; CHANGE_2014_07_15__1: moved here from inside next If
+Do SubMenuList.$define(Text,ID,Flags) ## CHANGE_2014_07_15__1: moved here from inside next If
 If BookmarkList.$linecount
 	For BookmarkList.$line from 1 to BookmarkList.$linecount step 1
 		Do SubMenuList.$add(BookmarkList.C1,10000+BookmarkList.$line,kWriMenuItemEnabled)
@@ -65,15 +74,15 @@ If BookmarkList.$linecount
 End If
 Do menuList.$add('Bookmarks',-1,kWriMenuItemEnabled,SubMenuList)
 Do menuList.$add('',0,kWriMenuItemNone)
-;  CHANGE_V3A10 ends
+# CHANGE_V3A10 ends
 Do menuList.$add('View Objects',300,kWriMenuItemEnabled)
 Do menuList.$add('View Document Info',301,kWriMenuItemEnabled)
 Do menuList.$add('Take Snap Shot',302,kWriMenuItemEnabled)
 Do menuList.$add('Test Set/Get/Conv Selection',303,kWriMenuItemEnabled)
 Do menuList.$add('Get Selection Bounds',304,kWriMenuItemEnabled)
-;  popup the menu
+# popup the menu
 Do ivEdit.$popupmenu(menuList,kFalse,0,0) Returns result
-;  execute result
+# execute result
 Switch result
 	Case kWriMenuItemEditUndo
 		Do ivEdit.$editundo()
@@ -122,7 +131,7 @@ Switch result
 	Case 208
 		Do ivEdit.$tableaction(kWriTblActMergeCells,kTrue)
 	Case 209
-		Do ivEdit.$tableaction(kWriTblActSplitCellHorz,kTrue)     ;; CHANGE_2018_02_08__1 (fixed constant)
+		Do ivEdit.$tableaction(kWriTblActSplitCellHorz,kTrue) ## CHANGE_2018_02_08__1 (fixed constant)
 	Case 210
 		Do ivEdit.$tableaction(kWriTblActAlignLeft,kTrue)
 	Case 211
@@ -153,14 +162,38 @@ Switch result
 		End If
 	Case 304
 		Do ivEdit.$getselbounds(top,left,bottom,right)
-		OK message  {top=[top] left=[left] bottom=[bottom] right=[right]}
+		OK message {top=[top] left=[left] bottom=[bottom] right=[right]}
 	Case 400
-		Calculate ivEdit.$showinvisibles as not(ivEdit.$showinvisibles)     ;; CHANGE_V3A7
-	Case 401     ;; Clear current bookmark    CHANGE_V3A10 (bookmarks)
+		Calculate ivEdit.$showinvisibles as not(ivEdit.$showinvisibles) ## CHANGE_V3A7
+		# change_pdfua begins
+	Case 401
+		If not(ivEdit.$showreaddir)&not(ivEdit.$docenablepdfua)
+			Yes/No message OWrite Features {Enable UA printing features for this document?}
+			If flag true
+				Calculate ivEdit.$docenablepdfua as kTrue
+			Else
+				Quit method
+			End If
+		End If
+		Calculate ivEdit.$showreaddir as not(ivEdit.$showreaddir)
+	Case 402
+		Do ivEdit.$startundo()
+		Do ivEdit.$setreaddir(kWriReadDirGroup)
+		Do ivEdit.$endundo("Set Reading Order Group")
+	Case 403
+		Do ivEdit.$startundo()
+		Do ivEdit.$setreaddir(kWriReadDirColumn)
+		Do ivEdit.$endundo("Set Reading Order Column")
+	Case 404
+		Do ivEdit.$startundo()
+		Do ivEdit.$setreaddir(kWriReadDirDefault)
+		Do ivEdit.$endundo("Set Reading Order Row")
+		# change_pdfua ends
+	Case 405 ## Clear current bookmark    CHANGE_V3A10 (bookmarks)    change_pdfua: 405 was 401
 		Do ivEdit.$startundo()
 		Calculate ivEdit.$curbookmark as ''
 		Do ivEdit.$endundo("Remove Bookmark")
-	Case 402     ;; Add a new bookmark    CHANGE_V3A10 (bookmarks)
+	Case 402 ## Add a new bookmark    CHANGE_V3A10 (bookmarks)      change_pdfua: 406 was 402
 		Prompt for input Enter name for bookmark Returns Text (Cancel button,Prompt above entry)
 		If flag true
 			Do ivEdit.$curbookmark.$assign(Text) Returns ok
@@ -168,8 +201,8 @@ Switch result
 				OK message Error (Icon,Sound bell) {A bookmark with the name '[Text]' already exists}
 			End If
 		End If
-	Default     ;; CHANGE_V3A10 (bookmarks)
-		If result>10000     ;; a bookmark was selected, use $setselection with bookmark name and constant kWriSRBookmark
+	Default ## CHANGE_V3A10 (bookmarks)
+		If result>10000 ## a bookmark was selected, use $setselection with bookmark name and constant kWriSRBookmark
 			Do ivEdit.$setselection(BookmarkList.[result-10000].C1,0,0,kWriSRBookmark)
 		End If
 End Switch

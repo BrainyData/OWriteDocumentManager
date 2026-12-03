@@ -5,7 +5,7 @@ Else
 End If
 Switch cvOption
 	Case kDestOWriteBinary
-		Calculate lExtension as pick(cvOWriteBinarySaveAsList,'owr','owx')     ;; CHANGE_2015_11_03__1
+		Calculate lExtension as pick(cvOWriteBinarySaveAsList,'owr','owx') ## CHANGE_2015_11_03__1
 	Case kDestPlainText
 		Calculate lExtension as 'txt'
 	Case kDestUnicodeText
@@ -14,12 +14,12 @@ Switch cvOption
 		Calculate lExtension as 'rtf'
 	Case kDestHTML
 		Calculate lExtension as 'html'
-	Case kDestCustom     ;; CHANGE_2013_11_27_1
+	Case kDestCustom ## CHANGE_2013_11_27_1
 		Calculate lExtension as 'plist'
 End Switch
 
 If cvExportSelected
-	Set reference ivOWrite to ivOWriteObj.$ref     ;; we use our NV Obj to load and export documents
+	Set reference ivOWrite to ivOWriteObj.$ref ## we use our NV Obj to load and export documents
 	Begin reversible block
 		Set current list cvDocsList
 	End reversible block
@@ -39,7 +39,7 @@ If cvExportSelected
 	End For
 	Close working message
 Else
-	Do method validatePath (lDocName)     ;; CHANGE_2015_02_19__1
+	Do method validatePath (lDocName) ## CHANGE_2015_02_19__1
 	Calculate lPath as con(lDocName,'.',lExtension)
 	Do FileOps.$putfilename(lPath,'Export single document') Returns ok
 	If ok

@@ -1,16 +1,19 @@
 {
 	"classtype": "kSystemtable",
-	"internalversion": 1272,
-	"iconversion": 425,
-	"nextident": 49,
+	"omnisversion": "11.1",
+	"omnisbuild": 111037255,
+	"internalversion": 1325,
+	"iconversion": 429,
+	"nextident": 50,
 	"properties": {
 		"componenttype": "kCompStoreHidden",
 		"createdate": "2010-04-23 14:07:43",
 		"desc": "",
 		"external": false,
-		"moddate": "2019-02-19 00:20:07",
+		"moddate": "2023-03-20 11:58:32",
 		"showascheckedout": true,
 		"userinfo": "",
+		"vcsrevision": 0,
 		"version": "4.41.00"
 	},
 	"iconids": [
@@ -1371,6 +1374,27 @@
 			"iconpos": 1,
 			"defaultsize": 1,
 			"flags": 0
+		},
+		{
+			"iconid": 13093,
+			"pageid": 50,
+			"iconpos": 1,
+			"defaultsize": 1,
+			"flags": 0
+		},
+		{
+			"iconid": 13094,
+			"pageid": 50,
+			"iconpos": 6,
+			"defaultsize": 1,
+			"flags": 0
+		},
+		{
+			"iconid": 13095,
+			"pageid": 50,
+			"iconpos": 11,
+			"defaultsize": 1,
+			"flags": 0
 		}
 	],
 	"pages": [
@@ -1619,6 +1643,12 @@
 			"name": "jsNoGo",
 			"bitmapid": 41,
 			"flags": 1856
+		},
+		{
+			"pageid": 50,
+			"name": "jsOWriteCellAlign",
+			"bitmapid": 42,
+			"flags": 1797
 		}
 	],
 	"bitmaps": [
@@ -1935,6 +1965,15 @@
 			},
 			"alpha": {
 				"$png": "alpha41.png"
+			}
+		},
+		{
+			"bitmapid": 42,
+			"solid": {
+				"$png": "solid42.png"
+			},
+			"alpha": {
+				"$png": "alpha42.png"
 			}
 		}
 	]

@@ -1,5 +1,5 @@
 Calculate output as ''
-;  deal with font attributes
+# deal with font attributes
 Do method getTextVal ($cinst.$curfont,'Font:','','',fontText)
 Do method getTextVal ($cinst.$curfontsize,'Font:','','pt',fontText)
 Do method getTextNoYes ($cinst.$curbold,'Font:','Not Bold','Bold',fontText)
@@ -14,7 +14,7 @@ Do method getTextNum ($cinst.$curstrikethrough,'Font:','Not Strike-through','Sin
 Do method getTextColor ($cinst.$curtextcolor,'Font:','Text Color ','',fontText)
 Do method getTextColor ($cinst.$curhighlight,'Font:','Highlight Color ','',fontText)
 Calculate output as fontText
-;  deal with paragraph attributes
+# deal with paragraph attributes
 Do method getTextVal ($cinst.$curfirstindent,'Paragraph:','First line indent ','',paraText)
 Do method getTextVal ($cinst.$curleftindent,'Paragraph:','Left indent ','',paraText)
 Do method getTextVal ($cinst.$currightindent,'Paragraph:','Right indent ','',paraText)
@@ -31,7 +31,7 @@ If len(paraText)
 		Calculate output as paraText
 	End If
 End If
-;  add style name
+# add style name
 If len($cinst.$curstylename)
 	If len(output)
 		Calculate output as con(output,chr(13),'Style: ',$cinst.$curstylename)
@@ -39,5 +39,5 @@ If len($cinst.$curstylename)
 		Calculate output as con('Style: ',$cinst.$curstylename)
 	End If
 End If
-;  set display
+# set display
 Calculate ivDisplay.$text as output

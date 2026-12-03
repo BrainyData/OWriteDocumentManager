@@ -1,13 +1,13 @@
-;  overide this method to load all the properties     ;; called by $construct and revert button
-;  after loading your properties call the inherited method
-;  example:
-;  Do $cinst.$loadProperty(ivEditObjRef.$property_name.$ref,window_object_reference)
-;  Do inherited
+# overide this method to load all the properties ## called by $construct and revert button
+# after loading your properties call the inherited method
+# example:
+# Do $cinst.$loadProperty(ivEditObjRef.$property_name.$ref,window_object_reference)
+# Do inherited
 
-;  CHANGE_V3A10 begins
-;  $curobjdata is now obsolete and has been replaced by seperate properties
+# CHANGE_V3A10 begins
+# $curobjdata is now obsolete and has been replaced by seperate properties
 Do $cinst.$loadProperty_calculations(refName,refDisplayName,refCalculation,refGenClicks,refClickCalculation)
-;  CHANGE_V3A10 ends
+# CHANGE_V3A10 ends
 
 Do $cinst.$loadProperty(ivEditObjRef.$curobjtooltip.$ref,refTooltip)
 Do $cinst.$loadProperty(ivEditObjRef.$curobjstripempty.$ref,refStripEmpty)

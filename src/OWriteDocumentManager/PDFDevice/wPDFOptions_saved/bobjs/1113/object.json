@@ -1,0 +1,26 @@
+{
+	"ident": 1113,
+	"order": 16409,
+	"objtype": "kRect3D",
+	"properties": {
+		"backcolor": "RGBA(kColorBackFill,255)",
+		"backpattern": 1,
+		"bordercolor": "RGBA(kColorFrame,255)",
+		"componentinfo": {
+
+		},
+		"designactive": true,
+		"edgefloat": "kEFnone",
+		"effect": "kBorderCtrlEdit",
+		"fieldstyle": "",
+		"forecolor": "RGBA(kColorForeFill,255)",
+		"height": 19,
+		"left": 435,
+		"linestyle": 1,
+		"objlink": 17039392,
+		"top": 1,
+		"userinfo": "",
+		"visible": true,
+		"width": 118
+	}
+}

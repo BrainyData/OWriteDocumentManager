@@ -23,12 +23,14 @@ Calculate refBkgImgDPI.$enabled as ivParams.BkgImgOn&not(ivParams.BkgImgScale)
 Calculate refBkgImgKeepAspect.$enabled as ivParams.BkgImgOn&ivParams.BkgImgScale
 Calculate refBkgImgScaleBorder.$enabled as ivParams.BkgImgOn&ivParams.BkgImgScale
 
-Calculate refPdfaOutputInfo.$enabled as ivParams.PdfaEnabled
-Calculate refPdfaSelectColorProfile.$enabled as ivParams.PdfaEnabled
-Calculate refPdfaClearColorProfile.$enabled as ivParams.PdfaEnabled&binlength(ivParams.PdfaOutputProfile)>0
-Calculate refPdfaOutputInfo.$fieldstyle as pick(ivParams.PdfaEnabled,"CtrlEditTextDis","CtrlEditText")
-Calculate refPdfaOutputSize.$fieldstyle as pick(ivParams.PdfaEnabled,"CtrlLabelDis","CtrlLabel")
-Calculate refPdfaOutputInfoLabel.$fieldstyle as pick(ivParams.PdfaEnabled,"CtrlLabelLargeDis","CtrlLabelLarge")
-Calculate refPdfaOutputSizeLabel.$fieldstyle as pick(ivParams.PdfaEnabled,"CtrlLabelLargeDis","CtrlLabelLarge")
+# change_20250316_pdfua
+Calculate refPdfaOutputInfo.$enabled as ivParams.PdfProfile>0
+Calculate refPdfaSelectColorProfile.$enabled as ivParams.PdfProfile>0
+Calculate refPdfaClearColorProfile.$enabled as ivParams.PdfProfile>0&binlength(ivParams.PdfaOutputProfile)>0
+Calculate refPdfaOutputInfo.$fieldstyle as pick(ivParams.PdfProfile>0,"CtrlEditTextDis","CtrlEditText")
+Calculate refPdfaOutputSize.$fieldstyle as pick(ivParams.PdfProfile>0,"CtrlLabelDis","CtrlLabel")
+Calculate refPdfaOutputInfoLabel.$fieldstyle as pick(ivParams.PdfProfile>0,"CtrlLabelLargeDis","CtrlLabelLarge")
+Calculate refPdfaOutputSizeLabel.$fieldstyle as pick(ivParams.PdfProfile>0,"CtrlLabelLargeDis","CtrlLabelLarge")
+Calculate refPdfLanguageLabel.$fieldstyle as pick(ivParams.PdfProfile,"CtrlLabelLargeDis","CtrlLabelLarge")
 
 Do method setControlsSecurity

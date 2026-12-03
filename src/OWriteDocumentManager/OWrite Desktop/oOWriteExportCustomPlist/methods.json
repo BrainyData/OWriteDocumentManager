@@ -1,7 +1,6 @@
 [
 	{
 		"name": "$===oOWriteExportCustomPlist===",
-		"ident": 14,
 		"order": 1,
 		"pvardefs": [
 
@@ -13,7 +12,6 @@
 	},
 	{
 		"name": "$construct",
-		"ident": 5,
 		"order": 2,
 		"pvardefs": [
 
@@ -24,7 +22,6 @@
 	},
 	{
 		"name": "$--- ...Plist::writedoc ---",
-		"ident": 17,
 		"order": 3,
 		"pvardefs": [
 
@@ -36,7 +33,6 @@
 	},
 	{
 		"name": "$writedoc",
-		"ident": 2,
 		"order": 4,
 		"pvardefs": [
 			{
@@ -54,7 +50,6 @@
 	},
 	{
 		"name": "$writedoc_info",
-		"ident": 1,
 		"order": 5,
 		"pvardefs": [
 			{
@@ -136,7 +131,6 @@
 	},
 	{
 		"name": "$writedoc_paper",
-		"ident": 3,
 		"order": 6,
 		"pvardefs": [
 			{
@@ -227,7 +221,6 @@
 	},
 	{
 		"name": "$writedoc_styles",
-		"ident": 11,
 		"order": 7,
 		"pvardefs": [
 			{
@@ -246,7 +239,6 @@
 	},
 	{
 		"name": "$writedoc_hf",
-		"ident": 4,
 		"order": 8,
 		"pvardefs": [
 			{
@@ -292,7 +284,6 @@
 	},
 	{
 		"name": "$--- ...Plist::writeobjs ---",
-		"ident": 15,
 		"order": 9,
 		"pvardefs": [
 
@@ -304,7 +295,6 @@
 	},
 	{
 		"name": "$writeobjs",
-		"ident": 10,
 		"order": 10,
 		"pvardefs": [
 			{
@@ -331,7 +321,6 @@
 	},
 	{
 		"name": "$writeobjs_para",
-		"ident": 16,
 		"order": 11,
 		"pvardefs": [
 			{
@@ -393,7 +382,6 @@
 	},
 	{
 		"name": "$writeobjs_calc",
-		"ident": 0,
 		"order": 12,
 		"pvardefs": [
 			{
@@ -538,7 +526,6 @@
 	},
 	{
 		"name": "$--- ...Plist::writestyles ---",
-		"ident": 30,
 		"order": 13,
 		"pvardefs": [
 
@@ -550,7 +537,6 @@
 	},
 	{
 		"name": "$writestyles",
-		"ident": 6,
 		"order": 14,
 		"pvardefs": [
 			{
@@ -579,7 +565,6 @@
 	},
 	{
 		"name": "$writestyles_info",
-		"ident": 7,
 		"order": 15,
 		"pvardefs": [
 			{
@@ -625,7 +610,6 @@
 	},
 	{
 		"name": "$writestyles_pair",
-		"ident": 18,
 		"order": 16,
 		"pvardefs": [
 			{
@@ -680,7 +664,6 @@
 	},
 	{
 		"name": "$writestyles_run",
-		"ident": 8,
 		"order": 17,
 		"pvardefs": [
 			{
@@ -753,7 +736,6 @@
 	},
 	{
 		"name": "$--- ...Plist::buffer ---",
-		"ident": 29,
 		"order": 18,
 		"pvardefs": [
 
@@ -765,7 +747,6 @@
 	},
 	{
 		"name": "$buffer_style",
-		"ident": 13,
 		"order": 19,
 		"pvardefs": [
 			{
@@ -807,7 +788,6 @@
 	},
 	{
 		"name": "$buffer_property",
-		"ident": 21,
 		"order": 20,
 		"pvardefs": [
 			{
@@ -847,7 +827,6 @@
 	},
 	{
 		"name": "$--- utility methods ---",
-		"ident": 12,
 		"order": 21,
 		"pvardefs": [
 
@@ -859,7 +838,6 @@
 	},
 	{
 		"name": "Indent",
-		"ident": 23,
 		"order": 22,
 		"pvardefs": [
 			{

@@ -10,10 +10,10 @@ Switch pName
 	Case 'btnNextPage'
 		Calculate newStartPage as iEvalStartPage+1
 		If newStartPage>=iEvalPageCount
-			Calculate newStartPage as iEvalPageCount-1     ;; start page must be one less then page count
+			Calculate newStartPage as iEvalPageCount-1 ## start page must be one less then page count
 		End If
 	Case 'btnLastPage'
-		Calculate newStartPage as iEvalPageCount-1     ;; start page must be one less then page count
+		Calculate newStartPage as iEvalPageCount-1 ## start page must be one less then page count
 End Switch
 
 If iEvalStartPage<>newStartPage

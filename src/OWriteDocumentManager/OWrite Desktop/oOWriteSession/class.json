@@ -1,6 +1,8 @@
 {
 	"classtype": "kObjectclass",
-	"internalversion": 2,
+	"omnisversion": "11.1",
+	"omnisbuild": 111037255,
+	"internalversion": 3,
 	"superclass": ".Spll.SpllSession",
 	"designtaskname": "Startup_Task",
 	"cvardefs": [
@@ -16,8 +18,12 @@
 		}
 	],
 	"properties": {
+		"canremotedebugwhenlocked": false,
 		"collectperformancedata": false,
 		"componenticon": 0,
+		"componentinfo": {
+
+		},
 		"componenttype": "kCompStoreHidden",
 		"createdate": "2010-04-23 14:07:47",
 		"desc": "OWrite: spell checker session for check as you type",
@@ -29,6 +35,7 @@
 		"selfcontained": false,
 		"showascheckedout": false,
 		"userinfo": "",
+		"vcsrevision": 0,
 		"version": "4.30.00"
 	}
 }

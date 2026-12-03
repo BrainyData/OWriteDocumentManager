@@ -6,8 +6,13 @@
 		"align": "kLeftJst",
 		"backcolor": "kColorBackFill",
 		"backpattern": 15,
+		"bordercolor": "RGB(0,0,0)",
+		"componentinfo": {
+
+		},
 		"designactive": true,
 		"edgefloat": "kEFnone",
+		"effect": "kBorderNone",
 		"fieldstyle": "CtrlLabel",
 		"font": 6,
 		"fontsize": 0,
@@ -15,6 +20,7 @@
 		"forecolor": "kColorForeFill",
 		"height": 13,
 		"left": 26,
+		"linestyle": 1,
 		"objlink": 131073,
 		"text": "Field Name",
 		"textcolor": "kColorWindowText",

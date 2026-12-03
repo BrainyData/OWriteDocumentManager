@@ -1,0 +1,14 @@
+[
+	{
+		"name": "$event",
+		"order": 1,
+		"clientexec": true,
+		"desc": "change_20190531 - find & replace example",
+		"pvardefs": [
+
+		],
+		"lvardefs": [
+
+		]
+	}
+]

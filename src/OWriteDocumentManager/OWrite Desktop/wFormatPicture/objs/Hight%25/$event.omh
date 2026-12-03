@@ -1,4 +1,4 @@
-On evAfter     ;; Event Parameters - pClickedField, pClickedWindow, pMenuLine, pCommandNumber, pRow
+On evAfter ## Event Parameters - pClickedField, pClickedWindow, pMenuLine, pCommandNumber, pRow
 	If #MODIFIED
 		Calculate ivHeight as ivEditObjRef.$curobjorigheight*ivHeight_perc/100
 		If ivLockAspectRatio
@@ -6,5 +6,5 @@ On evAfter     ;; Event Parameters - pClickedField, pClickedWindow, pMenuLine, p
 			Calculate ivWidth as ivEditObjRef.$curobjorigwidth*ivWidth_perc/100
 		End If
 		Calculate ivFixedSize as (ivWidth+ivHeight)<>0
-		Redraw {Height,Width,Hight%,Width%,FixedSize}
+		Redraw Height,Width,Hight%,Width%,FixedSize
 	End If

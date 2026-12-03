@@ -5,6 +5,9 @@
 	"componentlib": "PDF Device",
 	"componentctrl": "PDF Parameters",
 	"properties": {
+		"componentinfo": {
+
+		},
 		"dataname": "ivPDFParams",
 		"desgroup": 0,
 		"deslock": false,
