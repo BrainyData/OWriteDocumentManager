@@ -32,3 +32,5 @@ Else
 End If
 Do $cinst.$saveProperty(ivEditObjRef.$curobjtooltip.$ref,refTooltip)
 # CHANGE_V3A10 ends
+
+Do $cinst.$saveProperty(ivEditObjRef.$curobjdataalt.$ref,refDataAlt)

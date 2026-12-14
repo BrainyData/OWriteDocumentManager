@@ -1,0 +1,11 @@
+Do OuList.$define(OuFontName,OuFontSize,OuFontStyle)
+While len(pStyleNames)
+	Calculate styleName as strtok(nam(pStyleNames),',')
+	Do ivOWrite.$editstylename.$assign(styleName)
+	Calculate OuFontName as ivOWrite.$curfont
+	Calculate OuFontSize as ivOWrite.$curfontsize
+	Calculate OuFontStyle as ivOWrite.$curbold*kBold+ivOWrite.$curitalic*kItalic+ivOWrite.$curunderline*kUnderline
+	Do OuList.$add(OuFontName,OuFontSize,OuFontStyle)
+	Do ivOWrite.$editstylename.$assign('')
+End While
+Do $cdevice.$setparam(kDevPdfOutlines,OuList)

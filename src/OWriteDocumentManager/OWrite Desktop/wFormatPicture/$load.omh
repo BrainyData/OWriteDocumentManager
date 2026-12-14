@@ -36,6 +36,7 @@ Else
 End If
 Do $cinst.$loadProperty(ivEditObjRef.$curobjtooltip.$ref,refTooltip)
 # CHANGE_V3A10 ends
+Do $cinst.$loadProperty(ivEditObjRef.$curobjdataalt.$ref,refDataAlt) ## change_20250124
 
 # get raw picture type (if it is raw)
 
@@ -51,6 +52,8 @@ End Switch ## CHANGE_2014_07_10__1 begins (raw pict support)
 
 Calculate refPictData.$rawpictformat as fmt ## change20220830_1 implements picture preview field
 Do $cinst.$loadProperty(ivEditObjRef.$curobjresult.$ref,refPictData) ## change20220830_1
+
+Calculate ivDataAltResult as ivEditObjRef.$curobjdataaltresult
 
 Do method setButtons
 Do inherited

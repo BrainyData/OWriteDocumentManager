@@ -60,10 +60,18 @@ Else
 	Do ivMimeList.$add(1,'text','html','',lHtmlData,#NULL,lHtmlEncoding)
 End If
 #
+If len(cvXtraHdrs)
+	Do lXtraHdrs.$define(ColName,ColValue)
+	While len(cvXtraHdrs)
+		Calculate ColName as strtok(nam(cvXtraHdrs),':')
+		Calculate ColValue as strtok(nam(cvXtraHdrs),chr(13))
+		Do lXtraHdrs.$add(ColName,ColValue)
+	End While
+End If
 #
 # now send the mail ## make several attempts (rare Studio 6 / OS X 10.7.5 issue)
 For attempts from 1 to 20 step 1
-	SMTPSend (cvServer,cvFrom,cvTo,cvSubject,ivMimeList,cvCC,cvBCC,,$cinst.$smtpstatusproc,,,cvServerUserName,cvServerPassword) Returns status
+	SMTPSend (cvServer,cvFrom,cvTo,cvSubject,ivMimeList,cvCC,cvBCC,,$cinst.$smtpstatusproc,,lXtraHdrs,cvServerUserName,cvServerPassword,2) Returns status
 	If not(status)
 		Close working message
 		Break to end of loop

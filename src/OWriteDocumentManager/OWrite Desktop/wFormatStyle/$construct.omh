@@ -14,6 +14,8 @@ Do ivStyleTagList.$add("P",0)
 For x from 1 to 6 step 1
 	Do ivStyleTagList.$add(con("H",x),x)
 End For ## change_pdfua ends
+Do ivStyleTagList.$add("Title",7)
+Do ivStyleTagList.$add("Caption",8)
 
 Calculate $cinst.$title as con('Format Style ',ivStyleName)
 # load current styles properties

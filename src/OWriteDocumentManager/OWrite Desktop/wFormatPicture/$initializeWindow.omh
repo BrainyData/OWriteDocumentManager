@@ -4,6 +4,15 @@
 Do inherited
 Calculate ivUndoText as "Format Picture"
 
-Calculate ivIsCalc as ivEditObjRef.$curobjtype=kWriObjTypeCalcPict
-Do $cinst.$objs.Pages.$showpane(3,ivIsCalc)
+If (ivEditObjRef.$curobjtype=kWriObjTypeCalcPict)
+	Calculate ivIsCalc as kTrue
+Else If len(ivEditObjRef.$curobjdataalt)|len(ivEditObjRef.$curobjdataaltresult)
+	Calculate ivIsCalc as kTrue
+	Disable fields Name,DisplayIconID,Tooltip,Calculation
+Else
+	# we must now always show the data pane, but only data alt field should be enabled
+	Disable fields Name,DisplayIconID,Tooltip,Calculation
+End If
+
+Do $cinst.$objs.Pages.$showpane(3,kTrue)
 Calculate $cinst.$objs.Pages.$currenttab as cvCurTab

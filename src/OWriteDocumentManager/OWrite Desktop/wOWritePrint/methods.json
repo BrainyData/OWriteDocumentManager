@@ -62,7 +62,7 @@
 	},
 	{
 		"name": "print",
-		"order": 5,
+		"order": 4,
 		"pvardefs": [
 
 		],
@@ -92,7 +92,7 @@
 	},
 	{
 		"name": "loadSelected",
-		"order": 6,
+		"order": 5,
 		"pvardefs": [
 
 		],
@@ -116,7 +116,7 @@
 	},
 	{
 		"name": "setButtons",
-		"order": 7,
+		"order": 6,
 		"pvardefs": [
 
 		],
@@ -126,7 +126,7 @@
 	},
 	{
 		"name": "prepPDFDevice",
-		"order": 8,
+		"order": 7,
 		"pvardefs": [
 			{
 				"name": "pPrep",
@@ -146,6 +146,58 @@
 				"type": "kList",
 				"subtype": "",
 				"sublen": 0
+			}
+		]
+	},
+	{
+		"name": "$setpdfbookmarks",
+		"order": 9,
+		"pvardefs": [
+			{
+				"name": "pStyleNames",
+				"order": 1,
+				"type": "kCharacter",
+				"subtype": "kSimplechar",
+				"sublen": 100000000,
+				"param": 1,
+				"desc": "comma list of styles (up to 9) that create the PDF bookmark outline list based on the style's settings"
+			}
+		],
+		"lvardefs": [
+			{
+				"name": "OuFontName",
+				"order": 7,
+				"type": "kCharacter",
+				"subtype": "kSimplechar",
+				"sublen": 255
+			},
+			{
+				"name": "OuFontSize",
+				"order": 8,
+				"type": "kInteger",
+				"subtype": "k32bitint",
+				"sublen": 0
+			},
+			{
+				"name": "OuFontStyle",
+				"order": 9,
+				"type": "kInteger",
+				"subtype": "k32bitint",
+				"sublen": 0
+			},
+			{
+				"name": "OuList",
+				"order": 2,
+				"type": "kList",
+				"subtype": "",
+				"sublen": 0
+			},
+			{
+				"name": "styleName",
+				"order": 3,
+				"type": "kCharacter",
+				"subtype": "kSimplechar",
+				"sublen": 255
 			}
 		]
 	}

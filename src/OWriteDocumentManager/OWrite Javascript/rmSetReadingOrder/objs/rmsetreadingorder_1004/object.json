@@ -1,0 +1,15 @@
+{
+	"ident": 1004,
+	"order": 3,
+	"properties": {
+		"cascade": "",
+		"checked": false,
+		"commandid": 2000,
+		"enabled": true,
+		"iconcolor": "RGB(0,0,0)",
+		"iconid": 0,
+		"ischeckable": true,
+		"text": "Row (selected rows left-to-right)",
+		"userinfo": ""
+	}
+}

@@ -1,0 +1,15 @@
+{
+	"ident": 1006,
+	"order": 5,
+	"properties": {
+		"cascade": "",
+		"checked": false,
+		"commandid": 1006,
+		"enabled": true,
+		"iconcolor": "RGB(0,0,0)",
+		"iconid": 0,
+		"ischeckable": true,
+		"text": "",
+		"userinfo": ""
+	}
+}

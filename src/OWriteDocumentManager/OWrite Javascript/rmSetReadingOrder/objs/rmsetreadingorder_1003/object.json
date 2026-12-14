@@ -1,0 +1,18 @@
+{
+	"ident": 1003,
+	"order": 2,
+	"properties": {
+		"cascade": "",
+		"checked": false,
+		"commandid": 2001,
+		"enabled": true,
+		"iconcolor": "RGB(0,0,0)",
+		"iconid": 0,
+		"ischeckable": true,
+		"text": {
+			"type": 0,
+			"calc": "Column (selected columns top-to-bottom)"
+		},
+		"userinfo": ""
+	}
+}

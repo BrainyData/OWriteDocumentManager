@@ -1,0 +1,18 @@
+{
+	"ident": 1008,
+	"order": 7,
+	"properties": {
+		"cascade": "rmSetReadingOrder",
+		"checked": false,
+		"commandid": 1008,
+		"enabled": true,
+		"iconcolor": "RGB(0,0,0)",
+		"iconid": 0,
+		"ischeckable": true,
+		"text": {
+			"type": 0,
+			"calc": "Set Reading Order"
+		},
+		"userinfo": ""
+	}
+}

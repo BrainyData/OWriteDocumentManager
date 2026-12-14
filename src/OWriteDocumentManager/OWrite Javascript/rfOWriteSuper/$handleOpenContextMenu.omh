@@ -2,6 +2,11 @@
 
 Calculate pContextMenu.$objs.Insert.$enabled as pOWrite.$curobjtype=kWriObjTypeNone|pOWrite.$curobjtype=kWriObjTypeTableCell
 Calculate pContextMenu.$objs.Table.$enabled as pOWrite.$curobjtype=kWriObjTypeTableCell
+If $cinst.$objs.jsOWrite.$showreaddir
+	Calculate pContextMenu.$objs.ShowReadingOrder.$text as "Hide Reading Order"
+Else
+	Calculate pContextMenu.$objs.ShowReadingOrder.$text as "Show Reading Order"
+End If
 
 # insert submenu
 Calculate curObjNone as pOWrite.$curobjtype=kWriObjTypeNone

@@ -198,6 +198,20 @@
 				"sublen": 0
 			},
 			{
+				"name": "ColName",
+				"order": 20,
+				"type": "kCharacter",
+				"subtype": "kSimplechar",
+				"sublen": 255
+			},
+			{
+				"name": "ColValue",
+				"order": 21,
+				"type": "kCharacter",
+				"subtype": "kSimplechar",
+				"sublen": 255
+			},
+			{
 				"name": "lastLine",
 				"order": 14,
 				"type": "kInteger",

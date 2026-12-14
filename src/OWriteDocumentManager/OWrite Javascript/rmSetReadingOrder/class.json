@@ -1,0 +1,30 @@
+{
+	"classtype": "kRemoteMenu",
+	"omnisversion": "11.1",
+	"omnisbuild": 111037255,
+	"internalversion": 2,
+	"nextident": 1005,
+	"properties": {
+		"componenticon": 0,
+		"componentinfo": {
+
+		},
+		"componenttype": "kCompStoreHidden",
+		"createdate": "2026-12-12 21:02:55",
+		"defaulticoncolor": "RGB(0,0,0)",
+		"desc": "",
+		"editor": "",
+		"editordata": "",
+		"enabled": true,
+		"external": false,
+		"moddate": "2026-12-12 21:05:59",
+		"showascheckedout": true,
+		"title": {
+			"type": 0,
+			"calc": "Set Reading Order"
+		},
+		"userinfo": "",
+		"vcsrevision": 0,
+		"version": ""
+	}
+}

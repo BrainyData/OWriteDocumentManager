@@ -1,0 +1,33 @@
+{
+	"ident": 1088,
+	"order": 16418,
+	"objtype": "kLabel",
+	"properties": {
+		"align": "kLeftJst",
+		"backcolor": "RGBA(kColorBackFill,255)",
+		"backpattern": 15,
+		"bordercolor": "RGBA(0,0,0,255)",
+		"componentinfo": {
+
+		},
+		"designactive": true,
+		"edgefloat": "kEFnone",
+		"effect": "kBorderNone",
+		"fieldstyle": "CtrlLabel",
+		"font": 7,
+		"fontsize": 0,
+		"fontstyle": "kPlain",
+		"forecolor": "RGBA(kColorForeFill,255)",
+		"height": 13,
+		"left": 27,
+		"linestyle": 1,
+		"objlink": 196609,
+		"text": "Evaluated Alternative Text",
+		"textcolor": "kColorWindowText",
+		"top": 231,
+		"userinfo": "",
+		"vertcentertext": false,
+		"visible": true,
+		"width": 280
+	}
+}

@@ -3,9 +3,9 @@
 	"order": 16387,
 	"objtype": "kRoundrect",
 	"properties": {
-		"backcolor": "kWhite",
+		"backcolor": "RGBA(kWhite,255)",
 		"backpattern": 1,
-		"bordercolor": "kDarkGray",
+		"bordercolor": "RGBA(kDarkGray,255)",
 		"componentinfo": {
 
 		},
@@ -13,7 +13,7 @@
 		"designactive": true,
 		"edgefloat": "kEFnone",
 		"fieldstyle": "",
-		"forecolor": "kColorForeFill",
+		"forecolor": "RGBA(kColorForeFill,255)",
 		"height": 21,
 		"left": 65,
 		"linestyle": 1,

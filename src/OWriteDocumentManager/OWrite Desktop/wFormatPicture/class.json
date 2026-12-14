@@ -2,10 +2,10 @@
 	"classtype": "kWindow",
 	"omnisversion": "11.1",
 	"omnisbuild": 111037255,
-	"internalversion": 31,
+	"internalversion": 39,
 	"superclass": "wFormatSuper",
 	"designtaskname": "Startup_Task",
-	"nextident": 1084,
+	"nextident": 1090,
 	"lastgroupident": 0,
 	"cvardefs": [
 		{
@@ -35,6 +35,20 @@
 		{
 			"name": "ivClickCalc",
 			"order": 32,
+			"type": "kCharacter",
+			"subtype": "kSimplechar",
+			"sublen": 100000000
+		},
+		{
+			"name": "ivDataAlt",
+			"order": 40,
+			"type": "kCharacter",
+			"subtype": "kSimplechar",
+			"sublen": 100000000
+		},
+		{
+			"name": "ivDataAltResult",
+			"order": 41,
 			"type": "kCharacter",
 			"subtype": "kSimplechar",
 			"sublen": 100000000
@@ -189,6 +203,14 @@
 			"subtype": "",
 			"sublen": 0,
 			"initval": "$cinst.$objs.Pages.$objs.ClickCalculation"
+		},
+		{
+			"name": "refDataAlt",
+			"order": 42,
+			"type": "kItemref",
+			"subtype": "",
+			"sublen": 0,
+			"initval": "$cinst.$objs.Pages.$objs.DataAlt"
 		},
 		{
 			"name": "refDataSource",
@@ -347,7 +369,7 @@
 		"growbox": false,
 		"hasmenus": false,
 		"hasstatusbar": false,
-		"height": 371,
+		"height": 405,
 		"helpbutton": false,
 		"helpfile": 0,
 		"horzgrid": 8,
@@ -356,14 +378,14 @@
 		"issubwindow": false,
 		"issupercomponent": false,
 		"keepclicks": true,
-		"left": 871,
+		"left": 468,
 		"menuedge": "kBorderChisel",
 		"menunames": "",
 		"minheight": 0,
 		"minimizebox": false,
 		"minimizeiconid": 2006,
 		"minwidth": 0,
-		"moddate": "2025-07-07 09:49:01",
+		"moddate": "2026-12-13 23:01:42",
 		"modelessdata": true,
 		"movebehind": true,
 		"osdropflags": "kOSDROPnone",
@@ -383,7 +405,7 @@
 		"toolbarnames": "",
 		"toolbaroptions": "kTBOptionNone",
 		"toolbarpos": "kDockingAreaNone",
-		"top": 365,
+		"top": 496,
 		"userinfo": "",
 		"usesheets": false,
 		"vcsrevision": 0,

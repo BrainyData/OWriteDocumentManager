@@ -14,20 +14,16 @@ If pPrep
 		# we only have one outline
 		If cvPDFUA
 			Do $cdevice.$setparam(kDevPdfProfile,kDevPdfProfileUA1) ## change_pdfua
-			Do $cdevice.$getparam(kDevPdfOutlines) Returns outlines ## setting the H1 outline deals with heading inside table cell (owrite ignores those currently)
-			Calculate outlines.$linecount as 1
-			Calculate outlines.[1].FontSize as 15
-			Do $cdevice.$setparam(kDevPdfOutlines,outlines)
 			Do $cdevice.$setparam(kDevPdfConvLinks,kTrue)
+			Do $cinst.$setpdfbookmarks("Heading 1") ## fixes Heading 1 inside table
 		Else
 			Do $cdevice.$setparam(kDevPdfProfile,kDevPdfProfileDefault) ## change_pdfua
-			Do $cdevice.$getparam(kDevPdfOutlines) Returns outlines
-			Calculate outlines.$linecount as 2
-			Calculate outlines.[1].FontSize as 14
-			Calculate outlines.[2].FontSize as 12
-			Do $cdevice.$setparam(kDevPdfOutlines,outlines)
+			Do $cinst.$setpdfbookmarks("Heading 1,Heading 2")
 		End If
 		# position watermark differently
 		Do $cdevice.$setparam(kDevPdfWMAngle,0,kDevPdfWMHorzPos,0.5,kDevPdfWMVertPos,28)
+	Else
+		Do $cdevice.$setparam(kDevPdfProfile,kDevPdfProfileA1b) ## change_pdfua
+		Do $cinst.$setpdfbookmarks("Heading 1,Heading 2,Heading 3")
 	End If
 End If

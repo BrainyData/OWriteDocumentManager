@@ -19,7 +19,7 @@
 		"fontstyle": "kPlain",
 		"forecolor": "RGBA(kColorForeFill,255)",
 		"height": 18,
-		"left": 17,
+		"left": 16,
 		"linestyle": 1,
 		"objlink": 0,
 		"text": {
@@ -27,7 +27,7 @@
 			"calc": "Format: [ivPictFormat]"
 		},
 		"textcolor": "kColorWindowText",
-		"top": 303,
+		"top": 338,
 		"userinfo": "",
 		"vertcentertext": false,
 		"visible": true,

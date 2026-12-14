@@ -2,8 +2,8 @@
 	"classtype": "kRemoteMenu",
 	"omnisversion": "11.1",
 	"omnisbuild": 111037255,
-	"internalversion": 7,
-	"nextident": 1006,
+	"internalversion": 8,
+	"nextident": 1009,
 	"properties": {
 		"componenticon": 0,
 		"componentinfo": {
@@ -17,8 +17,8 @@
 		"editordata": "",
 		"enabled": true,
 		"external": false,
-		"moddate": "2018-07-31 14:51:46",
-		"showascheckedout": false,
+		"moddate": "2026-12-12 21:02:47",
+		"showascheckedout": true,
 		"title": {
 			"type": 0,
 			"calc": "OWrite Context"

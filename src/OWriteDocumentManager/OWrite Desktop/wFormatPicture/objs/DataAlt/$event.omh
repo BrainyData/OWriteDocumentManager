@@ -1,0 +1,14 @@
+On evAfter
+	# test it is a valid calculation
+	If len(ivDataAlt)
+		Calculate savedData as ivEditObjRef.$curobjdataalt
+		Calculate ivEditObjRef.$curobjdataalt as '"invalid"'
+		Calculate ivEditObjRef.$curobjdataalt as ivDataAlt
+		Calculate newData as ivEditObjRef.$curobjdataalt
+		If newData='"invalid"'
+			Calculate ivDataAlt as con('"',ivDataAlt,'"')
+			Do $cfield.$redraw()
+			OK message {This property requires a calculation and plain text must be quoted}
+			Quit event handler (Discard event)
+		End If
+	End If

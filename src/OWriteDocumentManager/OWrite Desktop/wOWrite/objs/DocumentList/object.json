@@ -62,8 +62,8 @@
 		"rowbuttons": [
 
 		],
-		"selectionbackcolor": "RGB(0,0,0)",
-		"selectiontextcolor": "RGB(0,0,0)",
+		"selectionbackcolor": "kColorDefault",
+		"selectiontextcolor": "kColorDefault",
 		"sidepanel": false,
 		"sidepanelmode": "kSidePanelModeNone",
 		"statusevents": false,

@@ -9,6 +9,9 @@ Else If pCommandID>=20000&pCommandID<=29999
 	Calculate action as mod(pCommandID,100) ## calculate kWriTblAct... table action from command id
 	Do $cinst.$objs.jsOWrite.$tableaction(action,kTrue,con("TableAction",action))
 	
+Else If pCommandID>=2000
+	Calculate action as mod(pCommandID,2000)
+	Do $cinst.$objs.jsOWrite.$setreaddir(action)
 Else
 	Switch pCommandID
 		Case 1005 ## for testing Set Selection
@@ -18,5 +21,7 @@ Else
 			JavaScript:selStart = arr[0];
 			JavaScript:selEnd = arr[1];
 			Do $cinst.$objs.jsOWrite.$setselection(selStart,selEnd,"SetSelection")
+		Case 1007
+			Do $cinst.$objs.jsOWrite.$showreaddir.$assign(not($cinst.$objs.jsOWrite.$showreaddir))
 	End Switch
 End If

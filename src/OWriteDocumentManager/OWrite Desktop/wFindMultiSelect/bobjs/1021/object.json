@@ -4,9 +4,9 @@
 	"objtype": "kLabel",
 	"properties": {
 		"align": "kLeftJst",
-		"backcolor": "kColorBackFill",
+		"backcolor": "RGBA(kColorBackFill,255)",
 		"backpattern": 15,
-		"bordercolor": "RGB(0,0,0)",
+		"bordercolor": "RGBA(0,0,0,255)",
 		"componentinfo": {
 
 		},
@@ -14,10 +14,10 @@
 		"edgefloat": "kEFright",
 		"effect": "kBorderNone",
 		"fieldstyle": "CtrlLabelSmall",
-		"font": 6,
+		"font": 7,
 		"fontsize": 0,
 		"fontstyle": "kPlain",
-		"forecolor": "kDarkGray",
+		"forecolor": "RGBA(kDarkGray,255)",
 		"height": 13,
 		"left": 308,
 		"linestyle": 1,
